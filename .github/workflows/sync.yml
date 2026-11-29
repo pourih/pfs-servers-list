@@ -18,9 +18,9 @@ jobs:
     env:
       # One source per line. To add another source, add a new line.
       SOURCE_URLS: |
-        https://raw.githubusercontent.com/ThomasJasperthecat/sub/refs/heads/main/sublist1.txt
-        https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/refs/heads/master/all
+        https://raw.githubusercontent.com/HakurouKen/free-node/refs/heads/main/public
         https://raw.githubusercontent.com/sinavm/SVM/refs/heads/main/subscriptions/xray/base64/mix
+        https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/Z.txt
       # One target file per line. All listed files receive identical content.
       TARGET_FILES: |
         verified.txt
