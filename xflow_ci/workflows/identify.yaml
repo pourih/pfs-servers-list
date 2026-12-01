@@ -1,0 +1,38 @@
+name: "identify"
+description: "Two-pass GeoIP and Google country lookup with standardized xFlowOnline remark formatting"
+
+pipeline:
+  - stage: ingest
+    from:
+      - "database"
+      - "subscriptions"
+    sync_to_db: true
+    timeout_sec: 12.0
+    max_per_source: 120
+    limit: 250
+
+  - stage: filter
+    dedup_by: "addr_port"
+    apply_blacklist: true
+    drop_dead: true
+    require_valid_xray: true
+
+  - stage: geo_lookup
+    batch_size: 40
+    concurrency: 10
+    timeout_sec: 5.0
+    skip_known: true
+    two_pass: true
+    check_google: true
+    filter_bad_google: true
+    require_google_match: true
+    drop_unresolved_google: true
+    blocked_countries: []
+    auto_blacklist: false
+
+  - stage: remark
+    template: "{prefix}-{seq_id:04d} | {flag} {cc}/{google_cc} | {isp}"
+
+  - stage: export
+    target_file: "output"
+    sync_sqlite: true

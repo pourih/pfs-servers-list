@@ -1,0 +1,25 @@
+name: "subrank"
+description: "Multi-subscription benchmark calculating unbiased Wilson 95% confidence interval alive density (exports CSV artifact only)"
+
+pipeline:
+  - stage: ingest
+    from:
+      - "subscriptions"
+    sync_to_db: false
+    timeout_sec: 8.0
+    max_per_source: 250
+
+  - stage: source_scorer
+    sample_size: 20
+    sample_strategy: "random"
+    batch_size: 150
+    concurrency: 80
+    timeout_sec: 2.5
+    dedup_by: "addr_port"
+    record_subrank: true
+    drop_sampled_only: true
+
+  - stage: export
+    target_file: null
+    sync_sqlite: false
+    export_subrank_csv: "results/ranked_subscriptions.csv"

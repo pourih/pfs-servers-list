@@ -1,0 +1,43 @@
+name: "speed-test"
+description: "Iterative Cloudflare download tournament with 1/3 bottom elimination, cumulative scoring, and 3-strike dead pruning"
+
+pipeline:
+  - stage: ingest
+    from:
+      - "database"
+      - "subscriptions"
+    sync_to_db: true
+    timeout_sec: 12.0
+    max_per_source: 120
+    limit: 250
+
+  - stage: filter
+    dedup_by: "addr_port"
+    apply_blacklist: true
+    drop_dead: true
+    require_valid_xray: true
+
+  - stage: speed_tournament
+    payload_url: "https://speed.cloudflare.com/__down?bytes=2000000"
+    batch_size: 40
+    concurrency: 4
+    timeout_sec: 8.0
+    min_speed_mbps: 0.1
+    elimination_divisor: 3
+    points_per_round: 1
+    max_strikes: 3
+
+  - stage: geo_lookup
+    batch_size: 40
+    concurrency: 10
+    timeout_sec: 5.0
+    skip_known: true
+    check_google: false
+    blocked_countries: []
+
+  - stage: remark
+    template: "{score}× ★ | {prefix}-{seq_id:04d} | {cc} {flag} | {isp}"
+
+  - stage: export
+    target_file: "output"
+    sync_sqlite: true

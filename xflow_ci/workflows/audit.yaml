@@ -1,0 +1,71 @@
+name: "audit"
+description: "CI quality audit over database and subscription pools: GeoIP/Google verification, IP stability, exit IP dedup, GreyNoise, and remarking"
+
+pipeline:
+  - stage: ingest
+    from:
+      - "database"
+      - "subscriptions"
+    sync_to_db: true
+    timeout_sec: 12.0
+    max_per_source: 120
+    limit: 250
+
+  - stage: filter
+    dedup_by: "addr_port"
+    apply_blacklist: true
+    drop_dead: true
+    require_valid_xray: true
+
+  - stage: geo_lookup
+    batch_size: 40
+    concurrency: 10
+    timeout_sec: 5.0
+    skip_known: true
+    two_pass: true
+    check_google: true
+    filter_bad_google: true
+    require_google_match: true
+    drop_unresolved_google: true
+    blocked_countries:
+      - "IR"
+      - "RU"
+      - "CN"
+      - "HK"
+    auto_blacklist: true
+
+  - stage: ip_stability
+    batch_size: 40
+    concurrency: 15
+    probes: 2
+    interval_sec: 1.5
+    timeout_sec: 5.0
+    two_pass: true
+    drop_ipv6: true
+    drop_unresolved: true
+    auto_blacklist: true
+
+  - stage: filter
+    label: "filter (Exit IP Deduplication)"
+    dedup_by: "exit_ip"
+    apply_blacklist: false
+    drop_dead: false
+    require_valid_xray: false
+
+  - stage: greynoise_filter
+    batch_size: 40
+    concurrency: 10
+    timeout_sec: 5.0
+    skip_known: true
+    two_pass: true
+    drop_level_3_business: true
+    drop_vpn: true
+    drop_unverified: true
+    auto_blacklist: true
+
+  - stage: remark
+    template: "{prefix}-{seq_id:04d} | {flag} {cc}/{google_cc} | {isp}"
+
+  - stage: export
+    target_file: "output"
+    sync_sqlite: true

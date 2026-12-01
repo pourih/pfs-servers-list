@@ -1,0 +1,18 @@
+general:
+  node_prefix: "xFlowOnline"
+  log_level: "INFO"
+
+paths:
+  bin_dir: "bin"
+  database_path: "data/xrayflow.db"
+  subscriptions_file: "data/subscriptions.txt"
+  nodes_file: "data/subscriptions.txt"
+  input_file: "data/subscriptions.txt"
+  output_file: "results/candidate_xflow.txt"
+  blacklist_file: "data/blacklist.txt"
+  results_dir: "results"
+
+xray:
+  startup_timeout_sec: 5.0
+  base_socks_port: 20800
+  base_http_port: 21800

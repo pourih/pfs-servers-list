@@ -1,0 +1,183 @@
+"""Tests validating GitHub Actions workflow overlay structure, preset hygiene, and zero sync.yml conflict."""
+from __future__ import annotations
+
+from pathlib import Path
+import sys
+import yaml
+
+XFLOW_CI_ROOT = Path(__file__).resolve().parent.parent
+OVERLAY_ROOT = XFLOW_CI_ROOT.parent
+if str(XFLOW_CI_ROOT) not in sys.path:
+    sys.path.insert(0, str(XFLOW_CI_ROOT))
+
+from src.core.config import load_config
+from src.pipeline.base import STAGE_REGISTRY, create_stage
+from src.pipeline.engine import PipelineEngine
+
+EXPECTED_WORKFLOWS = [
+    "scratch",
+    "audit",
+    "identify",
+    "stability",
+    "greynoise",
+    "speed-test",
+    "subrank",
+]
+
+PUBLISHING_WORKFLOWS = [
+    "scratch",
+    "audit",
+    "identify",
+    "stability",
+    "greynoise",
+    "speed-test",
+]
+
+FORBIDDEN_SYNC_FILES = [
+    "verified.txt",
+    "pfs_servers.txt",
+    "lms.txt",
+    "clean.txt",
+    "names.json",
+    "scripts/merge.py",
+    "scripts/rename.py",
+    "sync.yml",
+]
+
+
+def test_github_workflow_yaml_structure_and_isolation():
+    """Validate .github/workflows/xflow.yml triggers, actions versions, masking, and push loop."""
+    wf_path = OVERLAY_ROOT / ".github" / "workflows" / "xflow.yml"
+    assert wf_path.is_file(), f"Missing workflow file: {wf_path}"
+
+    raw_text = wf_path.read_text(encoding="utf-8")
+    data = yaml.safe_load(raw_text)
+    assert isinstance(data, dict)
+
+    # Triggers (PyYAML may parse top-level key 'on' as boolean True if unquoted)
+    on_block = data.get("on") if "on" in data else data.get(True)
+    assert isinstance(on_block, dict)
+    assert on_block["schedule"] == [{"cron": "20 */6 * * *"}]
+
+    dispatch_inputs = on_block["workflow_dispatch"]["inputs"]
+    assert dispatch_inputs["workflow"]["type"] == "choice"
+    assert dispatch_inputs["workflow"]["default"] == "scratch"
+    assert dispatch_inputs["workflow"]["options"] == EXPECTED_WORKFLOWS
+    assert dispatch_inputs["min_nodes"]["default"] == "1"
+
+    assert data["permissions"] == {"contents": "write"}
+    assert data["concurrency"] == {"group": "xflow-ci", "cancel-in-progress": False}
+
+    job = data["jobs"]["run-xflow"]
+    assert job["runs-on"] == "ubuntu-latest"
+    assert job["timeout-minutes"] == 45
+
+    steps = job["steps"]
+    uses_list = [s.get("uses") for s in steps if s.get("uses")]
+    assert "actions/checkout@v7" in uses_list
+    assert "actions/setup-python@v7" in uses_list
+    assert uses_list.count("actions/cache@v6") >= 2
+    assert "actions/upload-artifact@v7" in uses_list
+
+    # Per-line secret masking for multi-line XFLOW_EXTRA_SUBSCRIPTIONS + API/release tokens
+    run_step = next(s for s in steps if s.get("id") == "xflow_run")
+    run_script = run_step["run"]
+    assert "while IFS= read -r sub_line" in run_script
+    assert "::add-mask::${trimmed}" in run_script
+    assert "::add-mask::${GREYNOISE_API_KEY}" in run_script
+    assert "::add-mask::${XFLOW_GH_RELEASE_TOKEN}" in run_script
+    assert "--config xflow_ci/config.yaml" in run_script
+    assert "--meta-out xflow_ci/results/run_meta.json" in run_script
+
+    # Conflict-proof 4-attempt push loop gated on publish_output == 'true'
+    publish_step = next(s for s in steps if "Publish xflow.txt" in s["name"])
+    assert publish_step["if"] == "steps.xflow_run.outputs.publish_output == 'true'"
+    pub_script = publish_step["run"]
+    assert "for attempt in 1 2 3 4" in pub_script
+    assert 'git fetch origin "${BRANCH}"' in pub_script
+    assert 'git reset --hard "origin/${BRANCH}"' in pub_script
+    assert "git add xflow.txt" in pub_script
+    assert "git push origin" in pub_script
+
+    # Artifact upload runs always
+    upload_step = next(s for s in steps if s.get("uses") == "actions/upload-artifact@v7")
+    assert upload_step["if"] == "always()"
+    assert upload_step["with"]["path"] == "xflow_ci/results/"
+    assert upload_step["with"]["retention-days"] == 7
+
+    # Zero overlap with sync.yml files
+    for forbidden in FORBIDDEN_SYNC_FILES:
+        assert forbidden not in raw_text
+
+
+def test_ci_config_and_gitignore_contract():
+    """Verify xflow_ci/config.yaml defaults and .gitignore WAL/binary exclusions."""
+    cfg = load_config(XFLOW_CI_ROOT / "config.yaml")
+    assert cfg.general.node_prefix == "xFlowOnline"
+    assert cfg.paths.output_file.name == "candidate_xflow.txt"
+    assert cfg.paths.database_path.name == "xrayflow.db"
+    assert cfg.paths.subscriptions_file.name == "subscriptions.txt"
+
+    gi_path = XFLOW_CI_ROOT / ".gitignore"
+    assert gi_path.is_file()
+    gi_lines = {line.strip() for line in gi_path.read_text(encoding="utf-8").splitlines() if line.strip()}
+    assert "data/xrayflow.db*" in gi_lines
+    assert "bin/xray" in gi_lines
+    assert "results/*" in gi_lines
+    assert "!results/.gitkeep" in gi_lines
+    assert "__pycache__/" in gi_lines
+
+
+def test_all_seven_ci_workflow_presets_have_no_absent_input_dependency():
+    """Audit all 7 presets: no 'input' source, bounded caps, valid stages, unified exports."""
+    workflows_dir = XFLOW_CI_ROOT / "workflows"
+    for wf_name in EXPECTED_WORKFLOWS:
+        wf_path = workflows_dir / f"{wf_name}.yaml"
+        assert wf_path.is_file(), f"Missing preset: {wf_path}"
+        wf = PipelineEngine.load_workflow(wf_path)
+        assert wf.name == wf_name
+        stages = wf.get_stages()
+        assert stages
+
+        for sc in stages:
+            assert sc.stage in STAGE_REGISTRY
+            create_stage(sc.stage, sc.params)
+
+        ingest_stage = next(s for s in stages if s.stage == "ingest")
+        from_sources = ingest_stage.params.get("from", [])
+        assert "input" not in from_sources, f"{wf_name}.yaml must not depend on absent data/input.txt"
+
+        export_stage = next(s for s in stages if s.stage == "export")
+        if wf_name in PUBLISHING_WORKFLOWS:
+            assert export_stage.params.get("target_file") == "output"
+            remark_stages = [s for s in stages if s.stage == "remark"]
+            assert remark_stages, f"{wf_name}.yaml must format remarks with xFlowOnline prefix"
+            assert "{prefix}" in remark_stages[0].params.get("template", "")
+        else:
+            assert export_stage.params.get("target_file") is None
+            assert export_stage.params.get("export_subrank_csv") == "results/ranked_subscriptions.csv"
+
+
+def test_seed_data_files_are_sanitized_and_isolated():
+    """Ensure subscriptions.txt excludes pfs_servers.txt and xflow.txt, and data has zero secrets."""
+    subs_path = XFLOW_CI_ROOT / "data" / "subscriptions.txt"
+    blacklist_path = XFLOW_CI_ROOT / "data" / "blacklist.txt"
+    assert subs_path.is_file()
+    assert blacklist_path.is_file()
+
+    subs_text = subs_path.read_text(encoding="utf-8")
+    active_urls = [
+        line.strip()
+        for line in subs_text.splitlines()
+        if line.strip() and not line.strip().startswith("#")
+    ]
+    assert active_urls
+    assert "https://raw.githubusercontent.com/pourih/pfs-servers-list/refs/heads/main/storage.txt" in active_urls
+    assert "https://raw.githubusercontent.com/HakurouKen/free-node/refs/heads/main/public" in active_urls
+    assert all("pfs_servers.txt" not in u for u in active_urls)
+    assert all("xflow.txt" not in u for u in active_urls)
+    assert all("token=" not in line.lower() for line in subs_text.splitlines())
+
+    bl_text = blacklist_path.read_text(encoding="utf-8")
+    assert "://" not in bl_text
+    assert "token=" not in bl_text.lower()

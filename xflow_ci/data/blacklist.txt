@@ -1,0 +1,591 @@
+201.58.178.236
+48.102.202.183
+13.141.37.2
+8.216.9.190
+47.91.16.50
+
+8.209.249.205
+8.211.132.94
+8.216.0.168
+8.216.3.160
+8.216.6.19
+8.216.7.48
+8.216.11.25
+8.216.15.46
+8.216.15.55
+8.216.16.98
+8.216.17.52
+8.216.18.173
+31.77.13.166
+47.74.0.207
+47.74.9.21
+47.74.17.125
+47.74.41.139
+47.74.49.154
+47.91.18.202
+48.102.174.147
+48.102.201.124
+201.58.178.197
+lesson15.schoolpizorbz.xyz
+lesson67.schoolpizorbz.xyz
+
+82.38.31.49  # Banned Google Region: IR
+51642d53b3af2f5ca1a350bbeeafc0d7acba02802358ef235294e90cdca92096  # Banned Google Region: IR
+82.38.31.184  # Banned Google Region: IR
+c6e5c73b932def954e76543f8f3613027425120db9a84afe717161efe954e580  # Banned Google Region: IR
+82.38.31.207  # Banned Google Region: IR
+b795972cc89267b9f6375b5765257920a9cc937fdfff37d08601b9a32b023cc0  # Banned Google Region: IR
+82.38.31.180  # Banned Google Region: IR
+548937b562065d8a8cbd69d7f8450bb926a0e6db1588fc62c2caa8f4f423a5b4  # Banned Google Region: IR
+82.38.31.219  # Banned Google Region: IR
+bc2179b6128f16c537f4697be7fd697bc4d6e664faf774c7830590eb78d527b1  # Banned Google Region: IR
+82.38.31.182  # Banned Google Region: IR
+a9b44264be6788534217c23417bf4752cd225a3109a37136206204156ad77a48  # Banned Google Region: IR
+82.38.31.195  # Banned Google Region: IR
+6fb3a0034e2e83c7a44f5e60acfd56748056b06eb9b335ca50d76d257d2aa248  # Banned Google Region: IR
+82.38.31.48  # Banned Google Region: IR
+7c449849a23214dc44a30e63fa53d628f87a8c630f59b832027ab43110ae8da8  # Banned Google Region: IR
+82.38.31.208  # Banned Google Region: IR
+125eca4bd34f44b4f183319123924ee4593132d5bc3552e97f93e5ec5761f22a  # Banned Google Region: IR
+82.38.31.193  # Banned Google Region: IR
+8b51c651601802e4ba7607fe35f4c2ced55ba118ac79cecf179e18670dfe3f0a  # Banned Google Region: IR
+82.38.31.62  # Banned Google Region: IR
+1a4fec1e94776b06fb5bf87ac99b57dd644e4be65ff1a4890b81daaca2738d61  # Banned Google Region: IR
+82.38.31.200  # Banned Google Region: IR
+3e34534a9cb071851c7f9b6ce0f729299fb58ce49488ad26349cfdbbccbf9d3c  # Banned Google Region: IR
+82.38.31.183  # Banned Google Region: IR
+146d4be47fcf1f0e8eaffd9673a786d099ee62bd59a999cff0486adcd73330a6  # Banned Google Region: IR
+82.38.31.201  # Banned Google Region: IR
+259fe3bd2663f9f649b74b04113badfaba66b9a3d725fdad31d73c69dde1b099  # Banned Google Region: IR
+82.38.31.165  # Banned Google Region: IR
+e067be2d8ac5e1039c878d67754fb6c8e1a2b404898bf860d27fa5782f668e9a  # Banned Google Region: IR
+82.38.31.194  # Banned Google Region: IR
+8c91d5b923620cf844c226f08ae20a8500ce20c05daedaa786106b8ff73cf067  # Banned Google Region: IR
+178.83.185.156  # Banned Google Region: IR
+6fe022af446298153a5de381fa3f5f06470eb2aefb1ddbc6e58a3cb084a0fb37  # Banned Google Region: IR
+193.29.139.198  # Banned Google Region: IR
+7832dd39d827c3700d1b38a4d17253ee35e0423d17ea0706eee3cab615b70731  # Banned Google Region: IR
+82.38.31.185  # Banned Google Region: IR
+2c35e786ccef731fa29cb1332ab867edd2f068f6fa33c278473bd0be79dfd9d4  # Banned Google Region: IR
+82.38.31.216  # Banned Google Region: IR
+053623bfb638edc543f678fbece7530e6934a3dd8c27b98a6378273f1f033ead  # Banned Google Region: IR
+82.38.31.35  # Banned Google Region: IR
+4dc1d716ae263d4b98daa994df4c141886cecbde1d23464fbaaa3d8b3b5c26a7  # Banned Google Region: IR
+82.38.31.217  # Banned Google Region: IR
+ced486cb1b624501a935943ab128ec3b5d6eb1c03e1a1b05b6fb1aac13e0e498  # Banned Google Region: IR
+82.38.31.189  # Banned Google Region: IR
+f0cccd6e0b3f4e3d0af272c2c7d2d2742f92e6264680268aeecb444b9c03252f  # Banned Google Region: IR
+193.29.139.223  # Banned Google Region: IR
+fc29338bccff796ee76913673ec658e411f8d19d3bc40f4f9dbb825992f32656  # Banned Google Region: IR
+193.29.139.168  # Banned Google Region: IR
+d10d87dde515c21024d817cd78e3208f90c74d8033b978c2f88bf53dd13ad4fa  # Banned Google Region: IR
+198.244.202.215  # Banned Google Region: IR
+7fbce76f77a1eb41e2fcd0277ddd0f520b7bec34cda9e651ebb9eacf40cbd44f  # Banned Google Region: IR
+185.176.206.9  # Banned Google Region: IR
+76219a1202ddebb6b29246df5892970f0e2aa6714047a73c4214215e03ad05ec  # Banned Google Region: IR
+156.67.120.205  # Banned Google Region: IR
+6e425df191de073a38778bc06ba27b72557b77f641888f997ead95c39c4926b4  # Banned Google Region: IR
+82.38.31.181  # Banned Google Region: IR
+9b82df13c83dd948c7489aef69a434acd0b2a815910d6b44fc803a6105a86da6  # Banned Google Region: IR
+82.38.31.47  # Banned Google Region: IR
+a18b56e1d5c7f5081e2602cc46df36ae38ded0e3cda000dbae7b95d8f7e7a817  # Banned Google Region: IR
+82.38.31.218  # Banned Google Region: IR
+458f70b31ec8daeba9c302acd46496ec05e600863d3eae451c780332b35468fd  # Banned Google Region: IR
+82.38.31.202  # Banned Google Region: IR
+ca34aa5c8067acdb74a2c714c516e0c5cd6cb466670f11f3a3ca3c2761d1069f  # Banned Google Region: IR
+82.38.31.187  # Banned Google Region: IR
+13e5132b25f518899aa754743b6e7bb0c19a385baf806bdadc16191b3558d90d  # Banned Google Region: IR
+82.38.31.157  # Banned Google Region: IR
+3723ec8f58f3add56e8734664ed29d70756006f8926b902a689579b0b7ec208e  # Banned Google Region: IR
+82.38.31.66  # Banned Google Region: IR
+0261759055f63c269ae408ccd7b242815e24fc3df66a22c419a49e06ae41d6f0  # Banned Google Region: IR
+82.38.31.190  # Banned Google Region: IR
+727929437c10e1c15f32cda2540f383480d460da3dec2a7399cadfa4e91082e7  # Banned Google Region: IR
+82.38.31.162  # Banned Google Region: IR
+d76b670a4013d7bc42bc65366343758551e7985b2770d74f4e2ebef5ff1e0fd5  # Banned Google Region: IR
+82.38.31.156  # Banned Google Region: IR
+7c84bbd557b31d8b43ec55e918f0b4367960891a6175110d5279e4a71139bee5  # Banned Google Region: IR
+185.226.172.8  # Banned Google Region: IR
+7334c5b692c5dd261ab003da9dfe658c724869ba28f69a11914b90bdff716c12  # Banned Google Region: IR
+94.156.250.148  # Banned Google Region: IR
+e441edfbcd90e882057121c30f595b2a3d243d5aabfd5236d16ee9800fc4760f  # Banned Google Region: IR
+130.49.189.158  # Banned Region: RU
+659974c6aa65075e9c766eceeeeb2d36ba035ce9c632fcbebd8abd4e29735b92  # Banned Region: RU
+79.127.184.104  # Banned Google Region: IR
+504006e573ac346d8d59cdbc45d3686f84c976af8e844e4f305d9e83aaf977a8  # Banned Google Region: IR
+198.98.53.130  # Banned Google Region: IR
+a412595e83354844a8c26b0b3b0fe8b42f251030a2e5e8a1e2bda6d2a58415c3  # Banned Google Region: IR
+82.38.31.220  # Banned Google Region: IR
+60edc219fa28905a242d5c29589260d0520d8f7071c5fa1569b7b5a28c6c7500  # Banned Google Region: IR
+82.38.31.186  # Banned Google Region: IR
+61c3cc0a62e3ecdc32f1047e17742d69ec40af2d5a633b7309e29463c4daf919  # Banned Google Region: IR
+82.38.31.203  # Banned Google Region: IR
+54867f38a32d7078920c091e7b83403b8b4589c611bca754c4dfb90041bc858e  # Banned Google Region: IR
+138.197.89.234  # Banned Google Region: IR
+3bb8c13fa22fcfc315d573074de7039c02217f2dd8762cf9b85880962676e7e8  # Banned Google Region: IR
+185.176.204.18  # Banned Google Region: IR
+3446b77d5cbb77cfb2378a93ec6efe2a27bf2e9f9e578b27c067ac30ce220a9e  # Banned Google Region: IR
+82.38.31.212  # Banned Google Region: IR
+8e4a88b219294583c9c5bbc63142e15ef6c235f110bed676289e949294c5ae3a  # Banned Google Region: IR
+193.151.160.9  # Banned Google Region: IR
+43df170829321fc9b41fe94e5f4cff1a57b16348b3e2d792322585ff1f51c3a1  # Banned Google Region: IR
+82.38.31.192  # Banned Google Region: IR
+eaafe59dce206f5b48cd18985dcb519d125ee66cfcfa06349b88d28ca78e6716  # Banned Google Region: IR
+57.129.113.16  # Banned Google Region: RU
+09c29de7c75f212119fe082c5c61d3ebb5136a92824eea7dc75c37207c887292  # Banned Google Region: RU
+193.29.139.235  # Banned Google Region: IR
+00c26738f858c44650c473bd93766a4e7066e9185eb2df2bbb475cf0e3d360c6  # Banned Google Region: IR
+82.38.31.206  # Banned Google Region: IR
+e1b3a6fa9f3b9b59d0d66507428956a7d11109a7a3bb07de2fd30cff84fbe6bb  # Banned Google Region: IR
+82.38.31.191  # Banned Google Region: IR
+e29c6289e1f71adece1354437b2c1b1062dc410337981b5290b32309547b655e  # Banned Google Region: IR
+82.38.31.39  # Banned Google Region: IR
+84b543023e1313b5d5687e7a7171f705aac1aaf227a2f00d97d266de2c5c8593  # Banned Google Region: IR
+82.38.31.214  # Banned Google Region: IR
+e90634b57cf5fa0183f36bd1752766a457458d1cc64e048cf0a87e1c330b8687  # Banned Google Region: IR
+82.38.31.61  # Banned Google Region: IR
+6834e631e7b147f5863033a2305f7507885f0da5a359218ffb91b25ebfe824b1  # Banned Google Region: IR
+82.38.31.46  # Banned Google Region: IR
+cdc5b91c2393bc12cfef1706631eedc2a28073d9c3069878f036677c546a2f20  # Banned Google Region: IR
+82.38.31.215  # Banned Google Region: IR
+5c194204ef541276c20372ea23a03bd1ff70d89e97e76d32bbbe690068603000  # Banned Google Region: IR
+82.38.31.204  # Banned Google Region: IR
+0620de270a25548ee07cf8fedb56d27fc29163d4f732e8966a323ec3f3838adb  # Banned Google Region: IR
+198.244.201.129  # Banned Google Region: IR
+2b43eab3db0fad04aafcc523b509d3803bd457dfb0c6803d2381d83687da394f  # Banned Google Region: IR
+82.38.31.213  # Banned Google Region: IR
+0c1e7aaf7c42d3045b62c613c64e306183bafb68cc18ee9f97641513c7759074  # Banned Google Region: IR
+216.106.178.169  # Banned Google Region: IR
+3bee4d9bebec1150b9cd6d8f5991e63f7b4f27dfc732c5bf73e590c2626f9bd7  # Banned Google Region: IR
+57.131.27.21  # Banned Google Region: IR
+cc2897d9c563102ba578923085220c64f946c5cc3990a909ad46ac9adb12fc58  # Banned Google Region: IR
+38.91.107.49  # Banned Google Region: IR
+3f3bf603dd9d8274460663e99e65230197b0bad231ec0d014075b8736e2a1a7e  # Banned Google Region: IR
+15.204.246.108  # Banned Google Region: IR
+be2df11bb91fb46f50526eea2eb0de036ab1d64151f141a092b31b4adeffd7c0  # Banned Google Region: IR
+152.53.1.57  # Banned Google Region: IR
+6d0328227603c087770e685de43f9fa9238a474ab7e2858be23872e536f60ae6  # Banned Google Region: IR
+213.176.92.148  # Banned Region: HK
+00466119c3d911aa5e60759ed626e52007918505e4ea853a05e20ce797ea5e22  # Banned Region: HK
+82.38.31.205  # Banned Google Region: IR
+745975d6952bc3584d1af71afb85578dfb087df378abb9c4193a3b5ad7f7b2c7  # Banned Google Region: IR
+45.86.51.18  # Banned Google Region: IR
+a60679c89c046925ab030a7c332cdd3022d569d987f84e6ab323eefc782b549f  # Banned Google Region: IR
+15.204.246.107  # Banned Google Region: IR
+cb93d090889321294a2bd476eff28062393755a98511fa274ab3cab416adc969  # Banned Google Region: IR
+95.215.201.18  # Banned Google Region: IR
+9997bce347d91397b5a38bf580c1d0673a934602b484079685c03e242305b46c  # Banned Google Region: IR
+150.241.75.79  # Banned Google Region: RU
+4a46bb8d14a4114d125982dac2978f36fca7fc79fb00ce71ead6a2d1e4545156  # Banned Google Region: RU
+app-ms-38.ecom-ai-solutions.com  # Banned Google Region: RU
+0d8f8d54c954c9960fb6b5b1d187f4e461901777b92c6c50f420ccfcd038e5e8  # Banned Google Region: RU
+129.146.77.248  # Banned Google Region: IR
+8ffa25512da8bba997d5339acec9de71e2fd53d789d8be3aa171c5b4d04d7404  # Banned Google Region: IR
+47.244.120.197  # Banned Region: HK
+25527d03a39d78c3cb0df83c4005a0d942ae5525ca8950638fa25b1a87927a7b  # Banned Region: HK
+latvia-1.shared-download.vip  # Banned Google Region: RU
+3228334996f9cef8e324b52266bb4fdba6e77851497c0d0ac732ab1767611494  # Banned Google Region: RU
+mintleaf.moltex.click  # Banned Google Region: RU
+e51e3adb819e10fa8ba7869843d86efca158d832fd907b7158a3566cf3321a62  # Banned Google Region: RU
+77.232.140.7  # Banned Google Region: IR
+2e973b8b6ce53caab2c57584b9b2aebc4203f810016880f1a74213320200ec13  # Banned Google Region: IR
+185.156.19.7  # Banned Google Region: IR
+b841fa24fe61104b3f7775367100553aa958a2979a7f01916c8dac1cb77fec3e  # Banned Google Region: IR
+156.243.246.7  # Banned Google Region: IR
+6bc43be626ccdfad2786b81ca8162212d7e001858d878fcf941865bfd01e64fb  # Banned Google Region: IR
+46.202.30.7  # Banned Google Region: IR
+b2be3586bdc2b70c55f97b3ce807db24d0d8caf69d175a3f8d94481d0a31e788  # Banned Google Region: IR
+185.225.195.7  # Banned Google Region: IR
+8dfd016379a0b59945bae90e4f770a1f7c685f9dafa59d8eb515582a0b6a8902  # Banned Google Region: IR
+ww13.levikogjgfdd.ir  # IPv6 Exit IP: 2604:2dc0:200:26ce::
+ecfac63d496e178dca9b6b54eb16795160661b1b62e7d80c8f3dacdbf485e959  # IPv6 Exit IP: 2604:2dc0:200:26ce::
+sg.075661.xyz  # IPv6 Exit IP: 2603:c024:450c:77ce:a458:ffca:f1e:1932
+5b4338bd09c25c51a043106f52f4df175733262b1636b89395b1aa5067c5bc57  # IPv6 Exit IP: 2603:c024:450c:77ce:a458:ffca:f1e:1932
+202.50.253.90  # Rotating Exit IP: 80.174.118.88 -> 80.174.118.87
+10800233a0d6793ee96b9239be58f31eef911cdd7c8434b9387a4e87dcf12950  # Rotating Exit IP: 80.174.118.88 -> 80.174.118.87
+202.50.253.18  # Rotating Exit IP: 80.174.118.148 -> 80.174.118.15
+08bbae71ad8909ae127211cfd8d77b516d1dc669d5397b00c68ab2b2c6302f74  # Rotating Exit IP: 80.174.118.148 -> 80.174.118.15
+202.50.253.45  # Rotating Exit IP: 80.174.118.38 -> 80.174.118.42
+ddf5f4b930cd3322def9fc00643c8b5623fa21605a3a0503ad34d6f4b92e44f3  # Rotating Exit IP: 80.174.118.38 -> 80.174.118.42
+202.50.253.63  # Rotating Exit IP: 80.174.118.58 -> 80.174.118.60
+2cce28cc28cc7c3a24e8767e783bf988a30dd845250f806dded570f913fbee5e  # Rotating Exit IP: 80.174.118.58 -> 80.174.118.60
+82.110.60.9  # Rotating Exit IP: 51.241.209.4 -> 51.241.209.6
+19d524211389475eb6f23ebac6d3adc43b2fc6d9c08127c82c1c909e3b3dddac  # Rotating Exit IP: 51.241.209.4 -> 51.241.209.6
+185.164.175.81  # Rotating Exit IP: 185.162.118.8 -> 185.162.118.6
+9276fc0e9827570a25e5d7a9c3c98c07de99efc0bb70d8c02b3d53f9fc9c1daa  # Rotating Exit IP: 185.162.118.8 -> 185.162.118.6
+202.50.253.72  # Rotating Exit IP: 80.174.118.68 -> 80.174.118.69
+3407d2c2661cde45ffd7f48682baae4c0087c30c4e212f2b0cce26bdd621c1f5  # Rotating Exit IP: 80.174.118.68 -> 80.174.118.69
+202.50.253.27  # Rotating Exit IP: 80.174.118.151 -> 80.174.118.24
+36a538c4e1a3c68eb84b608ad50de7934b87def9f5d51e90c7e0da0f6323ee89  # Rotating Exit IP: 80.174.118.151 -> 80.174.118.24
+202.50.253.99  # Rotating Exit IP: 80.174.118.99 -> 80.174.118.96
+aa8f4eb89858965deb3df79c998d34efd17848b5adbd3dba35aab20ca21ea6c6  # Rotating Exit IP: 80.174.118.99 -> 80.174.118.96
+202.50.253.54  # Rotating Exit IP: 80.174.118.48 -> 80.174.118.51
+dc6af1cf4a84905a511132a15f46b9ed3cb11518d4ee0f50b990cd0363105c75  # Rotating Exit IP: 80.174.118.48 -> 80.174.118.51
+202.50.253.36  # Rotating Exit IP: 80.174.118.153 -> 80.174.118.33
+ce2008dc7312df5b5b41a508e58bcb258ac25cc24c65dd2e94e47fc4a1223ee2  # Rotating Exit IP: 80.174.118.153 -> 80.174.118.33
+142.202.51.22  # GreyNoise: Malicious Activity
+28609be8b112e2bbe3b76b7dbae619b32f4e1e9c5aac2eb4d32b707e466a4247  # GreyNoise: Malicious Activity
+167.17.64.175  # GreyNoise: Internet Scanning Noise (unknown)
+cd5323d9a16eee1fe0a10f0344732fef3e888f63ba7bc753fe5ad84b8ebc9b4d  # GreyNoise: Internet Scanning Noise (unknown)
+23.230.52.119  # GreyNoise: Internet Scanning Noise (suspicious)
+90c6a400eeb01f1c025f7892252ecd58b83d428b5e9b3bf7762011ead417c0aa  # GreyNoise: Internet Scanning Noise (suspicious)
+23.162.152.245  # GreyNoise: Internet Scanning Noise (suspicious)
+8b0ebbbd9faccf91f1a497f5f5408de9efe13a70ef31f9e800498bea5d3004d4  # GreyNoise: Internet Scanning Noise (suspicious)
+158.173.24.73  # GreyNoise: Internet Scanning Noise (suspicious)
+280101e74d9dfb756089c1203d7ad81d34cdc0063cfabf5bd70cb121da60e534  # GreyNoise: Internet Scanning Noise (suspicious)
+172.99.189.142  # GreyNoise: Internet Scanning Noise (suspicious)
+2c651dce4989b43ab2f71e1a7d1826a7f0c018044a9a7f20172ffb437316e6d2  # GreyNoise: Internet Scanning Noise (suspicious)
+38.114.120.221  # GreyNoise: Internet Scanning Noise (suspicious)
+a6a1dd2fa601b779f9f7a2abafb1c8dbfd82f3a618b3ae52a969b81bd8222b18  # GreyNoise: Internet Scanning Noise (suspicious)
+82.38.31.199  # GreyNoise: Malicious Activity
+6a50aaaf4bb3a387bbce4a1fba1003a9f7411cf45d087682706bbec881c316fe  # GreyNoise: Malicious Activity
+167.17.64.27  # GreyNoise: Malicious Activity
+5812fff5a5e4698720cdffc23bc1b9eeb80435e6752d3101348a3b493ea04b41  # GreyNoise: Malicious Activity
+23.166.88.127  # GreyNoise: Internet Scanning Noise (suspicious)
+d5b7eef2f2ff84530c2f973aee28d8f2c9a64d8aa8307959a78745868826557f  # GreyNoise: Internet Scanning Noise (suspicious)
+167.17.64.22  # GreyNoise: Internet Scanning Noise (suspicious)
+126da40c75c621b067f92b780e9e1a7c992bdfb36a95171ab2b48ffa1e6cb5eb  # GreyNoise: Internet Scanning Noise (suspicious)
+23.162.152.22  # GreyNoise: Malicious Activity
+924a9af6cdef0050851c91cd03512a214ffec8c5a46ac039e4edad85a73c0dda  # GreyNoise: Malicious Activity
+186.190.215.251  # GreyNoise: Internet Scanning Noise (suspicious)
+bdce56c7582ef1060c86441efa7495b2a2f0ba972459da49dc724e5dd848b3a9  # GreyNoise: Internet Scanning Noise (suspicious)
+202.50.253.81  # GreyNoise: Internet Scanning Noise (unknown)
+84774ba5d47c4d9cb2c48af0c6fbd4a1855f6b832b2b47d56e1386be1365de67  # GreyNoise: Internet Scanning Noise (unknown)
+151.241.19.29  # GreyNoise: Internet Scanning Noise (suspicious)
+d5f060fc2d5db4a4358aeb9010fb7c99497ecc95700e956759354331d89564cc  # GreyNoise: Internet Scanning Noise (suspicious)
+38.109.228.110  # GreyNoise: Internet Scanning Noise (unknown)
+63f0810b76253cbae3bc2b3bd98ba616fde12778a8fcdd309d11657eef3754b4  # GreyNoise: Internet Scanning Noise (unknown)
+23.162.200.198  # GreyNoise: Malicious Activity
+b11f95e1016f1b6945dc3c9a048aeb894e6b917032da93b9dd6a30fbaf6e2a2c  # GreyNoise: Malicious Activity
+51.222.141.125  # GreyNoise: Malicious Activity
+f964882713108cbf00fbc17e7a988a4d6cc3b528feea27f39c920a7e132efaa0  # GreyNoise: Malicious Activity
+138.199.55.243  # GreyNoise: Malicious Activity
+8209bdcd9ebd629dbe646c0cda3ceca8fd7f0d98e2e29d6485a1cc5d962a2058  # GreyNoise: Malicious Activity
+108.181.88.2  # GreyNoise: Internet Scanning Noise (suspicious)
+5a87e121047a0b9263c27290f84924bcac20389f19c5827f3ba68185f5771e7e  # GreyNoise: Internet Scanning Noise (suspicious)
+151.241.19.36  # GreyNoise: Internet Scanning Noise (unknown)
+0f6cb08afbb2fceca7dc6cfb1238c2001258d27468b5fbff4ad319b51c541fa1  # GreyNoise: Internet Scanning Noise (unknown)
+15.204.246.132  # GreyNoise: Internet Scanning Noise (unknown)
+b5ff82cd6fe9cc5f3a977f8116f7abc957655dbaabbe968de091c14c22386496  # GreyNoise: Internet Scanning Noise (unknown)
+149.40.57.138  # GreyNoise: Internet Scanning Noise (suspicious)
+1212f18d7ecedbdf1d60a128cbe7fcf9fd9859653a5b691385c287d7c292e635  # GreyNoise: Internet Scanning Noise (suspicious)
+38.91.107.57  # GreyNoise: Internet Scanning Noise (unknown)
+cd04a494c2d5e731320a760ced2606a27578aa305fc3a41d3c3444545a826bd8  # GreyNoise: Internet Scanning Noise (unknown)
+167.88.63.99  # GreyNoise: Malicious Activity
+c7da908f8c409afb67abf94b26c92125a4993bfbe0c8c11ef67bd3e00c9f6aeb  # GreyNoise: Malicious Activity
+162.251.62.31  # GreyNoise: Malicious Activity
+648f5b09cd33631ad6c6a06da83f6dde4800bc3bf8fff7ad87475060c40c0acd  # GreyNoise: Malicious Activity
+149.40.57.135  # GreyNoise: Internet Scanning Noise (suspicious)
+ea8e1f1cf42b6b09cccf363c716ec3f525d028ac3ed4c2fa6c9171060cfda4fb  # GreyNoise: Internet Scanning Noise (suspicious)
+37.19.198.244  # GreyNoise: Malicious Activity
+365758269901d748bbff6e6f720ac26d573d4b3a522ef37b9a01fab4d8d9c046  # GreyNoise: Malicious Activity
+134.195.196.211  # GreyNoise: Malicious Activity
+51e03029c1039995b4332ee0b6ee246320c8de79da8b5d278c5678cc30c6ea64  # GreyNoise: Malicious Activity
+84.20.27.183  # GreyNoise: Internet Scanning Noise (unknown)
+f75238a6418ffe40bb3f51e78f828ca8935817455ef993c9215887678ed40cf0  # GreyNoise: Internet Scanning Noise (unknown)
+38.22.17.214  # GreyNoise: Internet Scanning Noise (suspicious)
+4faf4079f6a79f0203bd618d76e3c8279e3b9c24c1b0be47a41559c19a5f7c9d  # GreyNoise: Internet Scanning Noise (suspicious)
+38.91.107.188  # GreyNoise: Internet Scanning Noise (suspicious)
+0ca6a6183e41322ffaef0a75f98e9e07f5a8970ddf09ba54ce0e49e002e2365f  # GreyNoise: Internet Scanning Noise (suspicious)
+66.163.113.9  # GreyNoise: Internet Scanning Noise (unknown)
+18646e0966115b460133e162aca792f938119a76e4bb58f0f3bc1d2896ad14d9  # GreyNoise: Internet Scanning Noise (unknown)
+38.99.82.34  # GreyNoise: Internet Scanning Noise (unknown)
+0b11c04249481b688a02743a02206990df6bb785e741136fa8fc3a40f183b6a6  # GreyNoise: Internet Scanning Noise (unknown)
+23.150.152.38  # GreyNoise: Malicious Activity
+edd8f990707f8abb0957607354df9e3204157262ad9547f683746942d29b60ec  # GreyNoise: Malicious Activity
+137.184.89.151  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+1fd37599e3c16339e27a0314f23c74d898c5248d592ac737e9c91f1485129ffd  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+149.88.106.73  # GreyNoise: Internet Scanning Noise (suspicious)
+5407ce1cba12a4652d313326c5f0a3235c0975c57d4a9dc4152c1ffde3f86c89  # GreyNoise: Internet Scanning Noise (suspicious)
+149.88.23.207  # GreyNoise: Internet Scanning Noise (suspicious)
+f1de34839352226e5f482d544f8f862a4463b0e6132ff4bf4742a6c054ef1038  # GreyNoise: Internet Scanning Noise (suspicious)
+108.181.121.170  # GreyNoise: Malicious Activity
+54efe9e5b0443238059ad5a89f52f2099887e049cdd65789ac78ebf78b2bb545  # GreyNoise: Malicious Activity
+172.111.38.72  # GreyNoise: Internet Scanning Noise (suspicious)
+01153e2af137322cbe93692202a14764c7655a58b8210130020af020feccc638  # GreyNoise: Internet Scanning Noise (suspicious)
+141.98.101.178  # GreyNoise: Internet Scanning Noise (suspicious)
+12bf626aea0d0455d52592b7e932808d43c74332b2146a92a819030099dbcee8  # GreyNoise: Internet Scanning Noise (suspicious)
+141.98.101.182  # GreyNoise: Internet Scanning Noise (suspicious)
+1e648ac870d7471b6d266b4cc08bf8501fe26bfb7e055eb6c3450f7af1c9e2b4  # GreyNoise: Internet Scanning Noise (suspicious)
+141.98.101.181  # GreyNoise: Internet Scanning Noise (suspicious)
+fa4d454fab8b784be87ad6acad6c92806b06e5789b26970e209785af93ea9779  # GreyNoise: Internet Scanning Noise (suspicious)
+184.107.106.77  # GreyNoise: Internet Scanning Noise (suspicious)
+fcb3a09b5ea2a675274487bb1d7009bd5c55338207133018aea5a49233a13779  # GreyNoise: Internet Scanning Noise (suspicious)
+156.146.38.169  # GreyNoise: Scanning Activity Observed (Trust Level 2)
+57f1e7fa4650c06624f6ecfa28dc1c15dc39fab7c51dcbaa910ccb4a0f2e0788  # GreyNoise: Scanning Activity Observed (Trust Level 2)
+67.220.85.46  # GreyNoise: Malicious Activity
+b2c5a79894b70435a03972079ea2c6f5067c03fc4605373f5f7659d8ead5194c  # GreyNoise: Malicious Activity
+51.222.12.127  # GreyNoise: Internet Scanning Noise (suspicious)
+0f5be1877573386363fb2c2ff1a49a96837067f24022da3f248dc31c3f2f0557  # GreyNoise: Internet Scanning Noise (suspicious)
+169.197.140.247  # GreyNoise: Malicious Activity
+c828b3667afcb97db09cf5091225beed472dfdf6603a7dcdaa730e2023572c28  # GreyNoise: Malicious Activity
+107.181.155.27  # GreyNoise: Internet Scanning Noise (unknown)
+b2150be16b6f1f0b25c562e3bcc1628ef6c38fdad7efbb29bb3186a953daadbb  # GreyNoise: Internet Scanning Noise (unknown)
+94.130.237.57  # GreyNoise: Internet Scanning Noise (suspicious)
+dd7d20be502431b46efc3ec5671b412a51b27df60c42317654252d6748c81927  # GreyNoise: Internet Scanning Noise (suspicious)
+38.22.17.129  # GreyNoise: Internet Scanning Noise (unknown)
+91a9c05304b80a7d945adfd3b07d20f4c347bd7ff29537befe525005619d7f93  # GreyNoise: Internet Scanning Noise (unknown)
+156.146.38.170  # GreyNoise: Malicious Activity
+1eb9f58a93eacfbff1030b562742a39971d64ac286a5bf4fed045c6550a944e2  # GreyNoise: Malicious Activity
+149.40.57.134  # GreyNoise: Internet Scanning Noise (suspicious)
+44c3e275e1c05b4cd02850ddaf7789d24117dc205cf1e6dfa5aca6b2a409c179  # GreyNoise: Internet Scanning Noise (suspicious)
+149.22.95.183  # GreyNoise: Internet Scanning Noise (suspicious)
+90c95f3f31e6eab01b71c62f36c4f488885b7177dc8598fdd83c3f64dbe1ea06  # GreyNoise: Internet Scanning Noise (suspicious)
+38.110.1.246  # GreyNoise: Malicious Activity
+7a55993e7245c18c2590ef72e0ffc999907f690be1ad9c4b2bb839d0539e90c9  # GreyNoise: Malicious Activity
+38.121.43.231  # GreyNoise: Internet Scanning Noise (suspicious)
+2dc0e7ada00765f28482418a35171303956b0806437a09e10fba0ef97bab5f07  # GreyNoise: Internet Scanning Noise (suspicious)
+67.220.73.178  # GreyNoise: Internet Scanning Noise (suspicious)
+ea50fab84c32594e3c57ad829ccffb568ecc1aab77902eb36b1e2e2830702eeb  # GreyNoise: Internet Scanning Noise (suspicious)
+140.238.2.250  # GreyNoise: Malicious Activity
+aec8b35c7260b718409f19779152fc29e7c7a64b804e37e9966ccc89393c786b  # GreyNoise: Malicious Activity
+47.245.40.193  # GreyNoise: Internet Scanning Noise (unknown)
+17098737e56b839673bf812f37e8539b6e46b8293ed38e2bc7658c8570c21d39  # GreyNoise: Internet Scanning Noise (unknown)
+149.88.107.47  # GreyNoise: Internet Scanning Noise (suspicious)
+73efd8b3709cff3697e32e87e9095cf4696a77c5b7f57d1adf828de7b8cec7ea  # GreyNoise: Internet Scanning Noise (suspicious)
+149.88.106.74  # GreyNoise: Internet Scanning Noise (suspicious)
+1a30bbda11b642544f2a916935c04ccf94498c693f91539647311a375da41e57  # GreyNoise: Internet Scanning Noise (suspicious)
+149.88.23.202  # GreyNoise: Internet Scanning Noise (suspicious)
+d1d93d064d5884d8d555d4f7ccc308d039c2b5cd7cd76b141b00780a8d0591ae  # GreyNoise: Internet Scanning Noise (suspicious)
+8.216.9.142  # GreyNoise: Internet Scanning Noise (unknown)
+aa4882f9f37f5e521f140c78eea9273ea6d57d18b1d684fb8d02f4e7c574826f  # GreyNoise: Internet Scanning Noise (unknown)
+149.88.107.74  # GreyNoise: Internet Scanning Noise (suspicious)
+0baec8ec04d82f0ed682ae6ccb6598fd80d049f73a26f398ccb67260ba9d6921  # GreyNoise: Internet Scanning Noise (suspicious)
+38.121.43.18  # GreyNoise: Internet Scanning Noise (suspicious)
+0d6e6f154a615dc53b4267a515d710fd8e1306e14b148fcf38839aff66af96d8  # GreyNoise: Internet Scanning Noise (suspicious)
+84.17.41.2  # GreyNoise: Malicious Activity
+19ca57d5fc147b4f64e706eb0a3b997ea79297817e7b454b54dd9e6d8de1104b  # GreyNoise: Malicious Activity
+169.197.142.68  # GreyNoise: Internet Scanning Noise (unknown)
+bfe65ab8b49157172a5cab243fc274924c176f5c81d24aae4c2761787777aeab  # GreyNoise: Internet Scanning Noise (unknown)
+8.216.19.169  # GreyNoise: Internet Scanning Noise (unknown)
+f664ed9687408f8c9466bfeec05cdb8b595eb35e05d64b03e0154e321484421d  # GreyNoise: Internet Scanning Noise (unknown)
+102.133.165.160  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+9f16223d87caf12c2e6b7aadccfc8c456380177056a39223faa14076bfc2dead  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+213.202.208.199  # GreyNoise: Internet Scanning Noise (suspicious)
+f167b849330b0174bbb54905d7d4df1695bf056ea7304de81363f3a35f76bde9  # GreyNoise: Internet Scanning Noise (suspicious)
+217.60.57.76  # GreyNoise: Internet Scanning Noise (unknown)
+49d00ae00a9df7b7b5e739dde92c2222a4b57548e15447425686b4ed6685fe72  # GreyNoise: Internet Scanning Noise (unknown)
+free-amsterdam-node-1.cloudwidecdn.com  # GreyNoise: Malicious Activity
+80dec63848b8960b1eea2430c59ec5e807ef32417f56868e3bd9a78e33e04000  # GreyNoise: Malicious Activity
+169.197.142.22  # GreyNoise: Internet Scanning Noise (suspicious)
+368f2d5168fe5a950ec5509231c1e1210323053fdd1ba184bd1235e104a6cdb3  # GreyNoise: Internet Scanning Noise (suspicious)
+102.37.156.224  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+4f697fd9355354301cb8102f45990c9a8f52d4d9a1c812bebd7c16f055843628  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+129.154.61.196  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+beba4ff649e532761b3a7a0f6cf6fefae7a7965c3106d99dca2344547ba0ed9f  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+119.46.51.45  # GreyNoise: Malicious Activity
+077420a6bf4c8d4867d7197756e0b3233ce6c044841de18f7675fdb1a2928c37  # GreyNoise: Malicious Activity
+149.22.87.204  # GreyNoise: Internet Scanning Noise (suspicious)
+09197f015a89fda63fa880391dd9bf399688366ed398c7befb13c8a91fd98470  # GreyNoise: Internet Scanning Noise (suspicious)
+51.222.200.165  # GreyNoise: Internet Scanning Noise (unknown)
+5e5b0df5fc181673cd23ed40b120cf63de4ffac7213d98e7d07d51dfb535b331  # GreyNoise: Internet Scanning Noise (unknown)
+108.158.198.3  # GreyNoise: Internet Scanning Noise (unknown)
+4c134df775db6cd6907c8c88020718d976117a4b76b608ff0db16ad731793c43  # GreyNoise: Internet Scanning Noise (unknown)
+211.233.33.228  # GreyNoise: Internet Scanning Noise (suspicious)
+60b852f6fec2242246effa06450451f969391716e1e86226ba3024034792b618  # GreyNoise: Internet Scanning Noise (suspicious)
+149.22.87.241  # GreyNoise: Internet Scanning Noise (unknown)
+d8356c9c27dff2b7e2cc1361c3a03f461a5e654ea11cb772258e82bc3a7638fc  # GreyNoise: Internet Scanning Noise (unknown)
+149.22.87.240  # GreyNoise: Internet Scanning Noise (unknown)
+5f9920f9b6b6522519bfb036340d483a335671735cd3062567004c7fdfa27cf0  # GreyNoise: Internet Scanning Noise (unknown)
+15.204.247.244  # GreyNoise: Internet Scanning Noise (unknown)
+c999a09656bc7c62a8449aba145146e52178be9f6b33f612a42dd2888979e1ff  # GreyNoise: Internet Scanning Noise (unknown)
+89.167.2.185  # GreyNoise: Internet Scanning Noise (suspicious)
+ecad079b76dd7994c146a4d633db04d92bcb66a2c6b1852b9f423b29534bf314  # GreyNoise: Internet Scanning Noise (suspicious)
+47.74.40.243  # GreyNoise: Internet Scanning Noise (suspicious)
+c0e3c79c27d712230522aa3fcd27c8b1483b4ed2cc967d43102cbe8207df5e8f  # GreyNoise: Internet Scanning Noise (suspicious)
+51.222.136.236  # GreyNoise: Malicious Activity
+48e10943261245c4f840919ee084368e367071bf124e3af835d9800e46b8472e  # GreyNoise: Malicious Activity
+in.smrtai.top  # GreyNoise: Internet Scanning Noise (unknown)
+dda4195a639fb8e9599e82c729b5b246c3b6a9a64c63ba7f64c1c5e07386d23d  # GreyNoise: Internet Scanning Noise (unknown)
+67.220.95.3  # GreyNoise: Internet Scanning Noise (suspicious)
+997253c5d42981580e00070abaf66f1002e1dabf454cc393f929acf27372a060  # GreyNoise: Internet Scanning Noise (suspicious)
+sg-vm.5577472.xyz  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+d31ecbd1f05fc66b75e9a9117094494d125546aca71e6ac6f4999c6d01562ce5  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+185.145.99.41  # GreyNoise: Internet Scanning Noise (unknown)
+1fd720d5dc8525130d19551a03ee6be5f7403a4834a06b6e364e1d4682657ce2  # GreyNoise: Internet Scanning Noise (unknown)
+13.141.36.10  # GreyNoise: Internet Scanning Noise (suspicious)
+107b1e36af461b6b2b61fe608814990ecb3df2c481b7f6d8edc1b2646812aa72  # GreyNoise: Internet Scanning Noise (suspicious)
+45.207.207.25  # GreyNoise: Internet Scanning Noise (suspicious)
+9e65678b471d3c776cc72a186d37c30709657fc1140fb1ae29cd660cd24116ca  # GreyNoise: Internet Scanning Noise (suspicious)
+8.209.198.176  # GreyNoise: Internet Scanning Noise (unknown)
+0ad9b85a2d0b25a3d1bee839ba5842709690b327df810228fb7ea84e42bcd789  # GreyNoise: Internet Scanning Noise (unknown)
+104.21.44.113  # GreyNoise: Internet Scanning Noise (suspicious)
+f71590c29de0654fb0df35d2b6bab1b7887f36891fc074da5d0b598adb8c2004  # GreyNoise: Internet Scanning Noise (suspicious)
+82.38.31.176  # Banned Google Region: IR
+e76646520755d2e52f40563c65816cbb8851372cac52b40130a0a782cf89a8ab  # Banned Google Region: IR
+193.108.116.98  # Banned Google Region: IR
+1ecbcd4b74ddec70059699e81b741c0a512701e69ec2adbddc938854b4aebc49  # Banned Google Region: IR
+82.38.31.178  # Banned Google Region: IR
+fe54d079110a82bf79a6f2cb6a338da45dc20d9512605dd8c77620cd0f6bdcc5  # Banned Google Region: IR
+216.172.144.199  # Banned Google Region: RU
+a8ae4c3351c15b8238c031dfa0b33947e57e96099a5e503a80b3fbc48487626f  # Banned Google Region: RU
+200.102.179.179  # Banned Google Region: IR
+3bcbb302fb576d6922dfe95babde587df55984a858faac2d0732442f2c3cec63  # Banned Google Region: IR
+193.29.139.147  # Banned Google Region: IR
+3b62173d379bfc40565466101de54d1f76f30c572e87b6d4e0f41ddeb2ab0ce6  # Banned Google Region: IR
+135.148.42.13  # Banned Google Region: IR
+a309e415d35085f8808aebc69e53729fa2923cbda59115ae5b5c19f0ed969817  # Banned Google Region: IR
+193.29.139.132  # Banned Google Region: IR
+1cb97f0975c93021ff163b8327b3aa3035daf5e74499bdeb4c13d6f70775695d  # Banned Google Region: IR
+193.151.163.18  # Banned Google Region: IR
+ced202743133b0ca171cf324e0fdc8561ce430e3f847908533ecda0ef428e4fe  # Banned Google Region: IR
+185.213.23.63  # Banned Google Region: IR
+0c8df9d421b0745552671568ac7ae89ffdd65612ae0b47a15f7b402725e53df7  # Banned Google Region: IR
+185.215.132.9  # Banned Google Region: IR
+bf76803d041f798674d13a39fa94091525e28d3409c6a71e5992f088e0bbc31c  # Banned Google Region: IR
+13.143.167.51  # Banned Google Region: RU
+b2490de3b21c462b74ccc372fef6785f2938efa3f5acda4d57df154d7b263f61  # Banned Google Region: RU
+149.40.57.133  # Banned Google Region: IR
+58d19b49c5167cb38c47735ee810ee0ef77a680cd651a7f86d58dd3749edc1ac  # Banned Google Region: IR
+45.95.232.233  # Banned Google Region: RU
+275413a486e40d5412817eb031097d2ae8ed71412ef33bab1cf20d66e2896998  # Banned Google Region: RU
+66.163.125.120  # Banned Google Region: IR
+e17c0579e24726b5786d00915df4eeb6b1bec5cccdba5a5906f3f9b7513f72fd  # Banned Google Region: IR
+194.87.69.12  # Banned Google Region: RU
+197776b9dc8dbf191f4c20ef762890f5dbfdfd0dd437d17ebd09aa598e3321f7  # Banned Google Region: RU
+138.124.86.230  # Banned Google Region: IR
+ceef9fca40ddc9e4b4bf56c8faab648632db22f3d7272cf7305b3ac36dc563f6  # Banned Google Region: IR
+lesson7.schoolpizorbz.xyz  # Banned Google Region: RU
+24f50872415f537505647f74f4b37433de744526353df2dc8a6e9c27203bdf5c  # Banned Google Region: RU
+45.89.105.218  # Banned Google Region: RU
+7f1a085f7e16643938a99facf157c626d08416da17cb6de45935cb3cd2705003  # Banned Google Region: RU
+uk1.connectsuite.org  # IPv6 Exit IP: 2001:41d0:801:2000::508a
+7a82a497d9505fe8e73e95da28230eb702669ce9a6dd659600ecf7afb469017f  # IPv6 Exit IP: 2001:41d0:801:2000::508a
+193.151.160.18  # Rotating Exit IP: 193.151.160.141 -> 193.151.160.142
+0d0786fa124d7404dea44c7f618831f4c31108daa1422c2e2752e4648800e7f4  # Rotating Exit IP: 193.151.160.141 -> 193.151.160.142
+kuruish.org  # Rotating Exit IP: 82.117.225.12 -> 216.106.187.60
+b3c68050403ee722c9e3ce52351f5576f675ff42e35c4579e8fbd1e114782266  # Rotating Exit IP: 82.117.225.12 -> 216.106.187.60
+66.163.113.197  # Rotating Exit IP: 216.106.187.60 -> 82.117.225.12
+91a79affcfc2120ce42c50c0a338b55674e9f566ee4d09bf3a03132263b57cd3  # Rotating Exit IP: 216.106.187.60 -> 82.117.225.12
+82.38.31.198  # GreyNoise: Malicious Activity
+de741bcf9a12282bc0fe8fb917de7b51b9df0219a465eccb197a41fb887be6c7  # GreyNoise: Malicious Activity
+108.158.198.2  # GreyNoise: Internet Scanning Noise (unknown)
+a48198d596fae77735ef5eaabd11e81a2f11f273d43c07f69548ff65531af00e  # GreyNoise: Internet Scanning Noise (unknown)
+164.37.224.51  # GreyNoise: Internet Scanning Noise (suspicious)
+c8629df56ada6261d3100996758428a47728e3eab8fdcd7c2b1486831b385300  # GreyNoise: Internet Scanning Noise (suspicious)
+66.163.117.245  # GreyNoise: Internet Scanning Noise (unknown)
+9d437bd7d9163b15911911273d6b199fc93c37862a8c20c9b0030d841d5d6cc9  # GreyNoise: Internet Scanning Noise (unknown)
+178.105.180.142  # GreyNoise: Internet Scanning Noise (suspicious)
+a9f02aacbfdc192add06d817b9f51fd74e33a689f37fa07505774a30ccec65fe  # GreyNoise: Internet Scanning Noise (suspicious)
+37.19.198.160  # GreyNoise: Internet Scanning Noise (suspicious)
+8d0f763cfebe4c374b20e8c4859720fa67697cf32acd694ea76e1b0f8b0c9b81  # GreyNoise: Internet Scanning Noise (suspicious)
+15.204.246.111  # GreyNoise: Internet Scanning Noise (suspicious)
+a1141c17fc66eea28caa3a5ee09459cca523b8979c6f260d6122244aa0288966  # GreyNoise: Internet Scanning Noise (suspicious)
+38.91.100.39  # GreyNoise: Malicious Activity
+f8101dd6c79844ecee1f1c7e3d2b046b4f82ab7d89ef45a87b25793c6d36c7a1  # GreyNoise: Malicious Activity
+108.181.121.178  # GreyNoise: Internet Scanning Noise (unknown)
+dc698e1e76ebf2ca4bbf662fb8af3073a11247cd965b8e7bec2d55de163f3e9a  # GreyNoise: Internet Scanning Noise (unknown)
+38.121.43.225  # GreyNoise: Internet Scanning Noise (suspicious)
+67cdc22acc6431bd1c0349d1a6050731fcb29f84763c1150d41eda6746f7ddc3  # GreyNoise: Internet Scanning Noise (suspicious)
+38.91.107.19  # GreyNoise: Internet Scanning Noise (unknown)
+4ddb05377f256ed5dab3c82e5c7dd3d63d41afc00aaaa7513963862169764325  # GreyNoise: Internet Scanning Noise (unknown)
+48.103.231.2  # GreyNoise: Malicious Activity
+75cf702e12d09feca7b54aae2d65685a285f0ab621a1d69627c279e395d86db3  # GreyNoise: Malicious Activity
+37.19.198.243  # GreyNoise: Internet Scanning Noise (suspicious)
+2462ad8a92a7d7c95a90492f628fdb41958a02ac6bf100f3780419f134d285e1  # GreyNoise: Internet Scanning Noise (suspicious)
+134.195.198.163  # GreyNoise: Internet Scanning Noise (unknown)
+7c3adab8bff090d6ee3dea55c5ca707ae2b51fe9456c37dedbc4fb0439b8c7b8  # GreyNoise: Internet Scanning Noise (unknown)
+67.220.73.247  # GreyNoise: Internet Scanning Noise (unknown)
+5032d5d7a308d37d8e6ebe185c7f3364572687158220cf4e73dc3e4c301736ec  # GreyNoise: Internet Scanning Noise (unknown)
+37.19.198.236  # GreyNoise: Malicious Activity
+ddae49576b964ba48a974eeb49f606cc1cd3ffa1803f1d7b6530052456e96054  # GreyNoise: Malicious Activity
+38.22.17.219  # GreyNoise: Internet Scanning Noise (suspicious)
+ba29ff82332ac17a1ead4d3792421e3224b4f4a104b09a727e09588be7fbb14d  # GreyNoise: Internet Scanning Noise (suspicious)
+172.111.36.123  # GreyNoise: Internet Scanning Noise (suspicious)
+4b7ce1637087308753d42f952d3e5d8622d59f5bc1241d3fe4767abc71336b23  # GreyNoise: Internet Scanning Noise (suspicious)
+185.230.230.18  # GreyNoise: Malicious Activity
+29a7d46791da879edb389d067568462c8007181d264fd5a80b35b404ae2d760d  # GreyNoise: Malicious Activity
+129.146.143.80  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+e83debbdfd39330aba40f273fbe54e831e4c60058f94b79c7e82bbf5c3a66bd7  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+8.209.197.190  # GreyNoise: Internet Scanning Noise (unknown)
+c8c3d48de036e8781d350f2b4f9e7eabb51aac8b6072ae634fc2d6817abc9ffa  # GreyNoise: Internet Scanning Noise (unknown)
+161.33.20.255  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+5e54a13ffb95d43900691e88b238bbe4ac984c9b2a074782be0ae650bcf98238  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+lists.soloramtin.cyou  # GreyNoise: Internet Scanning Noise (unknown)
+816b75800e11cf92bc87dfca826f3d73e38b237e4f846475570d6b8bad3495f0  # GreyNoise: Internet Scanning Noise (unknown)
+169.255.56.148  # GreyNoise: Internet Scanning Noise (unknown)
+4461ceafdad720b44c953cc0f97a59835828134b26ef2cfdea55f53b24f8443c  # GreyNoise: Internet Scanning Noise (unknown)
+57.129.76.233  # Banned Google Region: IR
+9747cc187c046477055ee735e9086faf10509ae07c89e75194164f747ebc3968  # Banned Google Region: IR
+40.160.86.43  # Banned Google Region: IR
+53dcfba2d4a307dd47a9a5c490bddd1a3eab40964a9241e7e083ec9629ed7e69  # Banned Google Region: IR
+216.105.168.18  # Banned Google Region: RU
+8acd54c25fb3d60c5fa4f8aa748855cb5cc5390e491138c2c047ddaa677ef92b  # Banned Google Region: RU
+136.234.10.229  # Banned Google Region: RU
+7192414f27a8973c0cb43f8116397d09ecda1dc1a8e19b0b65e543ee4db9ac82  # Banned Google Region: RU
+45.88.176.223  # Banned Google Region: RU
+2904f68910de5001fe8f4edba7f7588c6889ef791866e844321d471c74361a9c  # Banned Google Region: RU
+38.107.234.57  # Banned Google Region: IR
+693e04aa14c605ca2e6e2bafd8c963e32b4a918999b19acd515a220cbdf7b763  # Banned Google Region: IR
+150.241.87.52  # Banned Google Region: IR
+dd35897252def348685096d59c77a3a69468c9b75fe2d96556ce501480c5be5a  # Banned Google Region: IR
+82.38.31.179  # Banned Google Region: IR
+c09e49bcc78e3ea3899da253ecf83b3ab8605c4ded97121b4e301c769cb65dda  # Banned Google Region: IR
+195.206.235.202  # Rotating Exit IP: 79.182.59.14 -> 79.182.59.184
+b3a2b1c4131ebd65892fa424c8f6f74cd97fca27c09785cbbb1e1e82612cc650  # Rotating Exit IP: 79.182.59.14 -> 79.182.59.184
+185.255.115.103  # Rotating Exit IP: 79.182.59.14 -> 79.182.59.184
+12745b819e7c234f7aacd8355c1b774daf3b0f735dd6b7ec1584f6568284e5e7  # Rotating Exit IP: 79.182.59.14 -> 79.182.59.184
+153.56.229.207  # Rotating Exit IP: 79.182.59.14 -> 79.182.59.184
+6db0153d3a705530e76dfaf676a0844c53c2f2c38eaeaa9202d1551f21761c53  # Rotating Exit IP: 79.182.59.14 -> 79.182.59.184
+news.bushyjenz.cyou  # GreyNoise: Internet Scanning Noise (suspicious)
+de88994798c0e4f58e9a3f29e9ffb54d433c1c242ac6bb4f8c550b024ff714c0  # GreyNoise: Internet Scanning Noise (suspicious)
+79.182.39.135  # GreyNoise: Internet Scanning Noise (suspicious)
+75af226dd6384ae228236762b0b29942a327eedde4a606a1d833676d6a8148d3  # GreyNoise: Internet Scanning Noise (suspicious)
+23.166.88.189  # GreyNoise: Internet Scanning Noise (suspicious)
+219c3eddca2076cdb9c4e0a1788e58ff2e6a79dccdb689ecdfab95b176d8d28e  # GreyNoise: Internet Scanning Noise (suspicious)
+108.181.133.138  # GreyNoise: Internet Scanning Noise (unknown)
+f5eee5915e14b7939f49634e36b7e982a0d876d5170800be7cadf13b3e8526d2  # GreyNoise: Internet Scanning Noise (unknown)
+156.146.38.168  # GreyNoise: Scanning Activity Observed (Trust Level 2)
+725e530c34b776997747b4fc967383c27a9313ebaef5fdf72973b01b77283b95  # GreyNoise: Scanning Activity Observed (Trust Level 2)
+167.88.63.39  # GreyNoise: Internet Scanning Noise (suspicious)
+2f007dac5cae8ed3dd6f2a139dcd4f5cd52c25dd5df52abbed9144922753ab1b  # GreyNoise: Internet Scanning Noise (suspicious)
+38.64.138.135  # GreyNoise: Internet Scanning Noise (unknown)
+e59319769f2780a7a64b712ca8d380490b9147186302d9a77ff0279459d4903c  # GreyNoise: Internet Scanning Noise (unknown)
+8.209.249.190  # GreyNoise: Internet Scanning Noise (suspicious)
+8a97a6caa4e6518f445600a0d18382a47aef80840da715a9c74cb9459ddebe8a  # GreyNoise: Internet Scanning Noise (suspicious)
+146.56.112.110  # GreyNoise: Malicious Activity
+33c8a833988407a57173f79d28e4ed30f03e60783f7f6655814880a7c7ea0568  # GreyNoise: Malicious Activity
+172.105.39.124  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+01654e4b22b048b043fb8e21d74505ea283d22f971c1882d943e97b183634a96  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+178.162.254.38  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+fd607c48ba53e5512fab5448c53f3cb53870fa2ebaa3c78c88165b62af909b31  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+15.204.247.206  # GreyNoise: Internet Scanning Noise (unknown)
+56063f11b45e598c86393b01a8c14736f3abf92754092182b15b84300bbeb928  # GreyNoise: Internet Scanning Noise (unknown)
+79.137.99.183  # Banned Google Region: IR
+4b0011c5f659deb9253a668fbc2c66c7f4496baedc1d0b460149cd72c9065878  # Banned Google Region: IR
+2.27.26.144  # Banned Google Region: RU
+73594adb534115b290a2e2578c1caecdf48e753b7c071f4b22a6766cbeaeef52  # Banned Google Region: RU
+45.86.158.201  # Banned Google Region: RU
+11913f5329cd05000b7ddc6c154a3ea138493f712cfa1f4f748de6baa274a1d0  # Banned Google Region: RU
+31.58.212.76  # Banned Google Region: RU
+02c247856a9eda1b26553f5346d9d95d3211916817ea7f10d94a3840db063d9d  # Banned Google Region: RU
+jpa.123069.xyz  # Banned Google Region: IR
+c5a3e171a389e6deb003fcd8849cb64bf3acdc40b8d55e5825aa6a700d4e185d  # Banned Google Region: IR
+147.45.61.144  # Banned Google Region: RU
+0a61617cc1682ab8949854f012d317490775a9cc5b7c7837eeffc4c40e0b4a59  # Banned Google Region: RU
+166.1.18.220  # IPv6 Exit IP: 2605:e440:5::1cc
+b905a31151ec4a3f7ed5eadada8ead66300856a1717097b4be30a121bfc428ae  # IPv6 Exit IP: 2605:e440:5::1cc
+chatgpt.com  # IPv6 Exit IP: 2a09:bac1:2880:f0::3df:27
+cfc581bd39a243f8449e216bd7101f29fa98f2500ce5559ddf8d3757f00b5354  # IPv6 Exit IP: 2a09:bac1:2880:f0::3df:27
+153.56.229.218  # Rotating Exit IP: 79.182.59.39 -> 79.182.59.191
+e5eecf31be22a141ba4d7f4970ac8123616aa03a0871e68891512bd6e2583683  # Rotating Exit IP: 79.182.59.39 -> 79.182.59.191
+108.181.122.170  # GreyNoise: Internet Scanning Noise (suspicious)
+276ae77a5acad78971935d27b8bafec810c428af23f825731b55931be2d86e52  # GreyNoise: Internet Scanning Noise (suspicious)
+15.204.233.41  # GreyNoise: Internet Scanning Noise (suspicious)
+2714179ff25cd8df53379641e403e82022b4cde22860c6dfe54fd6d4c0bfe623  # GreyNoise: Internet Scanning Noise (suspicious)
+hw8.iranichergh.com  # GreyNoise: Internet Scanning Noise (suspicious)
+647737a3d9dbafd14a4ead488c63acb5f78fe9c8fc84b541fe88de9b834ac39c  # GreyNoise: Internet Scanning Noise (suspicious)
+173.244.56.9  # GreyNoise: Malicious Activity
+89840fb1b56cc9bff0db498e2943658a53b8e2a3c683ee16426607b70724207c  # GreyNoise: Malicious Activity
+8.216.7.10  # GreyNoise: Internet Scanning Noise (unknown)
+eb1fe41a70d42fc1732191dcdfd3529b3814225f8a01326dd2729e89246c800b  # GreyNoise: Internet Scanning Noise (unknown)
+fr-free.fastestrelay.com  # GreyNoise: Internet Scanning Noise (suspicious)
+946819bd97e1f6bf3998b1d0ac7f3159660cf04b466992de960b1aa5042e2a32  # GreyNoise: Internet Scanning Noise (suspicious)
+51.79.85.185  # GreyNoise: Internet Scanning Noise (unknown)
+a948821f0810cd8ab6fc5739720784134c57e050e052c1c4f3191b1ea6557e3b  # GreyNoise: Internet Scanning Noise (unknown)
+adheres-scruple.quick-cdn.net  # GreyNoise: Internet Scanning Noise (suspicious)
+1f245bf8f93e10e540850a3c93543539951799e233fd6a5e99603d09ae05b5f3  # GreyNoise: Internet Scanning Noise (suspicious)
+168.110.63.247  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+fa0caf7d25ecb39744f3ef55bbf6597ded7f83139b7cd0734ab713258eef9f3a  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+8.216.4.146  # GreyNoise: Internet Scanning Noise (suspicious)
+847c7a18468ad351cdacd26b7f87f0fae3d84fa9cdda605cb435ce7930c572d6  # GreyNoise: Internet Scanning Noise (suspicious)

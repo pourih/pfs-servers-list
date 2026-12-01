@@ -1,0 +1,168 @@
+name: xFlowOnline Proxy Pipeline
+
+on:
+  schedule:
+    - cron: "20 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      workflow:
+        description: "Preset workflow to execute"
+        required: true
+        default: "scratch"
+        type: choice
+        options:
+          - scratch
+          - audit
+          - identify
+          - stability
+          - greynoise
+          - speed-test
+          - subrank
+      min_nodes:
+        description: "Minimum surviving nodes required to update xflow.txt"
+        required: true
+        default: "1"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: xflow-ci
+  cancel-in-progress: false
+
+jobs:
+  run-xflow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: "xflow_ci/requirements.txt"
+
+      - name: Cache Xray-core binary
+        uses: actions/cache@v6
+        with:
+          path: xflow_ci/bin/xray
+          key: xflow-xray-bin-${{ runner.os }}-${{ runner.arch }}-v1
+
+      - name: Restore SQLite state cache
+        uses: actions/cache@v6
+        with:
+          path: xflow_ci/data/xrayflow.db
+          key: xflow-db-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            xflow-db-${{ runner.os }}-
+
+      - name: Install xflow_ci dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r xflow_ci/requirements.txt
+
+      - name: Run xFlowOnline CI pipeline
+        id: xflow_run
+        env:
+          XFLOW_WORKFLOW: ${{ inputs.workflow || 'scratch' }}
+          XFLOW_MIN_NODES: ${{ inputs.min_nodes || '1' }}
+          GREYNOISE_API_KEY: ${{ secrets.GREYNOISE_API_KEY }}
+          XFLOW_EXTRA_SUBSCRIPTIONS: ${{ secrets.XFLOW_EXTRA_SUBSCRIPTIONS }}
+          XFLOW_GH_RELEASE_TOKEN: ${{ secrets.XFLOW_GH_RELEASE_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+
+          if [ -n "${GREYNOISE_API_KEY:-}" ]; then
+            echo "::add-mask::${GREYNOISE_API_KEY}"
+          fi
+          if [ -n "${XFLOW_GH_RELEASE_TOKEN:-}" ]; then
+            echo "::add-mask::${XFLOW_GH_RELEASE_TOKEN}"
+          fi
+          if [ -n "${XFLOW_EXTRA_SUBSCRIPTIONS:-}" ]; then
+            while IFS= read -r sub_line || [ -n "${sub_line}" ]; do
+              sub_line="${sub_line//$'\r'/}"
+              trimmed="${sub_line#"${sub_line%%[![:space:]]*}"}"
+              trimmed="${trimmed%"${trimmed##*[![:space:]]}"}"
+              if [ -n "${trimmed}" ] && [[ "${trimmed}" != \#* ]]; then
+                echo "::add-mask::${trimmed}"
+              fi
+            done <<< "${XFLOW_EXTRA_SUBSCRIPTIONS}"
+          fi
+
+          python xflow_ci/run_ci.py \
+            --workflow "${XFLOW_WORKFLOW}" \
+            --min-nodes "${XFLOW_MIN_NODES}" \
+            --config xflow_ci/config.yaml \
+            --meta-out xflow_ci/results/run_meta.json
+
+          read_meta() {
+            python -c "import json, sys; data = json.load(open('xflow_ci/results/run_meta.json', encoding='utf-8')); val = data.get(sys.argv[1], ''); print(str(val).lower() if isinstance(val, bool) else ('' if val is None else val))" "$1"
+          }
+
+          echo "publish_output=$(read_meta publish_output)" >> "${GITHUB_OUTPUT}"
+          echo "status=$(read_meta status)" >> "${GITHUB_OUTPUT}"
+          echo "surviving_count=$(read_meta surviving_count)" >> "${GITHUB_OUTPUT}"
+          echo "workflow=$(read_meta workflow)" >> "${GITHUB_OUTPUT}"
+
+      - name: Publish xflow.txt to default branch
+        if: steps.xflow_run.outputs.publish_output == 'true'
+        env:
+          WORKFLOW_NAME: ${{ steps.xflow_run.outputs.workflow }}
+          SURVIVING_COUNT: ${{ steps.xflow_run.outputs.surviving_count }}
+        run: |
+          set -euo pipefail
+
+          STAGED_FILE="xflow_ci/results/candidate_xflow.txt"
+          if [ ! -s "${STAGED_FILE}" ]; then
+            echo "::warning::Staged output '${STAGED_FILE}' is missing or empty; skipping xflow.txt publish."
+            exit 0
+          fi
+
+          STAGE_COPY="${RUNNER_TEMP}/candidate_xflow.txt"
+          cp "${STAGED_FILE}" "${STAGE_COPY}"
+
+          BRANCH="${GITHUB_REF_NAME:-main}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for attempt in 1 2 3 4; do
+            echo "Publish attempt ${attempt}/4 against origin/${BRANCH}..."
+            git fetch origin "${BRANCH}"
+            git reset --hard "origin/${BRANCH}"
+            cp "${STAGE_COPY}" xflow.txt
+
+            git add xflow.txt
+            if git diff --cached --quiet; then
+              echo "xflow.txt already matches remote origin/${BRANCH}; no commit needed."
+              exit 0
+            fi
+
+            git commit -m "chore(xflow): update xflow.txt (${SURVIVING_COUNT} nodes via ${WORKFLOW_NAME})"
+            if git push origin "HEAD:${BRANCH}"; then
+              echo "Published xflow.txt successfully on attempt ${attempt}."
+              exit 0
+            fi
+
+            echo "Push attempt ${attempt} hit a remote race; retrying..."
+            sleep $((attempt * 2))
+          done
+
+          echo "::error::Failed to publish xflow.txt after 4 attempts due to concurrent remote pushes."
+          exit 1
+
+      - name: Upload run artifacts
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: xflow-results-${{ github.run_id }}
+          path: xflow_ci/results/
+          retention-days: 7
+          if-no-files-found: warn
