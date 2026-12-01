@@ -463,3 +463,65 @@ async def test_run_ci_wal_checkpoint_runs_even_on_stage_failure(tmp_path: Path):
     assert checkpoints == ["called"]
     assert "::error::" in out_buf.getvalue()
     assert json.loads(meta_path.read_text(encoding="utf-8"))["status"] == "failed"
+
+
+@pytest.mark.asyncio
+async def test_run_ci_blacklist_delta_tracking_preserves_manual_edits(tmp_path: Path):
+    """Empty run still exports newly auto-blacklisted lines to blacklist_additions.txt without old entries."""
+    cfg_path = _write_test_config(tmp_path)
+    (tmp_path / "data" / "blacklist.txt").write_text("1.2.3.4  # Manual rule\n", encoding="utf-8")
+    wf_path = tmp_path / "workflows" / "bl_delta.yaml"
+    wf_path.write_text(
+        "\n".join(
+            [
+                'name: "bl_delta"',
+                'description: "Blacklist delta test"',
+                "pipeline:",
+                "  - stage: ingest",
+                '    from: ["subscriptions"]',
+                "  - stage: export",
+                '    target_file: "output"',
+            ]
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+    fake_xray = tmp_path / "bin" / "xray"
+    fake_xray.parent.mkdir(parents=True, exist_ok=True)
+    fake_xray.write_text("#!/bin/sh\n", encoding="utf-8")
+    fake_xray.chmod(0o755)
+
+    summary_path = tmp_path / "summary.md"
+    meta_path = tmp_path / "results" / "run_meta.json"
+
+    async def fake_ingest_with_blacklist(self, ctx: PipelineContext) -> PipelineContext:
+        from src.parser.fingerprint import append_to_blacklist
+
+        parsed = parse_uri("vless://77777777-7777-7777-7777-777777777777@203.0.113.88:443?type=tcp#bad")
+        assert parsed is not None
+        append_to_blacklist(ctx.config.paths.blacklist_file, parsed, reason="Banned Region: IR", db=ctx.db)
+        return ctx
+
+    with patch("src.core.binary_manager.BinaryManager.ensure_binary", return_value=fake_xray), patch(
+        "src.pipeline.stages.ingest.IngestStage.execute", new=fake_ingest_with_blacklist
+    ):
+        rc, meta = await run_ci.execute_ci_run(
+            workflow_name=str(wf_path),
+            min_nodes=1,
+            config_path=cfg_path,
+            summary_path=summary_path,
+            meta_out=meta_path,
+            console=Console(file=io.StringIO(), no_color=True, width=110),
+            err_console=Console(file=io.StringIO(), no_color=True, width=110),
+        )
+
+    assert rc == 0
+    assert meta["status"] == "empty"
+    assert meta["publish_output"] is False
+    assert meta["blacklist_additions_count"] == 2  # IP + node_id appended by append_to_blacklist
+    additions_file = tmp_path / "results" / "blacklist_additions.txt"
+    assert additions_file.is_file()
+    additions_txt = additions_file.read_text(encoding="utf-8")
+    assert "1.2.3.4" not in additions_txt
+    assert "203.0.113.88  # Banned Region: IR" in additions_txt
