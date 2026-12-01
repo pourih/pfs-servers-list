@@ -150,7 +150,7 @@ async def execute_ci_run(
         return 1, meta
 
     meta_target = (
-        (Path(meta_out) if Path(meta_out).is_absolute() else cfg.base_dir / Path(meta_out))
+        Path(meta_out)
         if meta_out is not None
         else (cfg.paths.results_dir / "run_meta.json")
     )
