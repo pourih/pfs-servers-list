@@ -94,6 +94,47 @@ def _write_meta_json(meta_path: Path, meta: dict[str, Any]) -> None:
     meta_path.write_text(json.dumps(meta, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
 
+def _blacklist_entry_key(line: str) -> str:
+    """Normalize a blacklist line to its IP/domain/node_id deduplication key."""
+    return line.split("#", 1)[0].strip().lower().strip("[]")
+
+
+def _snapshot_blacklist_keys(blacklist_path: Path) -> set[str]:
+    """Capture normalized blacklist keys present before workflow execution."""
+    if not blacklist_path.is_file():
+        return set()
+    keys: set[str] = set()
+    for line in blacklist_path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        key = _blacklist_entry_key(line)
+        if key:
+            keys.add(key)
+    return keys
+
+
+def _write_blacklist_additions(
+    blacklist_path: Path,
+    pre_keys: set[str],
+    out_path: Path,
+) -> list[str]:
+    """Diff post-run blacklist.txt against pre-run keys and write newly added lines."""
+    if not blacklist_path.is_file():
+        return []
+    added: list[str] = []
+    seen_new: set[str] = set()
+    for line in blacklist_path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        stripped = line.strip()
+        if not stripped:
+            continue
+        key = _blacklist_entry_key(stripped)
+        if key and key not in pre_keys and key not in seen_new:
+            added.append(stripped)
+            seen_new.add(key)
+    if added:
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text("\n".join(added) + "\n", encoding="utf-8", newline="\n")
+    return added
+
+
 async def execute_ci_run(
     workflow_name: str = "scratch",
     min_nodes: int = 1,
@@ -124,6 +165,8 @@ async def execute_ci_run(
         "publish_output": False,
         "output_file": None,
         "csv_file": None,
+        "blacklist_additions_count": 0,
+        "blacklist_additions_file": None,
         "geo_rate_limited": 0,
         "greynoise_rate_limited": 0,
     }
@@ -131,6 +174,7 @@ async def execute_ci_run(
     try:
         cfg = load_config(config_path)
         cfg.ensure_dirs()
+        pre_blacklist_keys = _snapshot_blacklist_keys(cfg.paths.blacklist_file)
         wf_path = resolve_workflow_path(workflow_name, workflows_dir=cfg.base_dir / "workflows")
         if not wf_path.is_file():
             wf_path = resolve_workflow_path(workflow_name)
@@ -279,6 +323,12 @@ async def execute_ci_run(
     finally:
         presenter.close()
         _checkpoint_and_close_db(db)
+        additions_path = cfg.paths.results_dir / "blacklist_additions.txt"
+        added_blacklist = _write_blacklist_additions(
+            cfg.paths.blacklist_file, pre_blacklist_keys, additions_path
+        )
+        meta["blacklist_additions_count"] = len(added_blacklist)
+        meta["blacklist_additions_file"] = str(additions_path) if added_blacklist else None
         _write_meta_json(meta_target, meta)
         write_github_step_summary(resolved_summary, ctx, meta, presenter)
 
