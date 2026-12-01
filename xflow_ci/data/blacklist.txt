@@ -722,3 +722,35 @@ ww11.levikogjgfdd.ir  # GreyNoise: Internet Scanning Noise (suspicious)
 6e88dce3927468cbd4b73c818e549638319d52525e38b5e4d5db7f160f7f3940  # GreyNoise: Internet Scanning Noise (unknown)
 51.222.155.113  # GreyNoise: Malicious Activity
 2280a49ea450f612f6cd8a8e6c0de2192cd383adcc13c68445930c600353fb26  # GreyNoise: Malicious Activity
+144.31.179.240  # Banned Google Region: RU
+03118e33d31333ec11f7c62a65dad82b6bdc4d007ff648b761e7527c849c9dd2  # Banned Google Region: RU
+83.243.86.189  # Banned Google Region: IR
+ff7d45b500f626370523a388c860450626d7e9a680ef2b1cde17887be0586066  # Banned Google Region: IR
+130.12.242.106  # Banned Google Region: RU
+b88844dcd471b0784cb6f6b476c1c983824513673d10803add79cdb5ede9b04b  # Banned Google Region: RU
+150.251.113.34  # Banned Google Region: IR
+bf9f3f6fc4d25098d360e1850ac09621276f5881b5fe686bfc9b7a6b1bf840b6  # Banned Google Region: IR
+15.204.97.197  # IPv6 Exit IP: 2604:2dc0:200:26c5::
+e9657f8cfd6a6af90059cd3f905ffefc6d3de8c79e34f18502f8ca6731818364  # IPv6 Exit IP: 2604:2dc0:200:26c5::
+15.204.97.206  # IPv6 Exit IP: 2604:2dc0:200:26ce::
+3959ff001262f29a55d30a43014e74dc39268cd869d4900469c24738b7b67c12  # IPv6 Exit IP: 2604:2dc0:200:26ce::
+195.206.235.36  # Rotating Exit IP: 164.37.224.229 -> 79.182.55.101
+3ea50d7e61afbfed751756d56e803b88bdb08fd86e097a1ff2643bb4669edba5  # Rotating Exit IP: 164.37.224.229 -> 79.182.55.101
+196.196.204.137  # Rotating Exit IP: 79.182.59.39 -> 79.182.59.191
+5d2662c6abb8adb0a361047108563691fa890b2f81b4554ca7e2dc8f29a0f1f0  # Rotating Exit IP: 79.182.59.39 -> 79.182.59.191
+150.251.143.253  # Rotating Exit IP: 79.182.59.14 -> 79.182.59.184
+cbd4fa01dc7d4b9c75c9d4e967401766a5500b974d15d6e8eeef9a1d8aa4b809  # Rotating Exit IP: 79.182.59.14 -> 79.182.59.184
+188.114.97.1  # Rotating Exit IP: 217.178.19.123 -> 222.150.20.214
+c2f00df29ef489c10ebaeb119e3a8a439a1cee1c4f57d2b2e265f3400c7dbb56  # Rotating Exit IP: 217.178.19.123 -> 222.150.20.214
+86.54.28.75  # GreyNoise: Malicious Activity
+228d05f80ce6fa9517159817ae078cbaea4aa14f52b1256f152a34dae8bf7dbd  # GreyNoise: Malicious Activity
+47.251.108.158  # GreyNoise: Internet Scanning Noise (unknown)
+9083d3eb435dc3c3918e38d426f37e5750a344626c339dbeeb97a1a76560b74e  # GreyNoise: Internet Scanning Noise (unknown)
+199.7.140.201  # GreyNoise: Internet Scanning Noise (suspicious)
+ee927831434b891a2d312629f5c2e53ac19e95330c2ba5c786e97820005c49cd  # GreyNoise: Internet Scanning Noise (suspicious)
+66.70.179.198  # GreyNoise: Internet Scanning Noise (unknown)
+e251c1b925da0d28dcd60763ab2af6b1c7e094e813a72b6252c3a8a7f6486e12  # GreyNoise: Internet Scanning Noise (unknown)
+51.158.206.96  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+0ae8350a51d7f2fba7811b3bec94969fd957872766c39cc9cd2f98c880ffdad2  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+47.74.24.29  # GreyNoise: Internet Scanning Noise (unknown)
+04ce6f7f603e353b62a6edd7e8dd5e3170a6f34716cb443ca83705b6f9bbce7e  # GreyNoise: Internet Scanning Noise (unknown)
