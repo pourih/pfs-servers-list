@@ -821,3 +821,9 @@ cee737512da1eb491e604d30c45076cbf3fec4d06426769bf7e356c5acf17337  # GreyNoise: S
 6a57cca0879df6b5978a4e006d603a0dafd7f516d5f4975d72613f1f9339f872  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
 172.99.189.239  # GreyNoise: Internet Scanning Noise (unknown)
 0b7de50a13e8eebe484accd1bf7200e55f6fc6255879c4f2fe3c7b2fc69e2bd4  # GreyNoise: Internet Scanning Noise (unknown)
+176.126.122.236  # Banned Google Region: IR
+fa272d60a8e2369ad98ce24191a249e3035682c034a7c9a8399bbcae1012bfba  # Banned Google Region: IR
+51.158.206.29  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+4e230b95d750a938c231d0e170aff5ee767bf7c937d026f5954d6431fe39f414  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+20.87.215.106  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+165c757ba5dd44de17d35b68b6a2e901027eb2d96cd2287c72a03f96da4a2978  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
