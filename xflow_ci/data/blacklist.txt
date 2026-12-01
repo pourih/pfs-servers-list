@@ -803,3 +803,21 @@ ea75bb3a2ad231099b158a64563e309f4219ca82fbae52c856aa1424a3ebb0a4  # GreyNoise: S
 1ff84c5b8d1ae8281c9a8ca23a8858f5dd1b5cdb37092466f639242595f8890d  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
 67.220.73.204  # GreyNoise: Malicious Activity
 7ee82e68ef4a60f38f4461d35d566b6d57ffa95b33fb30c9b5d9e8de5b1e6f8e  # GreyNoise: Malicious Activity
+82.38.31.210  # Banned Google Region: IR
+6fc6dcdb50c8b27e72fa7538779a967ffbbebaad4b2313dc554f0ab41d8dfac1  # Banned Google Region: IR
+82.38.31.211  # Banned Google Region: IR
+fb3d64dabdf8a2fcc02917ffa7ae9778204f4719018ef3d7514e55052c9e992f  # Banned Google Region: IR
+179.254.94.184  # Banned Google Region: IR
+c0eefd8dbc9924ea3ec76761aeb679a8fcbffed51a75cc250c2e18e1a7b42562  # Banned Google Region: IR
+141.193.213.21  # Rotating Exit IP: 83.149.90.223 -> 2001:1af8:5301:145:1c00:23ff:fe00:2da0
+f4e97c5dde1e2c4925676c8eac38de4ed4319ca05f3903f1bc55ede3a9c141d8  # Rotating Exit IP: 83.149.90.223 -> 2001:1af8:5301:145:1c00:23ff:fe00:2da0
+50.117.15.225  # GreyNoise: Internet Scanning Noise (unknown)
+ec7f1b4e5923a43d2146a97414132d8a0c761a46a04e88249441a60104ade165  # GreyNoise: Internet Scanning Noise (unknown)
+209.38.42.238  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+1d74e576695f772f5362d6034a1661a757a2d88a612a1b0f99b8cf987bd5e0d1  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+51.158.206.98  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+cee737512da1eb491e604d30c45076cbf3fec4d06426769bf7e356c5acf17337  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+129.151.226.28  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+6a57cca0879df6b5978a4e006d603a0dafd7f516d5f4975d72613f1f9339f872  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+172.99.189.239  # GreyNoise: Internet Scanning Noise (unknown)
+0b7de50a13e8eebe484accd1bf7200e55f6fc6255879c4f2fe3c7b2fc69e2bd4  # GreyNoise: Internet Scanning Noise (unknown)
