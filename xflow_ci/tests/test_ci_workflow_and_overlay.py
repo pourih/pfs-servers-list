@@ -86,8 +86,12 @@ def test_github_workflow_yaml_structure_and_isolation():
     assert "::add-mask::${trimmed}" in run_script
     assert "::add-mask::${GREYNOISE_API_KEY}" in run_script
     assert "::add-mask::${XFLOW_GH_RELEASE_TOKEN}" in run_script
+    # Single-pass metadata extraction using GITHUB_WORKSPACE/xflow_ci/results/run_meta.json
     assert "--config xflow_ci/config.yaml" in run_script
-    assert "--meta-out xflow_ci/results/run_meta.json" in run_script
+    assert 'META_FILE="${GITHUB_WORKSPACE}/xflow_ci/results/run_meta.json"' in run_script
+    assert '--meta-out "${META_FILE}"' in run_script
+    assert "read_meta()" not in run_script
+    assert 'os.environ["GITHUB_OUTPUT"]' in run_script
 
     # Conflict-proof 4-attempt push loop gated on publish_output == 'true'
     publish_step = next(s for s in steps if "Publish xflow.txt" in s["name"])
@@ -181,3 +185,73 @@ def test_seed_data_files_are_sanitized_and_isolated():
     bl_text = blacklist_path.read_text(encoding="utf-8")
     assert "://" not in bl_text
     assert "token=" not in bl_text.lower()
+
+
+def test_xflow_yml_metadata_extraction_under_declared_working_dir(tmp_path: Path):
+    """Execute exact metadata-extraction Python snippet from xflow.yml under step working directory."""
+    import json
+    import os
+    import re
+    import subprocess
+
+    wf_path = OVERLAY_ROOT / ".github" / "workflows" / "xflow.yml"
+    data = yaml.safe_load(wf_path.read_text(encoding="utf-8"))
+    run_step = next(s for s in data["jobs"]["run-xflow"]["steps"] if s.get("id") == "xflow_run")
+    assert "working-directory" not in run_step  # Declared working directory is repository root ($GITHUB_WORKSPACE)
+
+    m = re.search(r"META_FILE=\"\$\{META_FILE\}\" python - <<'PY'\n(.*?)\n\s*PY", run_step["run"], re.DOTALL)
+    assert m is not None, "Could not locate Python metadata extraction heredoc in xflow.yml"
+    import textwrap
+    py_snippet = textwrap.dedent(m.group(1))
+
+    workspace = tmp_path / "repo_root"
+    meta_file = workspace / "xflow_ci" / "results" / "run_meta.json"
+    gh_output = tmp_path / "github_output.txt"
+    gh_output.write_text("", encoding="utf-8")
+
+    # 1. Missing run_meta.json must fail loudly (non-zero exit)
+    env = {
+        **os.environ,
+        "GITHUB_WORKSPACE": str(workspace),
+        "GITHUB_OUTPUT": str(gh_output),
+        "META_FILE": str(meta_file),
+    }
+    workspace.mkdir(parents=True, exist_ok=True)
+    missing_res = subprocess.run(
+        [sys.executable, "-c", py_snippet],
+        cwd=str(workspace),
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    assert missing_res.returncode != 0
+    assert "::error::Missing run metadata file" in missing_res.stderr
+
+    # 2. Populated run_meta.json populates GITHUB_OUTPUT cleanly
+    meta_file.parent.mkdir(parents=True, exist_ok=True)
+    meta_file.write_text(
+        json.dumps(
+            {
+                "publish_output": True,
+                "status": "success",
+                "surviving_count": 5,
+                "workflow": "scratch",
+            }
+        ),
+        encoding="utf-8",
+    )
+    ok_res = subprocess.run(
+        [sys.executable, "-c", py_snippet],
+        cwd=str(workspace),
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    assert ok_res.returncode == 0, ok_res.stderr
+    output_lines = dict(line.split("=", 1) for line in gh_output.read_text(encoding="utf-8").splitlines() if "=" in line)
+    assert output_lines == {
+        "publish_output": "true",
+        "status": "success",
+        "surviving_count": "5",
+        "workflow": "scratch",
+    }
