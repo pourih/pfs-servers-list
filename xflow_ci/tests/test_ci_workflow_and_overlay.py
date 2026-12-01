@@ -76,8 +76,26 @@ def test_github_workflow_yaml_structure_and_isolation():
     uses_list = [s.get("uses") for s in steps if s.get("uses")]
     assert "actions/checkout@v7" in uses_list
     assert "actions/setup-python@v7" in uses_list
-    assert uses_list.count("actions/cache@v6") >= 2
+    assert uses_list.count("actions/cache@v6") == 1
+    cache_step = next(s for s in steps if s.get("uses") == "actions/cache@v6")
+    assert cache_step["with"]["path"] == "xflow_ci/bin/xray"
     assert "actions/upload-artifact@v7" in uses_list
+
+    # Orphan branch xflow-state restore and save steps
+    restore_step = next(s for s in steps if s.get("id") == "restore_state")
+    assert "git fetch --depth=1 origin xflow-state" in restore_step["run"]
+    assert "xflow_ci/data/xrayflow.db" in restore_step["run"]
+
+    save_step = next(s for s in steps if s["name"] == "Save SQLite state to xflow-state")
+    assert save_step["if"] == "success()"
+    save_script = save_step["run"]
+    assert "PRAGMA quick_check;" in save_script
+    assert 'if [ "${CURRENT_STATE_SHA}" != "${BASE_STATE_SHA}" ]' in save_script
+    assert "::warning::origin/xflow-state changed during run" in save_script
+    assert 'git -C "${STATE_DIR}" checkout --orphan xflow-state' in save_script
+    assert 'git -C "${STATE_DIR}" config user.name "github-actions[bot]"' in save_script
+    assert 'git -C "${STATE_DIR}" config user.email "41898282+github-actions[bot]@users.noreply.github.com"' in save_script
+    assert "push --force origin xflow-state" in save_script
 
     # Per-line secret masking for multi-line XFLOW_EXTRA_SUBSCRIPTIONS + API/release tokens
     run_step = next(s for s in steps if s.get("id") == "xflow_run")
@@ -92,15 +110,18 @@ def test_github_workflow_yaml_structure_and_isolation():
     assert '--meta-out "${META_FILE}"' in run_script
     assert "read_meta()" not in run_script
     assert 'os.environ["GITHUB_OUTPUT"]' in run_script
+    assert '"blacklist_additions_count"' in run_script
 
-    # Conflict-proof 4-attempt push loop gated on publish_output == 'true'
+    # Conflict-proof 4-attempt push loop decoupled for xflow.txt OR blacklist.txt
     publish_step = next(s for s in steps if "Publish xflow.txt" in s["name"])
-    assert publish_step["if"] == "steps.xflow_run.outputs.publish_output == 'true'"
+    assert "steps.xflow_run.outputs.publish_output == 'true'" in publish_step["if"]
+    assert "blacklist_additions_count" in publish_step["if"]
     pub_script = publish_step["run"]
     assert "for attempt in 1 2 3 4" in pub_script
     assert 'git fetch origin "${BRANCH}"' in pub_script
     assert 'git reset --hard "origin/${BRANCH}"' in pub_script
     assert "git add xflow.txt" in pub_script
+    assert "git add xflow_ci/data/blacklist.txt" in pub_script
     assert "git push origin" in pub_script
 
     # Artifact upload runs always
@@ -254,4 +275,44 @@ def test_xflow_yml_metadata_extraction_under_declared_working_dir(tmp_path: Path
         "status": "success",
         "surviving_count": "5",
         "workflow": "scratch",
+        "blacklist_additions_count": "",
     }
+
+
+def test_xflow_yml_blacklist_merge_handles_missing_trailing_newline(tmp_path: Path):
+    """Verify the blacklist merge snippet in xflow.yml preserves manual entries and adds newline separator."""
+    import os
+    import re
+    import subprocess
+    import textwrap
+
+    wf_path = OVERLAY_ROOT / ".github" / "workflows" / "xflow.yml"
+    data = yaml.safe_load(wf_path.read_text(encoding="utf-8"))
+    pub_step = next(s for s in data["jobs"]["run-xflow"]["steps"] if "Publish xflow.txt" in s["name"])
+    m = re.search(r"BLACKLIST_COPY=\"\$\{BLACKLIST_COPY\}\" python - <<'PY'\n(.*?)\n\s*PY", pub_step["run"], re.DOTALL)
+    assert m is not None
+    merge_snippet = textwrap.dedent(m.group(1))
+
+    workspace = tmp_path / "repo"
+    bl_target = workspace / "xflow_ci" / "data" / "blacklist.txt"
+    bl_target.parent.mkdir(parents=True, exist_ok=True)
+    # Existing file intentionally lacks trailing newline
+    bl_target.write_text("1.2.3.4  # Manual entry", encoding="utf-8")
+
+    additions_file = tmp_path / "blacklist_additions.txt"
+    additions_file.write_text(
+        "1.2.3.4  # Duplicate should be skipped\n203.0.113.55  # Auto-blacklisted\n",
+        encoding="utf-8",
+    )
+
+    res = subprocess.run(
+        [sys.executable, "-c", merge_snippet],
+        cwd=str(workspace),
+        env={**os.environ, "BLACKLIST_COPY": str(additions_file)},
+        capture_output=True,
+        text=True,
+    )
+    assert res.returncode == 0, res.stderr
+    assert bl_target.read_text(encoding="utf-8") == (
+        "1.2.3.4  # Manual entry\n203.0.113.55  # Auto-blacklisted\n"
+    )
