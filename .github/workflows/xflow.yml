@@ -97,20 +97,36 @@ jobs:
             done <<< "${XFLOW_EXTRA_SUBSCRIPTIONS}"
           fi
 
+          META_FILE="${GITHUB_WORKSPACE}/xflow_ci/results/run_meta.json"
           python xflow_ci/run_ci.py \
             --workflow "${XFLOW_WORKFLOW}" \
             --min-nodes "${XFLOW_MIN_NODES}" \
             --config xflow_ci/config.yaml \
-            --meta-out xflow_ci/results/run_meta.json
+            --meta-out "${META_FILE}"
 
-          read_meta() {
-            python -c "import json, sys; data = json.load(open('xflow_ci/results/run_meta.json', encoding='utf-8')); val = data.get(sys.argv[1], ''); print(str(val).lower() if isinstance(val, bool) else ('' if val is None else val))" "$1"
-          }
+          META_FILE="${META_FILE}" python - <<'PY'
+          import json
+          import os
+          import sys
+          from pathlib import Path
 
-          echo "publish_output=$(read_meta publish_output)" >> "${GITHUB_OUTPUT}"
-          echo "status=$(read_meta status)" >> "${GITHUB_OUTPUT}"
-          echo "surviving_count=$(read_meta surviving_count)" >> "${GITHUB_OUTPUT}"
-          echo "workflow=$(read_meta workflow)" >> "${GITHUB_OUTPUT}"
+          meta_path = Path(os.environ["META_FILE"])
+          if not meta_path.is_file():
+              print(f"::error::Missing run metadata file at {meta_path}", file=sys.stderr)
+              sys.exit(1)
+
+          data = json.loads(meta_path.read_text(encoding="utf-8"))
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as gh_out:
+              for key in ("publish_output", "status", "surviving_count", "workflow"):
+                  val = data.get(key, "")
+                  if isinstance(val, bool):
+                      out_val = str(val).lower()
+                  elif val is None:
+                      out_val = ""
+                  else:
+                      out_val = str(val)
+                  gh_out.write(f"{key}={out_val}\n")
+          PY
 
       - name: Publish xflow.txt to default branch
         if: steps.xflow_run.outputs.publish_output == 'true'
