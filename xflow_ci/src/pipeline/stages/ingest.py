@@ -129,6 +129,52 @@ class IngestStage(Stage):
 
         loaded_files: set[Path] = set()
 
+        def _ingest_local_file(path: Path, source_url: str, deduplicate: bool = True) -> None:
+            nonlocal source_counter
+            if deduplicate and path.resolve() in loaded_files:
+                return
+            t0 = time.perf_counter()
+            try:
+                if deduplicate:
+                    loaded_files.add(path.resolve())
+                content = path.read_text(encoding="utf-8", errors="ignore")
+                uris = extract_uris_from_text(content)
+                parsed_cnt = 0
+                failed_cnt = 0
+                for uri in uris:
+                    parsed = parse_uri(uri)
+                    if parsed:
+                        ingested_candidates.append(NodeCandidate(node=parsed, source_url=source_url))
+                        parsed_cnt += 1
+                    else:
+                        failed_cnt += 1
+                source_counter += 1
+                ctx.event_bus.publish(
+                    IngestProgress(
+                        source=str(path),
+                        source_type="file",
+                        completed=source_counter,
+                        total=0,
+                        extracted_count=len(uris),
+                        parsed_count=parsed_cnt,
+                        failed_parse_count=failed_cnt,
+                        elapsed_ms=round((time.perf_counter() - t0) * 1000.0, 1),
+                    )
+                )
+                logger.info("Ingested %d node(s) from %s file %s.", len(uris), source_url, path)
+            except Exception as err:
+                logger.error("Error reading %s file %s: %s", source_url, path, err)
+                source_counter += 1
+                ctx.event_bus.publish(
+                    IngestProgress(
+                        source=str(path),
+                        source_type="file",
+                        completed=source_counter,
+                        total=0,
+                        error=str(err),
+                    )
+                )
+
         # 2. Load from local nodes file
         if "nodes" in self.from_sources:
             nodes_file = ctx.config.paths.nodes_file
@@ -138,97 +184,15 @@ class IngestStage(Stage):
                 else getattr(ctx.config.paths, "input_file", Path("data/input.txt"))
             )
             if target_nodes.is_file():
-                t0 = time.perf_counter()
-                try:
-                    loaded_files.add(target_nodes.resolve())
-                    content = target_nodes.read_text(encoding="utf-8", errors="ignore")
-                    uris = extract_uris_from_text(content)
-                    parsed_cnt = 0
-                    failed_cnt = 0
-                    for uri in uris:
-                        parsed = parse_uri(uri)
-                        if parsed:
-                            ingested_candidates.append(
-                                NodeCandidate(node=parsed, source_url="local")
-                            )
-                            parsed_cnt += 1
-                        else:
-                            failed_cnt += 1
-                    source_counter += 1
-                    ctx.event_bus.publish(
-                        IngestProgress(
-                            source=str(target_nodes),
-                            source_type="file",
-                            completed=source_counter,
-                            total=0,
-                            extracted_count=len(uris),
-                            parsed_count=parsed_cnt,
-                            failed_parse_count=failed_cnt,
-                            elapsed_ms=round((time.perf_counter() - t0) * 1000.0, 1),
-                        )
-                    )
-                    logger.info("Ingested %d node(s) from local file %s.", len(uris), target_nodes)
-                except Exception as err:
-                    logger.error("Error reading nodes file %s: %s", target_nodes, err)
-                    source_counter += 1
-                    ctx.event_bus.publish(
-                        IngestProgress(
-                            source=str(target_nodes),
-                            source_type="file",
-                            completed=source_counter,
-                            total=0,
-                            error=str(err),
-                        )
-                    )
+                _ingest_local_file(target_nodes, "local")
 
         # 3. Load from shared input file
         if "input" in self.from_sources:
             inp_file = getattr(ctx.config.paths, "input_file", Path("data/input.txt"))
             target_p = inp_file if inp_file.is_file() else ctx.config.paths.nodes_file
-            if target_p.is_file() and target_p.resolve() not in loaded_files:
-                t0 = time.perf_counter()
-                try:
-                    loaded_files.add(target_p.resolve())
-                    content = target_p.read_text(encoding="utf-8", errors="ignore")
-                    uris = extract_uris_from_text(content)
-                    parsed_cnt = 0
-                    failed_cnt = 0
-                    for uri in uris:
-                        parsed = parse_uri(uri)
-                        if parsed:
-                            ingested_candidates.append(
-                                NodeCandidate(node=parsed, source_url="input")
-                            )
-                            parsed_cnt += 1
-                        else:
-                            failed_cnt += 1
-                    source_counter += 1
-                    ctx.event_bus.publish(
-                        IngestProgress(
-                            source=str(target_p),
-                            source_type="file",
-                            completed=source_counter,
-                            total=0,
-                            extracted_count=len(uris),
-                            parsed_count=parsed_cnt,
-                            failed_parse_count=failed_cnt,
-                            elapsed_ms=round((time.perf_counter() - t0) * 1000.0, 1),
-                        )
-                    )
-                    logger.info("Ingested %d node(s) from input file %s.", len(uris), target_p)
-                except Exception as err:
-                    logger.error("Error reading input file %s: %s", target_p, err)
-                    source_counter += 1
-                    ctx.event_bus.publish(
-                        IngestProgress(
-                            source=str(target_p),
-                            source_type="file",
-                            completed=source_counter,
-                            total=0,
-                            error=str(err),
-                        )
-                    )
-            elif not target_p.is_file():
+            if target_p.is_file():
+                _ingest_local_file(target_p, "input")
+            else:
                 ctx.event_bus.publish(
                     StageDiagnostic(
                         stage_name=self.stage_name,
@@ -243,47 +207,7 @@ class IngestStage(Stage):
         if "output" in self.from_sources:
             out_file = getattr(ctx.config.paths, "output_file", Path("data/output.txt"))
             if out_file.is_file():
-                t0 = time.perf_counter()
-                try:
-                    content = out_file.read_text(encoding="utf-8", errors="ignore")
-                    uris = extract_uris_from_text(content)
-                    parsed_cnt = 0
-                    failed_cnt = 0
-                    for uri in uris:
-                        parsed = parse_uri(uri)
-                        if parsed:
-                            ingested_candidates.append(
-                                NodeCandidate(node=parsed, source_url="output")
-                            )
-                            parsed_cnt += 1
-                        else:
-                            failed_cnt += 1
-                    source_counter += 1
-                    ctx.event_bus.publish(
-                        IngestProgress(
-                            source=str(out_file),
-                            source_type="file",
-                            completed=source_counter,
-                            total=0,
-                            extracted_count=len(uris),
-                            parsed_count=parsed_cnt,
-                            failed_parse_count=failed_cnt,
-                            elapsed_ms=round((time.perf_counter() - t0) * 1000.0, 1),
-                        )
-                    )
-                    logger.info("Ingested %d node(s) from output file %s.", len(uris), out_file)
-                except Exception as err:
-                    logger.error("Error reading output file %s: %s", out_file, err)
-                    source_counter += 1
-                    ctx.event_bus.publish(
-                        IngestProgress(
-                            source=str(out_file),
-                            source_type="file",
-                            completed=source_counter,
-                            total=0,
-                            error=str(err),
-                        )
-                    )
+                _ingest_local_file(out_file, "output", deduplicate=False)
 
         # 5. Load from custom files or direct subscription URLs
         remote_urls: list[str] = []
@@ -321,47 +245,7 @@ class IngestStage(Stage):
                 # Local custom file path
                 p = Path(src)
                 if p.is_file():
-                    t0 = time.perf_counter()
-                    try:
-                        content = p.read_text(encoding="utf-8", errors="ignore")
-                        uris = extract_uris_from_text(content)
-                        parsed_cnt = 0
-                        failed_cnt = 0
-                        for uri in uris:
-                            parsed = parse_uri(uri)
-                            if parsed:
-                                ingested_candidates.append(
-                                    NodeCandidate(node=parsed, source_url=str(p))
-                                )
-                                parsed_cnt += 1
-                            else:
-                                failed_cnt += 1
-                        source_counter += 1
-                        ctx.event_bus.publish(
-                            IngestProgress(
-                                source=str(p),
-                                source_type="file",
-                                completed=source_counter,
-                                total=0,
-                                extracted_count=len(uris),
-                                parsed_count=parsed_cnt,
-                                failed_parse_count=failed_cnt,
-                                elapsed_ms=round((time.perf_counter() - t0) * 1000.0, 1),
-                            )
-                        )
-                        logger.info("Ingested %d node(s) from custom path %s.", len(uris), p)
-                    except Exception as err:
-                        logger.error("Error reading custom file %s: %s", p, err)
-                        source_counter += 1
-                        ctx.event_bus.publish(
-                            IngestProgress(
-                                source=str(p),
-                                source_type="file",
-                                completed=source_counter,
-                                total=0,
-                                error=str(err),
-                            )
-                        )
+                    _ingest_local_file(p, str(p), deduplicate=False)
 
         # 4. Sort remote URLs by historical Wilson score if requested
         if remote_urls and self.sort_sources_by_subrank:

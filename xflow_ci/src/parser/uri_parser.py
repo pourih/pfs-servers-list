@@ -7,22 +7,19 @@ import json
 import re
 import urllib.parse
 from dataclasses import dataclass, field
-from typing import Any
 
 from src.parser.fingerprint import generate_node_id
 
+SCHEMES = ("vmess://", "vless://", "trojan://", "ss://", "socks://", "wireguard://")
 URI_REGEX = re.compile(r'((?:vmess|vless|trojan|ss|socks|wireguard)://[^\s<>"\']+)', re.IGNORECASE)
 
 
 def safe_b64decode(payload: str) -> bytes:
-    """Decode standard or URL-safe Base64 with automatic padding repair."""
-    clean = re.sub(r"[\s\r\n]", "", payload)
+    """Decode URL-safe or standard Base64 with tolerant padding."""
+    clean = re.sub(r"[\s\r\n]", "", payload).replace("-", "+").replace("_", "/")
     if not clean:
         return b""
-    clean = clean.replace("-", "+").replace("_", "/")
-    missing = len(clean) % 4
-    if missing:
-        clean += "=" * (4 - missing)
+    clean += "=" * (-len(clean) % 4)
     try:
         return base64.b64decode(clean.encode("ascii", errors="ignore"))
     except (binascii.Error, ValueError):
@@ -30,13 +27,14 @@ def safe_b64decode(payload: str) -> bytes:
 
 
 def safe_b64encode(data: bytes) -> str:
-    """Encode bytes to UTF-8 base64 string without trailing newlines."""
+    """Encode bytes into standard UTF-8 Base64."""
     return base64.b64encode(data).decode("utf-8")
 
 
 @dataclass
 class ParsedNode:
-    """Canonical domain entity representing a parsed proxy node configuration."""
+    """Normalized representation of a parsed proxy URI."""
+
     raw_uri: str
     protocol: str
     address: str
@@ -67,309 +65,134 @@ class ParsedNode:
 
 
 def _split_host_port(netloc: str, default_port: int = 443) -> tuple[str, int]:
-    """Safely split hostname and port from a URL netloc, handling IPv6 brackets."""
+    """Split host and port, handling IPv6 bracket notation cleanly."""
     clean = netloc.strip()
     if not clean:
         return "", default_port
-
     if clean.startswith("[") and "]" in clean:
         host_part, _, port_part = clean.partition("]")
-        host = host_part.lstrip("[")
-        port_str = port_part.lstrip(":")
         try:
-            return host, int(port_str) if port_str else default_port
+            port_str = port_part.lstrip(":")
+            return host_part.lstrip("["), int(port_str) if port_str else default_port
         except ValueError:
-            return host, default_port
-
+            return host_part.lstrip("["), default_port
     if ":" in clean:
         host, port_str = clean.rsplit(":", 1)
         try:
             return host.strip(), int(port_str)
         except ValueError:
             return clean, default_port
-
     return clean, default_port
 
 
-def parse_uri(uri: str) -> ParsedNode | None:
-    """Parse a proxy URI string into a canonical ParsedNode."""
-    clean_uri = uri.strip()
-    if not clean_uri or clean_uri.startswith("#"):
+def _clean_query_token(raw: str) -> str:
+    """Normalize a query value by unquoting, lowercasing, and stripping trailing delimiters."""
+    val = urllib.parse.unquote(raw).lower().strip()
+    for sep in ("?", "#", "%"):
+        val = val.split(sep, 1)[0]
+    return val
+
+
+def _parse_url_node(
+    uri: str,
+    protocol: str,
+    default_security: str = "none",
+    require_credential: bool = True,
+) -> ParsedNode | None:
+    """Parse URL-formatted proxy URIs (vless://, trojan://, and URL-style vmess://)."""
+    try:
+        parsed = urllib.parse.urlparse(uri)
+        query = urllib.parse.parse_qs(parsed.query)
+        netloc = parsed.netloc.split("@")[-1] if "@" in parsed.netloc else parsed.netloc
+        address, port = _split_host_port(netloc, 443)
+        credential = parsed.username or ""
+        if not address or port <= 0 or (require_credential and not credential):
+            return None
+
+        sni = query.get("sni", [""])[0]
+        host = query.get("host", [""])[0]
+        return ParsedNode(
+            raw_uri=uri,
+            protocol=protocol,
+            address=address,
+            port=port,
+            uuid_or_password=credential,
+            security=_clean_query_token(query.get("security", [default_security])[0]) or default_security,
+            transport_network=_clean_query_token(query.get("type", ["tcp"])[0]) or "tcp",
+            sni=sni or host,
+            host=host,
+            path_or_service_name=query.get("path", [""])[0] or query.get("serviceName", [""])[0],
+            reality_pbk=query.get("pbk", [""])[0],
+            reality_sid=query.get("sid", [""])[0],
+            reality_fp=query.get("fp", [""])[0],
+            reality_spx=query.get("spx", [""])[0],
+            flow=query.get("flow", [""])[0],
+            header_type=query.get("headerType", ["none"])[0],
+            alpn=query.get("alpn", [""])[0],
+            remark=urllib.parse.unquote(parsed.fragment).strip(),
+        )
+    except Exception:
         return None
-
-    lower_uri = clean_uri.lower()
-    if lower_uri.startswith("vmess://"):
-        return _parse_vmess(clean_uri)
-    if lower_uri.startswith("vless://"):
-        return _parse_vless(clean_uri)
-    if lower_uri.startswith("trojan://"):
-        return _parse_trojan(clean_uri)
-    if lower_uri.startswith("ss://"):
-        return _parse_ss(clean_uri)
-    if lower_uri.startswith("socks://"):
-        return _parse_socks(clean_uri)
-    if lower_uri.startswith("wireguard://"):
-        return _parse_wireguard(clean_uri)
-
-    return None
 
 
 def _parse_vmess(uri: str) -> ParsedNode | None:
-    """Parse vmess:// URI from standard Base64 JSON or URL query format."""
-    raw_payload = uri[8:]
-
-    # Format 1: Base64 JSON (V2RayN standard)
-    if "@" not in raw_payload and "?" not in raw_payload:
+    """Parse Base64-JSON or URL-style vmess:// share links."""
+    raw = uri[8:]
+    if "@" not in raw and "?" not in raw:
         try:
-            raw_b64 = raw_payload
-            remark_fragment = ""
-            if "#" in raw_b64:
-                raw_b64, remark_fragment = raw_b64.split("#", 1)
-                remark_fragment = urllib.parse.unquote(remark_fragment).strip()
-
-            decoded_bytes = safe_b64decode(raw_b64)
-            if not decoded_bytes:
-                return None
-            data = json.loads(decoded_bytes.decode("utf-8", errors="ignore"))
-
-            address = str(data.get("add", "")).strip()
-            port = int(data.get("port", 0) or 0)
-            uuid = str(data.get("id", "")).strip()
-            remark = remark_fragment or str(data.get("ps", "")).strip()
-            net = str(data.get("net", "tcp")).strip().lower()
-            header_type = str(data.get("type", "none")).strip()
-            host = str(data.get("host", "")).strip()
-            path = str(data.get("path", "")).strip()
-            tls_val = str(data.get("tls", "")).strip().lower()
-            security = "tls" if tls_val in ("tls", "1", "true") else "none"
-            sni = str(data.get("sni", "")).strip() or host
-            alpn = str(data.get("alpn", "")).strip()
-            fp = str(data.get("fp", "")).strip()
-            scy = str(data.get("scy", "auto")).strip()
-
-            if not address or port <= 0 or not uuid:
-                return None
-
-            return ParsedNode(
-                raw_uri=uri,
-                protocol="vmess",
-                address=address,
-                port=port,
-                uuid_or_password=uuid,
-                method=scy,
-                security=security,
-                transport_network=net,
-                sni=sni,
-                host=host,
-                path_or_service_name=path,
-                header_type=header_type,
-                alpn=alpn,
-                reality_fp=fp,
-                remark=remark,
-                vmess_json_format=True,
-            )
+            raw_b64, remark_frag = (raw.split("#", 1) + [""])[:2]
+            decoded = safe_b64decode(raw_b64)
+            if decoded:
+                data = json.loads(decoded.decode("utf-8", errors="ignore"))
+                address = str(data.get("add", "")).strip()
+                port = int(data.get("port", 0) or 0)
+                uid = str(data.get("id", "")).strip()
+                if address and port > 0 and uid:
+                    host = str(data.get("host", "")).strip()
+                    tls_raw = str(data.get("tls", "")).strip().lower()
+                    return ParsedNode(
+                        raw_uri=uri,
+                        protocol="vmess",
+                        address=address,
+                        port=port,
+                        uuid_or_password=uid,
+                        method=str(data.get("scy", "auto")).strip(),
+                        security="tls" if tls_raw in ("tls", "1", "true") else "none",
+                        transport_network=str(data.get("net", "tcp")).strip().lower(),
+                        sni=str(data.get("sni", "")).strip() or host,
+                        host=host,
+                        path_or_service_name=str(data.get("path", "")).strip(),
+                        header_type=str(data.get("type", "none")).strip(),
+                        alpn=str(data.get("alpn", "")).strip(),
+                        reality_fp=str(data.get("fp", "")).strip(),
+                        remark=urllib.parse.unquote(remark_frag).strip() or str(data.get("ps", "")).strip(),
+                        vmess_json_format=True,
+                    )
         except Exception:
             pass
-
-    # Format 2: URL Query format
-    try:
-        parsed = urllib.parse.urlparse(uri)
-        remark = urllib.parse.unquote(parsed.fragment).strip()
-        query = urllib.parse.parse_qs(parsed.query)
-
-        netloc_clean = parsed.netloc.split("@")[-1] if "@" in parsed.netloc else parsed.netloc
-        address, port = _split_host_port(netloc_clean, 443)
-        uuid = parsed.username or ""
-
-        net = urllib.parse.unquote(query.get("type", ["tcp"])[0]).lower().strip()
-        for sep in ("?", "#", "%"):
-            if sep in net:
-                net = net.split(sep)[0]
-        if not net:
-            net = "tcp"
-        security = urllib.parse.unquote(query.get("security", ["none"])[0]).lower().strip()
-        for sep in ("?", "#", "%"):
-            if sep in security:
-                security = security.split(sep)[0]
-        sni = query.get("sni", [""])[0]
-        host = query.get("host", [""])[0]
-        path = query.get("path", [""])[0]
-        alpn = query.get("alpn", [""])[0]
-        fp = query.get("fp", [""])[0]
-        header_type = query.get("headerType", ["none"])[0]
-
-        if not address or port <= 0:
-            return None
-
-        return ParsedNode(
-            raw_uri=uri,
-            protocol="vmess",
-            address=address,
-            port=port,
-            uuid_or_password=uuid,
-            security=security,
-            transport_network=net,
-            sni=sni or host,
-            host=host,
-            path_or_service_name=path,
-            header_type=header_type,
-            alpn=alpn,
-            reality_fp=fp,
-            remark=remark,
-            vmess_json_format=False,
-        )
-    except Exception:
-        return None
-
-
-def _parse_vless(uri: str) -> ParsedNode | None:
-    """Parse vless:// URI including XTLS-Vision flow and Reality parameters."""
-    try:
-        parsed = urllib.parse.urlparse(uri)
-        remark = urllib.parse.unquote(parsed.fragment).strip()
-        query = urllib.parse.parse_qs(parsed.query)
-
-        uuid = parsed.username or ""
-        netloc_clean = parsed.netloc.split("@")[-1] if "@" in parsed.netloc else parsed.netloc
-        address, port = _split_host_port(netloc_clean, 443)
-
-        if not address or port <= 0 or not uuid:
-            return None
-
-        net = urllib.parse.unquote(query.get("type", ["tcp"])[0]).lower().strip()
-        for sep in ("?", "#", "%"):
-            if sep in net:
-                net = net.split(sep)[0]
-        if not net:
-            net = "tcp"
-        security = urllib.parse.unquote(query.get("security", ["none"])[0]).lower().strip()
-        for sep in ("?", "#", "%"):
-            if sep in security:
-                security = security.split(sep)[0]
-        sni = query.get("sni", [""])[0]
-        host = query.get("host", [""])[0]
-        path = query.get("path", [""])[0]
-        service_name = query.get("serviceName", [""])[0]
-        path_or_svc = path or service_name
-        pbk = query.get("pbk", [""])[0]
-        sid = query.get("sid", [""])[0]
-        fp = query.get("fp", [""])[0]
-        spx = query.get("spx", [""])[0]
-        flow = query.get("flow", [""])[0]
-        alpn = query.get("alpn", [""])[0]
-        header_type = query.get("headerType", ["none"])[0]
-
-        return ParsedNode(
-            raw_uri=uri,
-            protocol="vless",
-            address=address,
-            port=port,
-            uuid_or_password=uuid,
-            security=security,
-            transport_network=net,
-            sni=sni or host,
-            host=host,
-            path_or_service_name=path_or_svc,
-            reality_pbk=pbk,
-            reality_sid=sid,
-            reality_fp=fp,
-            reality_spx=spx,
-            flow=flow,
-            header_type=header_type,
-            alpn=alpn,
-            remark=remark,
-        )
-    except Exception:
-        return None
-
-
-def _parse_trojan(uri: str) -> ParsedNode | None:
-    """Parse trojan:// URI."""
-    try:
-        parsed = urllib.parse.urlparse(uri)
-        remark = urllib.parse.unquote(parsed.fragment).strip()
-        query = urllib.parse.parse_qs(parsed.query)
-
-        password = parsed.username or ""
-        netloc_clean = parsed.netloc.split("@")[-1] if "@" in parsed.netloc else parsed.netloc
-        address, port = _split_host_port(netloc_clean, 443)
-
-        if not address or port <= 0 or not password:
-            return None
-
-        net = urllib.parse.unquote(query.get("type", ["tcp"])[0]).lower().strip()
-        for sep in ("?", "#", "%"):
-            if sep in net:
-                net = net.split(sep)[0]
-        if not net:
-            net = "tcp"
-        security = urllib.parse.unquote(query.get("security", ["tls"])[0]).lower().strip()
-        for sep in ("?", "#", "%"):
-            if sep in security:
-                security = security.split(sep)[0]
-        sni = query.get("sni", [""])[0]
-        host = query.get("host", [""])[0]
-        path = query.get("path", [""])[0]
-        service_name = query.get("serviceName", [""])[0]
-        path_or_svc = path or service_name
-        alpn = query.get("alpn", [""])[0]
-        fp = query.get("fp", [""])[0]
-        header_type = query.get("headerType", ["none"])[0]
-
-        return ParsedNode(
-            raw_uri=uri,
-            protocol="trojan",
-            address=address,
-            port=port,
-            uuid_or_password=password,
-            security=security,
-            transport_network=net,
-            sni=sni or host,
-            host=host,
-            path_or_service_name=path_or_svc,
-            header_type=header_type,
-            alpn=alpn,
-            reality_fp=fp,
-            remark=remark,
-        )
-    except Exception:
-        return None
+    return _parse_url_node(uri, "vmess", require_credential=False)
 
 
 def _parse_ss(uri: str) -> ParsedNode | None:
-    """Parse ss:// URI in both SIP002 and legacy Base64 formats."""
+    """Parse SIP002 or legacy Base64 ss:// share links."""
     try:
-        payload = uri[5:]
-        remark = ""
-        if "#" in payload:
-            payload, remark_part = payload.split("#", 1)
-            remark = urllib.parse.unquote(remark_part).strip()
-
-        method = ""
-        password = ""
-        address = ""
+        payload, remark_part = (uri[5:].split("#", 1) + [""])[:2]
+        remark = urllib.parse.unquote(remark_part).strip()
+        method = password = address = ""
         port = 0
 
-        # SIP002 format: ss://base64(method:password)@address:port
         if "@" in payload:
-            userinfo_part, hostport_part = payload.split("@", 1)
-            hostport_part = hostport_part.split("/")[0].split("?")[0]
-
+            userinfo, hostport = payload.split("@", 1)
+            hostport = hostport.split("/")[0].split("?")[0]
             try:
-                decoded = safe_b64decode(userinfo_part).decode("utf-8")
-                if ":" in decoded:
-                    method, password = decoded.split(":", 1)
-                else:
-                    method = decoded
+                decoded = safe_b64decode(userinfo).decode("utf-8")
+                method, password = decoded.split(":", 1) if ":" in decoded else (decoded, "")
             except Exception:
-                if ":" in userinfo_part:
-                    method, password = userinfo_part.split(":", 1)
-
-            address, port = _split_host_port(hostport_part, 8388)
+                if ":" in userinfo:
+                    method, password = userinfo.split(":", 1)
+            address, port = _split_host_port(hostport, 8388)
         else:
-            # Legacy format: ss://base64(method:password@address:port)
-            clean_payload = payload.split("?")[0].split("/")[0]
-            decoded = safe_b64decode(clean_payload).decode("utf-8")
+            decoded = safe_b64decode(payload.split("?")[0].split("/")[0]).decode("utf-8")
             if "@" in decoded and ":" in decoded:
                 userinfo, hostport = decoded.split("@", 1)
                 if ":" in userinfo:
@@ -378,7 +201,6 @@ def _parse_ss(uri: str) -> ParsedNode | None:
 
         if not address or port <= 0:
             return None
-
         return ParsedNode(
             raw_uri=uri,
             protocol="ss",
@@ -386,8 +208,6 @@ def _parse_ss(uri: str) -> ParsedNode | None:
             port=port,
             uuid_or_password=password,
             method=method,
-            security="none",
-            transport_network="tcp",
             remark=remark,
         )
     except Exception:
@@ -395,72 +215,77 @@ def _parse_ss(uri: str) -> ParsedNode | None:
 
 
 def _parse_socks(uri: str) -> ParsedNode | None:
-    """Parse socks:// URI."""
+    """Parse socks:// proxy URIs."""
     try:
         parsed = urllib.parse.urlparse(uri)
-        remark = urllib.parse.unquote(parsed.fragment).strip()
-        address = parsed.hostname or ""
-        port = parsed.port or 1080
-        username = parsed.username or ""
-        password = parsed.password or ""
-
-        if username and not password:
+        user, pwd = parsed.username or "", parsed.password or ""
+        if user and not pwd:
             try:
-                dec = safe_b64decode(username).decode("utf-8")
-                if ":" in dec:
-                    username, password = dec.split(":", 1)
+                decoded = safe_b64decode(user).decode("utf-8")
+                if ":" in decoded:
+                    user, pwd = decoded.split(":", 1)
             except Exception:
                 pass
-
-        cred = f"{username}:{password}" if username else ""
         return ParsedNode(
             raw_uri=uri,
             protocol="socks",
-            address=address,
-            port=port,
-            uuid_or_password=cred,
-            remark=remark,
+            address=parsed.hostname or "",
+            port=parsed.port or 1080,
+            uuid_or_password=f"{user}:{pwd}" if user else "",
+            remark=urllib.parse.unquote(parsed.fragment).strip(),
         )
     except Exception:
         return None
 
 
 def _parse_wireguard(uri: str) -> ParsedNode | None:
-    """Parse wireguard:// URI."""
+    """Parse wireguard:// proxy URIs."""
     try:
         parsed = urllib.parse.urlparse(uri)
-        remark = urllib.parse.unquote(parsed.fragment).strip()
         query = urllib.parse.parse_qs(parsed.query)
-
-        address = parsed.hostname or ""
-        port = parsed.port or 51820
-        private_key = parsed.username or ""
-        public_key = query.get("publickey", [""])[0]
-
         return ParsedNode(
             raw_uri=uri,
             protocol="wireguard",
-            address=address,
-            port=port,
-            uuid_or_password=private_key,
-            reality_pbk=public_key,
-            remark=remark,
+            address=parsed.hostname or "",
+            port=parsed.port or 51820,
+            uuid_or_password=parsed.username or "",
+            reality_pbk=query.get("publickey", [""])[0],
+            remark=urllib.parse.unquote(parsed.fragment).strip(),
             extra_params={k: v[0] for k, v in query.items()},
         )
     except Exception:
         return None
 
 
+def parse_uri(uri: str) -> ParsedNode | None:
+    """Parse a single proxy share URI into a ParsedNode, or return None if invalid."""
+    clean = uri.strip()
+    if not clean or clean.startswith("#"):
+        return None
+    low = clean.lower()
+    if low.startswith("vmess://"):
+        return _parse_vmess(clean)
+    if low.startswith("vless://"):
+        return _parse_url_node(clean, "vless", default_security="none")
+    if low.startswith("trojan://"):
+        return _parse_url_node(clean, "trojan", default_security="tls")
+    if low.startswith("ss://"):
+        return _parse_ss(clean)
+    if low.startswith("socks://"):
+        return _parse_socks(clean)
+    if low.startswith("wireguard://"):
+        return _parse_wireguard(clean)
+    return None
+
+
 def serialize_uri(node: ParsedNode, new_remark: str | None = None) -> str:
-    """
-    Serialize a ParsedNode back into its canonical URI share link.
-    If new_remark is provided, rewrites the node remark safely.
-    """
+    """Serialize a ParsedNode back to a canonical proxy share URI."""
     remark = new_remark if new_remark is not None else node.remark
     encoded_remark = urllib.parse.quote(remark)
+    addr = f"[{node.address}]" if ":" in node.address and not node.address.startswith("[") else node.address
 
     if node.protocol == "vmess":
-        vmess_dict = {
+        vmess = {
             "v": "2",
             "ps": remark,
             "add": node.address,
@@ -477,122 +302,78 @@ def serialize_uri(node: ParsedNode, new_remark: str | None = None) -> str:
             "alpn": node.alpn or "",
             "fp": node.reality_fp or "",
         }
-        json_bytes = json.dumps(vmess_dict, separators=(",", ":")).encode("utf-8")
-        return f"vmess://{safe_b64encode(json_bytes)}"
+        return f"vmess://{safe_b64encode(json.dumps(vmess, separators=(',', ':')).encode('utf-8'))}"
 
-    if node.protocol == "vless":
-        query_params: dict[str, str] = {
+    if node.protocol in ("vless", "trojan"):
+        query: dict[str, str] = {
             "type": node.transport_network or "tcp",
-            "security": node.security or "none",
+            "security": node.security or ("tls" if node.protocol == "trojan" else "none"),
         }
         if node.sni:
-            query_params["sni"] = node.sni
-        if node.host and node.host != node.sni:
-            query_params["host"] = node.host
-
-        if node.transport_network == "grpc" and node.path_or_service_name:
-            query_params["serviceName"] = node.path_or_service_name
-        elif node.path_or_service_name:
-            query_params["path"] = node.path_or_service_name
-
-        if node.reality_pbk:
-            query_params["pbk"] = node.reality_pbk
-        if node.reality_sid:
-            query_params["sid"] = node.reality_sid
-        if node.reality_fp:
-            query_params["fp"] = node.reality_fp
-        if node.reality_spx:
-            query_params["spx"] = node.reality_spx
-        if node.flow:
-            query_params["flow"] = node.flow
+            query["sni"] = node.sni
+        if node.host and (node.protocol == "trojan" or node.host != node.sni):
+            query["host"] = node.host
+        if node.path_or_service_name:
+            query["serviceName" if node.transport_network == "grpc" else "path"] = node.path_or_service_name
+        if node.protocol == "vless":
+            for key, val in (
+                ("pbk", node.reality_pbk),
+                ("sid", node.reality_sid),
+                ("spx", node.reality_spx),
+                ("flow", node.flow),
+            ):
+                if val:
+                    query[key] = val
+            if node.header_type and node.header_type != "none":
+                query["headerType"] = node.header_type
         if node.alpn:
-            query_params["alpn"] = node.alpn
-        if node.header_type and node.header_type != "none":
-            query_params["headerType"] = node.header_type
-
-        addr_str = f"[{node.address}]" if ":" in node.address and not node.address.startswith("[") else node.address
-        return f"vless://{node.uuid_or_password}@{addr_str}:{node.port}?{urllib.parse.urlencode(query_params)}#{encoded_remark}"
-
-    if node.protocol == "trojan":
-        query_params = {
-            "type": node.transport_network or "tcp",
-            "security": node.security or "tls",
-        }
-        if node.sni:
-            query_params["sni"] = node.sni
-        if node.host:
-            query_params["host"] = node.host
-        if node.transport_network == "grpc" and node.path_or_service_name:
-            query_params["serviceName"] = node.path_or_service_name
-        elif node.path_or_service_name:
-            query_params["path"] = node.path_or_service_name
-        if node.alpn:
-            query_params["alpn"] = node.alpn
+            query["alpn"] = node.alpn
         if node.reality_fp:
-            query_params["fp"] = node.reality_fp
-
-        addr_str = f"[{node.address}]" if ":" in node.address and not node.address.startswith("[") else node.address
-        return f"trojan://{node.uuid_or_password}@{addr_str}:{node.port}?{urllib.parse.urlencode(query_params)}#{encoded_remark}"
+            query["fp"] = node.reality_fp
+        return f"{node.protocol}://{node.uuid_or_password}@{addr}:{node.port}?{urllib.parse.urlencode(query)}#{encoded_remark}"
 
     if node.protocol in ("ss", "shadowsocks"):
-        userinfo = f"{node.method}:{node.uuid_or_password}"
-        encoded_userinfo = safe_b64encode(userinfo.encode("utf-8"))
-        addr_str = f"[{node.address}]" if ":" in node.address and not node.address.startswith("[") else node.address
-        return f"ss://{encoded_userinfo}@{addr_str}:{node.port}#{encoded_remark}"
-
+        cred = safe_b64encode(f"{node.method}:{node.uuid_or_password}".encode("utf-8"))
+        return f"ss://{cred}@{addr}:{node.port}#{encoded_remark}"
     if node.protocol == "socks":
-        addr_str = f"[{node.address}]" if ":" in node.address and not node.address.startswith("[") else node.address
-        if node.uuid_or_password:
-            return f"socks://{node.uuid_or_password}@{addr_str}:{node.port}#{encoded_remark}"
-        return f"socks://{addr_str}:{node.port}#{encoded_remark}"
-
+        userinfo = f"{node.uuid_or_password}@" if node.uuid_or_password else ""
+        return f"socks://{userinfo}{addr}:{node.port}#{encoded_remark}"
     if node.protocol == "wireguard":
-        params = dict(node.extra_params)
-        if node.reality_pbk:
-            params["publickey"] = node.reality_pbk
-        q_str = urllib.parse.urlencode(params)
-        addr_str = f"[{node.address}]" if ":" in node.address and not node.address.startswith("[") else node.address
-        return f"wireguard://{node.uuid_or_password}@{addr_str}:{node.port}?{q_str}#{encoded_remark}"
-
+        params = {**node.extra_params, **({"publickey": node.reality_pbk} if node.reality_pbk else {})}
+        return f"wireguard://{node.uuid_or_password}@{addr}:{node.port}?{urllib.parse.urlencode(params)}#{encoded_remark}"
     return node.raw_uri
 
 
 def extract_uris_from_text(content: str) -> list[str]:
-    """
-    Extract proxy URIs from raw text or Base64 subscription payloads.
-    Handles multiline strings, base64 blobs, and inline text links.
-    """
+    """Extract deduplicated proxy URIs from raw or Base64-encoded subscription content."""
     target = content.strip()
     if not target:
         return []
-
-    # If the content does not contain common proxy schemes directly, try base64 decoding
-    if not any(proto in target for proto in ("vmess://", "vless://", "trojan://", "ss://", "socks://", "wireguard://")):
+    if not any(prefix in target for prefix in SCHEMES):
         try:
             decoded = safe_b64decode(target).decode("utf-8", errors="ignore")
-            if any(proto in decoded for proto in ("vmess://", "vless://", "trojan://", "ss://", "socks://", "wireguard://")):
+            if any(prefix in decoded for prefix in SCHEMES):
                 target = decoded
         except Exception:
             pass
 
     uris: list[str] = []
     seen: set[str] = set()
-
     for line in target.splitlines():
         clean_line = line.strip()
-        if not clean_line or clean_line.startswith("#"):
-            continue
-
-        if any(clean_line.lower().startswith(p) for p in ("vmess://", "vless://", "trojan://", "ss://", "socks://", "wireguard://")):
-            if clean_line not in seen:
-                seen.add(clean_line)
-                uris.append(clean_line)
+        if (
+            clean_line
+            and not clean_line.startswith("#")
+            and any(clean_line.lower().startswith(prefix) for prefix in SCHEMES)
+            and clean_line not in seen
+        ):
+            seen.add(clean_line)
+            uris.append(clean_line)
 
     if not uris:
         for match in URI_REGEX.finditer(target):
-            uri_str = match.group(1).strip()
-            if uri_str not in seen:
-                seen.add(uri_str)
-                uris.append(uri_str)
-
+            uri = match.group(1).strip()
+            if uri not in seen:
+                seen.add(uri)
+                uris.append(uri)
     return uris

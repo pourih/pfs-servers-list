@@ -3,7 +3,6 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 import sqlite3
-from typing import Any
 import yaml
 from pydantic import ValidationError
 
@@ -18,6 +17,89 @@ class DiagnosticReport:
     raw_error: str
     cause: str
     hint: str
+
+
+_EXC_MAP: tuple[tuple[type[BaseException], str, str, str], ...] = (
+    (
+        PermissionError,
+        "Filesystem or execution permission denied",
+        "The process lacks permission to execute the Xray binary or write to the target path.",
+        "Ensure bin/xray has +x permissions (chmod +x bin/xray) and that the drive is not mounted noexec.",
+    ),
+    (
+        yaml.YAMLError,
+        "Invalid YAML syntax",
+        "A configuration or workflow YAML file contains malformed indentation, quotes, or syntax.",
+        "Validate the YAML file syntax (check colons, list dashes, and indentation) and re-run.",
+    ),
+    (
+        ValidationError,
+        "Configuration or workflow schema validation failed",
+        "One or more fields in config.yaml or the workflow YAML do not match expected types or structure.",
+        "Check field names and value types against config.yaml and workflows/*.yaml presets.",
+    ),
+    (
+        sqlite3.Error,
+        "SQLite database operation failed",
+        "The SQLite database is locked, corrupted, or resides in an unwritable directory.",
+        "Close other running XrayFlow instances, verify paths.database_path permissions, or inspect disk space.",
+    ),
+)
+
+_ERROR_RULES: tuple[tuple[tuple[str, ...], str, str], ...] = (
+    (
+        ("address already in use", "bind:", "free local ports"),
+        "A local SOCKS5 port in the configured batch range is already bound by another process.",
+        "Stop stale xray processes holding ports >= base_socks_port, or raise xray.base_socks_port in config.yaml.",
+    ),
+    (
+        ("xray exited prematurely", "return code"),
+        "The Xray core subprocess rejected the generated batch configuration or failed to initialize.",
+        "Check the [Xray Output] excerpt above for invalid inbound/outbound parameters and ensure filter.require_valid_xray is enabled.",
+    ),
+    (
+        ("waiting for xray port",),
+        "Xray core did not open its local SOCKS5 port within xray.startup_timeout_sec.",
+        "Increase xray.startup_timeout_sec in config.yaml or lower stage batch_size.",
+    ),
+    (
+        ("failed to acquire xray core binary",),
+        "Automated Xray release download from GitHub failed due to network, TLS, or API rate limits.",
+        "Check internet/proxy connectivity or manually place the Xray executable inside paths.bin_dir.",
+    ),
+    (
+        ("http 401", "http 403", "unauthorized", "forbidden"),
+        "The remote endpoint rejected the request due to missing credentials, expired token, or WAF block.",
+        "Verify subscription URLs, upstream credentials, or API token permissions.",
+    ),
+    (
+        ("http 429", "rate limit"),
+        "Upstream API or subscription endpoint throttled requests due to high concurrency.",
+        "Lower stage concurrency or increase timeout_sec in the workflow YAML.",
+    ),
+    (
+        ("timeout", "timed out"),
+        "The upstream target or proxy tunnel did not respond within the configured deadline.",
+        "Check network reachability or increase timeout_sec in the stage parameters.",
+    ),
+    (
+        ("noexec", "permission denied"),
+        "Execution or file write was blocked by OS permissions or a noexec mount option.",
+        "Move bin_dir to an executable filesystem and verify read/write permissions.",
+    ),
+)
+
+_NODE_FAILURE_RULES: tuple[tuple[str, tuple[str, ...]], ...] = (
+    ("timeout", ("timeout", "timed out")),
+    ("http_err", ("http ",)),
+    ("banned", ("banned",)),
+    ("mismatch", ("mismatch",)),
+    ("google_bad", ("captcha", "google blocked")),
+    ("rotating", ("rotating",)),
+    ("ipv6", ("ipv6",)),
+    ("unresolved", ("unreachable", "unresolved")),
+    ("batch_err", ("batch startup",)),
+)
 
 
 def _format_exception_chain(exc: BaseException) -> str:
@@ -59,29 +141,9 @@ def diagnose_exception(exc: BaseException, context: str = "") -> DiagnosticRepor
             hint="Verify the file path in CLI arguments and config.yaml (paths.*), or create the missing input file.",
         )
 
-    if isinstance(exc, PermissionError):
-        return DiagnosticReport(
-            summary="Filesystem or execution permission denied",
-            raw_error=raw,
-            cause="The process lacks permission to execute the Xray binary or write to the target path.",
-            hint="Ensure bin/xray has +x permissions (chmod +x bin/xray) and that the drive is not mounted noexec.",
-        )
-
-    if isinstance(exc, yaml.YAMLError):
-        return DiagnosticReport(
-            summary="Invalid YAML syntax",
-            raw_error=raw,
-            cause="A configuration or workflow YAML file contains malformed indentation, quotes, or syntax.",
-            hint="Validate the YAML file syntax (check colons, list dashes, and indentation) and re-run.",
-        )
-
-    if isinstance(exc, ValidationError):
-        return DiagnosticReport(
-            summary="Configuration or workflow schema validation failed",
-            raw_error=raw,
-            cause="One or more fields in config.yaml or the workflow YAML do not match expected types or structure.",
-            hint="Check field names and value types against config.yaml and workflows/*.yaml presets.",
-        )
+    for exc_cls, summary, cause, hint in _EXC_MAP:
+        if isinstance(exc, exc_cls):
+            return DiagnosticReport(summary=summary, raw_error=raw, cause=cause, hint=hint)
 
     if isinstance(exc, KeyError) and "is not registered" in str(exc):
         return DiagnosticReport(
@@ -89,14 +151,6 @@ def diagnose_exception(exc: BaseException, context: str = "") -> DiagnosticRepor
             raw_error=raw,
             cause="The workflow YAML references a stage name that is not registered in STAGE_REGISTRY.",
             hint="Use a registered stage (ingest, filter, source_scorer, batch_ping, geo_lookup, ip_stability, greynoise_filter, speed_tournament, physics_diagnostic, remark, export).",
-        )
-
-    if isinstance(exc, sqlite3.Error):
-        return DiagnosticReport(
-            summary="SQLite database operation failed",
-            raw_error=raw,
-            cause="The SQLite database is locked, corrupted, or resides in an unwritable directory.",
-            hint="Close other running XrayFlow instances, verify paths.database_path permissions, or inspect disk space.",
         )
 
     return diagnose_error_text(raw, summary=f"{type(exc).__name__} in {context or 'execution'}")
@@ -121,69 +175,11 @@ def diagnose_error_text(error_text: str, summary: str = "Operation failed") -> D
             hint="Run 'python3 xflow.py --help' or '<subcommand> --help' and follow the valid examples below.",
         )
 
-    if "address already in use" in lower or "bind:" in lower or "free local ports" in lower:
-        return DiagnosticReport(
-            summary=summary,
-            raw_error=redacted,
-            cause="A local SOCKS5 port in the configured batch range is already bound by another process.",
-            hint="Stop stale xray processes holding ports >= base_socks_port, or raise xray.base_socks_port in config.yaml.",
-        )
-
-    if "xray exited prematurely" in lower or "return code" in lower:
-        return DiagnosticReport(
-            summary=summary,
-            raw_error=redacted,
-            cause="The Xray core subprocess rejected the generated batch configuration or failed to initialize.",
-            hint="Check the [Xray Output] excerpt above for invalid inbound/outbound parameters and ensure filter.require_valid_xray is enabled.",
-        )
-
-    if "timed out after" in lower and "waiting for xray port" in lower:
-        return DiagnosticReport(
-            summary=summary,
-            raw_error=redacted,
-            cause="Xray core did not open its local SOCKS5 port within xray.startup_timeout_sec.",
-            hint="Increase xray.startup_timeout_sec in config.yaml or lower stage batch_size.",
-        )
-
-    if "failed to acquire xray core binary" in lower:
-        return DiagnosticReport(
-            summary=summary,
-            raw_error=redacted,
-            cause="Automated Xray release download from GitHub failed due to network, TLS, or API rate limits.",
-            hint="Check internet/proxy connectivity or manually place the Xray executable inside paths.bin_dir.",
-        )
-
-    if "http 401" in lower or "http 403" in lower or "unauthorized" in lower or "forbidden" in lower:
-        return DiagnosticReport(
-            summary=summary,
-            raw_error=redacted,
-            cause="The remote endpoint rejected the request due to missing credentials, expired token, or WAF block.",
-            hint="Verify subscription URLs, upstream credentials, or API token permissions.",
-        )
-
-    if "http 429" in lower or "rate limit" in lower:
-        return DiagnosticReport(
-            summary=summary,
-            raw_error=redacted,
-            cause="Upstream API or subscription endpoint throttled requests due to high concurrency.",
-            hint="Lower stage concurrency or increase timeout_sec in the workflow YAML.",
-        )
-
-    if "timeout" in lower or "timed out" in lower:
-        return DiagnosticReport(
-            summary=summary,
-            raw_error=redacted,
-            cause="The upstream target or proxy tunnel did not respond within the configured deadline.",
-            hint="Check network reachability or increase timeout_sec in the stage parameters.",
-        )
-
-    if "noexec" in lower or "permission denied" in lower:
-        return DiagnosticReport(
-            summary=summary,
-            raw_error=redacted,
-            cause="Execution or file write was blocked by OS permissions or a noexec mount option.",
-            hint="Move bin_dir to an executable filesystem and verify read/write permissions.",
-        )
+    for needles, cause, hint in _ERROR_RULES:
+        if any(n in lower for n in needles):
+            if needles == ("waiting for xray port",) and "timed out after" not in lower:
+                continue
+            return DiagnosticReport(summary=summary, raw_error=redacted, cause=cause, hint=hint)
 
     return DiagnosticReport(
         summary=summary,
@@ -199,24 +195,9 @@ def summarize_node_failure(reason: str | None) -> tuple[str, str]:
         return "failed", "probe returned no response"
     clean = redact_text(reason.strip())
     lower = clean.lower()
-    if "timeout" in lower or "timed out" in lower:
-        return "timeout", clean
-    if "http " in lower:
-        return "http_err", clean
-    if "banned" in lower:
-        return "banned", clean
-    if "mismatch" in lower:
-        return "mismatch", clean
-    if "captcha" in lower or "google blocked" in lower:
-        return "google_bad", clean
-    if "rotating" in lower:
-        return "rotating", clean
-    if "ipv6" in lower:
-        return "ipv6", clean
     if "greynoise" in lower and ("malicious" in lower or "vpn" in lower or "trust" in lower or "scanning" in lower or "botnet" in lower):
         return "dirty", clean
-    if "unreachable" in lower or "unresolved" in lower:
-        return "unresolved", clean
-    if "batch startup" in lower:
-        return "batch_err", clean
+    for tag, needles in _NODE_FAILURE_RULES:
+        if any(n in lower for n in needles):
+            return tag, clean
     return "error", clean

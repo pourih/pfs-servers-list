@@ -143,6 +143,17 @@ def _redact_query_string(query: str) -> str:
     return "&".join(redacted_parts)
 
 
+def _strip_trailing(text: str, chars: tuple[str, ...], dot_guard: bool = False) -> tuple[str, str]:
+    """Strip trailing punctuation delimiters while optionally preserving single-dot hostnames."""
+    trailing = ""
+    while text and text[-1] in chars:
+        if dot_guard and text[-1] == "." and text.count(".") == 1:
+            break
+        trailing = text[-1] + trailing
+        text = text[:-1]
+    return text, trailing
+
+
 def redact_proxy_uri(uri: str) -> str:
     """Mask credentials, UUIDs, private keys, and Base64 payloads inside proxy share URIs."""
     if not uri or "://" not in uri:
@@ -153,10 +164,7 @@ def redact_proxy_uri(uri: str) -> str:
     if scheme_lower not in PROXY_SCHEMES:
         return uri
 
-    trailing_punct = ""
-    while rest and rest[-1] in (")", "]", ",", ";"):
-        trailing_punct = rest[-1] + trailing_punct
-        rest = rest[:-1]
+    rest, trailing_punct = _strip_trailing(rest, (")", "]", ",", ";"))
 
     remark_part = ""
     if "#" in rest:
@@ -212,13 +220,7 @@ def redact_url(url: str) -> str:
     if any(lower.startswith(f"{s}://") for s in PROXY_SCHEMES):
         return redact_proxy_uri(url)
 
-    trailing_punct = ""
-    core = url
-    while core and core[-1] in (")", "]", ",", ";", "."):
-        if core[-1] == "." and core.count(".") == 1:
-            break
-        trailing_punct = core[-1] + trailing_punct
-        core = core[:-1]
+    core, trailing_punct = _strip_trailing(url, (")", "]", ",", ";", "."), dot_guard=True)
 
     try:
         parts = urllib.parse.urlsplit(core)

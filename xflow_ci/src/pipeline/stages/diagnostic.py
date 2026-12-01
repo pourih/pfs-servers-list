@@ -11,7 +11,7 @@ import httpx
 from src.core.config_builder import build_batch_xray_config
 from src.core.runner import XrayBatchRunner
 from src.events.models import DiagnosticProgress, StageDiagnostic
-from src.pipeline.base import Stage, register_stage
+from src.pipeline.base import Stage, register_stage, run_xray_batches
 from src.pipeline.context import NodeCandidate, PipelineContext
 
 logger = logging.getLogger(__name__)
@@ -23,34 +23,17 @@ def calculate_effective_speed(
     mean_speed_mbps: float,
     payload_mb: float = 2.0,
 ) -> float:
-    """
-    Compute physics-based effective bandwidth:
-      E = R * D / (L + D/S) [MB/s], then converted to Mbps.
-    Where:
-      R = reliability factor in [0.0, 1.0]
-      D = payload size in Megabytes
-      L = round-trip latency in seconds (latency_ms / 1000.0)
-      S = raw bandwidth in MB/s (speed_mbps / 8.0)
-    """
+    """Compute E = R * D / (L + D/S) converted to Mbps."""
     if reliability <= 0.0 or mean_speed_mbps <= 0.0:
         return 0.0
-
-    L_sec = max(0.001, mean_latency_ms / 1000.0)
-    S_MBps = max(0.0001, mean_speed_mbps / 8.0)
-    transfer_time_sec = L_sec + (payload_mb / S_MBps)
-
-    effective_MBps = reliability * (payload_mb / transfer_time_sec)
-    return round(effective_MBps * 8.0, 3)
+    latency_sec = max(0.001, mean_latency_ms / 1000.0)
+    speed_mb_per_sec = max(0.0001, mean_speed_mbps / 8.0)
+    return round(reliability * (payload_mb / (latency_sec + payload_mb / speed_mb_per_sec)) * 8.0, 3)
 
 
 @register_stage("physics_diagnostic")
 class PhysicsDiagnosticStage(Stage):
-    """
-    Performs N-pass diagnostic sweeps against candidate nodes.
-    Shuffles execution order each pass to eliminate systemic time bias.
-    Measures latency and streaming download, records probe telemetry,
-    and ranks candidates strictly by physics-based effective throughput.
-    """
+    """Performs N-pass diagnostic sweeps and ranks candidates by physics-based effective throughput."""
 
     stage_name = "physics_diagnostic"
 
@@ -93,37 +76,30 @@ class PhysicsDiagnosticStage(Stage):
         sem: asyncio.Semaphore,
         port: int,
     ) -> tuple[bool, float | None, float | None]:
-        """Perform latency probe followed by speed download through proxy."""
+        """Run one latency + payload download sweep through a local SOCKS5 port."""
         async with sem:
             proxy_url = f"socks5://127.0.0.1:{port}"
-            lat_ms: float | None = None
-            speed_mbps: float | None = None
-
-            # 1. Ping probe with hard deadline
             t0 = time.perf_counter()
-            async def _do_ping() -> bool:
-                async with httpx.AsyncClient(
-                    proxy=proxy_url,
-                    timeout=httpx.Timeout(self.ping_timeout),
-                    verify=False,
-                    follow_redirects=True,
-                ) as client:
-                    resp = await client.get(self.test_url)
-                    return resp.status_code in (200, 204)
-
             try:
-                ping_ok = await asyncio.wait_for(_do_ping(), timeout=self.ping_timeout)
-                if not ping_ok:
+                async def _ping() -> bool:
+                    async with httpx.AsyncClient(
+                        proxy=proxy_url,
+                        timeout=httpx.Timeout(self.ping_timeout),
+                        verify=False,
+                        follow_redirects=True,
+                    ) as client:
+                        return (await client.get(self.test_url)).status_code in (200, 204)
+
+                if not await asyncio.wait_for(_ping(), timeout=self.ping_timeout):
                     return False, None, None
                 lat_ms = (time.perf_counter() - t0) * 1000.0
             except Exception:
                 return False, None, None
 
-            # 2. Download speed probe with chunk streaming and hard deadline
             t1 = time.perf_counter()
             total_bytes = 0
 
-            async def _stream_download() -> float | None:
+            async def _dl() -> float | None:
                 nonlocal total_bytes
                 async with httpx.AsyncClient(
                     proxy=proxy_url,
@@ -137,169 +113,112 @@ class PhysicsDiagnosticStage(Stage):
                         async for chunk in resp.aiter_bytes(chunk_size=16384):
                             total_bytes += len(chunk)
                 elapsed = max(0.001, time.perf_counter() - t1)
-                if total_bytes > 0:
-                    return round((total_bytes * 8.0) / (elapsed * 1_000_000.0), 3)
-                return None
+                return round((total_bytes * 8.0) / (elapsed * 1_000_000.0), 3) if total_bytes > 0 else None
 
             try:
-                speed_mbps = await asyncio.wait_for(_stream_download(), timeout=self.download_timeout)
+                spd = await asyncio.wait_for(_dl(), timeout=self.download_timeout)
             except asyncio.TimeoutError:
-                # Compute throughput from partial bytes received within deadline
                 elapsed = max(0.001, time.perf_counter() - t1)
-                if total_bytes > 0:
-                    speed_mbps = round((total_bytes * 8.0) / (elapsed * 1_000_000.0), 3)
-                else:
+                if total_bytes <= 0:
                     return False, lat_ms, None
+                spd = round((total_bytes * 8.0) / (elapsed * 1_000_000.0), 3)
             except Exception:
                 return False, lat_ms, None
 
-            if speed_mbps is None or speed_mbps <= 0.0:
-                return False, lat_ms, None
-
-            return True, round(lat_ms, 2), round(speed_mbps, 3)
+            if spd is not None and spd > 0.0:
+                return True, round(lat_ms, 2), round(spd, 3)
+            return False, lat_ms, None
 
     async def execute(self, ctx: PipelineContext) -> PipelineContext:
         if not ctx.candidates:
-            logger.info("PhysicsDiagnosticStage: no candidates to diagnose.")
             return ctx
-
-        # Clear any prior probe runs on candidates
-        for c in ctx.candidates:
-            c.probe_runs = []
+        for cand in ctx.candidates:
+            cand.probe_runs = []
 
         for p_idx in range(1, self.passes + 1):
-            logger.info("--- Starting Physics Diagnostic Sweep %d/%d ---", p_idx, self.passes)
-            ctx.event_bus.publish(
-                StageDiagnostic(
-                    stage_name=self.stage_name,
-                    severity="info",
-                    title=f"Diagnostic Sweep {p_idx}/{self.passes}",
-                    detail=f"Shuffled {len(ctx.candidates)} candidate(s) across {self.payload_mb:.1f} MB reference payload.",
-                    affected_count=len(ctx.candidates),
-                )
-            )
-
-            # Randomize candidate evaluation sequence to eliminate order bias
+            ctx.event_bus.publish(StageDiagnostic(
+                stage_name=self.stage_name,
+                severity="info",
+                title=f"Diagnostic Sweep {p_idx}/{self.passes}",
+                detail=f"Shuffled {len(ctx.candidates)} candidate(s) across {self.payload_mb:.1f} MB reference payload.",
+                affected_count=len(ctx.candidates),
+            ))
             shuffled = list(ctx.candidates)
             random.shuffle(shuffled)
-
-            batches = [
-                shuffled[i : i + self.batch_size]
-                for i in range(0, len(shuffled), self.batch_size)
-            ]
-            sem = asyncio.Semaphore(self.concurrency)
             pass_completed = 0
+            lock = asyncio.Lock()
 
-            for batch in batches:
-                config_dict, port_map = build_batch_xray_config(
-                    [c.node for c in batch],
-                    base_socks_port=ctx.config.xray.base_socks_port,
-                )
+            async def _worker(cand: NodeCandidate, port: int, sem: asyncio.Semaphore, b_idx: int, total_b: int) -> None:
+                nonlocal pass_completed
+                success, lat, spd, err_msg = False, None, None, None
+                try:
+                    success, lat, spd = await self._probe_single_pass(sem, port)
+                    if not success:
+                        err_msg = "Ping or download sweep failed"
+                except Exception as err:
+                    err_msg = str(err)
 
-                async with XrayBatchRunner(
-                    xray_binary=ctx.xray_binary,
-                    config_dict=config_dict,
-                    port_map=port_map,
-                    startup_timeout_sec=ctx.config.xray.startup_timeout_sec,
-                ):
-                    tasks = []
-                    for cand in batch:
-                        port = port_map.get(cand.node_id)
-                        if port:
-                            tasks.append((cand, self._probe_single_pass(sem, port)))
+                cand.probe_runs.append({"pass": p_idx, "success": success, "latency_ms": lat, "speed_mbps": spd})
+                async with lock:
+                    pass_completed += 1
+                    curr_c = pass_completed
+                proto = (getattr(cand.node, "protocol", "") or "").upper()
+                addr = getattr(cand.node, "address", "") or ""
+                port_val = getattr(cand.node, "port", 0) or 0
+                ctx.event_bus.publish(DiagnosticProgress(
+                    pass_num=p_idx,
+                    total_passes=self.passes,
+                    completed=curr_c,
+                    total=len(shuffled),
+                    node_id=cand.node_id,
+                    protocol=proto,
+                    endpoint=f"{addr}:{port_val}" if addr else "",
+                    success=success,
+                    latency_ms=lat,
+                    speed_mbps=spd,
+                    error=err_msg,
+                ))
 
-                    results = await asyncio.gather(*[t[1] for t in tasks], return_exceptions=True)
+            await run_xray_batches(
+                ctx,
+                self.stage_name,
+                shuffled,
+                self.batch_size,
+                self.concurrency,
+                XrayBatchRunner,
+                build_batch_xray_config,
+                _worker,
+            )
 
-                    for (cand, _), res in zip(tasks, results):
-                        pass_completed += 1
-                        success = False
-                        lat: float | None = None
-                        spd: float | None = None
-                        err_msg: str | None = None
-                        if isinstance(res, tuple):
-                            success, lat, spd = res
-                            if not success:
-                                err_msg = "Ping or download sweep failed"
-                        elif isinstance(res, Exception):
-                            err_msg = str(res)
-
-                        cand.probe_runs.append(
-                            {
-                                "pass": p_idx,
-                                "success": success,
-                                "latency_ms": lat,
-                                "speed_mbps": spd,
-                            }
-                        )
-                        proto = (getattr(cand.node, "protocol", "") or "").upper()
-                        addr = getattr(cand.node, "address", "") or ""
-                        port_val = getattr(cand.node, "port", 0) or 0
-                        endpoint = f"{addr}:{port_val}" if addr else ""
-                        ctx.event_bus.publish(
-                            DiagnosticProgress(
-                                pass_num=p_idx,
-                                total_passes=self.passes,
-                                completed=pass_completed,
-                                total=len(shuffled),
-                                node_id=cand.node_id,
-                                protocol=proto,
-                                endpoint=endpoint,
-                                success=success,
-                                latency_ms=lat,
-                                speed_mbps=spd,
-                                error=err_msg,
-                            )
-                        )
-
-        # Calculate metrics and effective speeds
         surviving: list[NodeCandidate] = []
         with ctx.db._get_connection() as conn:
             for cand in ctx.candidates:
                 passes_ok = [r for r in cand.probe_runs if r.get("success")]
-                total_sweeps = len(cand.probe_runs) or self.passes
-                reliability = len(passes_ok) / total_sweeps
-                cand.reliability_factor = round(reliability, 3)
-
+                rel = len(passes_ok) / (len(cand.probe_runs) or self.passes)
+                cand.reliability_factor = round(rel, 3)
                 if passes_ok:
                     mean_lat = sum(float(r["latency_ms"]) for r in passes_ok) / len(passes_ok)
                     mean_spd = sum(float(r["speed_mbps"]) for r in passes_ok if r["speed_mbps"]) / len(passes_ok)
                     cand.latency_ms = round(mean_lat, 2)
                     cand.speed_mbps = round(mean_spd, 3)
                     cand.effective_speed_mbps = calculate_effective_speed(
-                        reliability=reliability,
-                        mean_latency_ms=mean_lat,
-                        mean_speed_mbps=mean_spd,
+                        rel,
+                        mean_lat,
+                        mean_spd,
                         payload_mb=self.payload_mb,
                     )
                 else:
                     cand.effective_speed_mbps = 0.0
 
-                # Persist to database
                 conn.execute(
-                    """
-                    UPDATE nodes
-                    SET http_latency_ms = ?,
-                        last_speed_mbps = ?,
-                        effective_speed_mbps = ?,
-                        last_tested_at = ?
-                    WHERE node_id = ?;
-                    """,
+                    "UPDATE nodes SET http_latency_ms = ?, last_speed_mbps = ?, effective_speed_mbps = ?, last_tested_at = ? WHERE node_id = ?;",
                     (cand.latency_ms, cand.speed_mbps, cand.effective_speed_mbps, time.time(), cand.node_id),
                 )
-
                 if self.filter_dead and cand.reliability_factor <= 0.0:
                     cand.is_dead = True
                     continue
-
                 surviving.append(cand)
 
-        # Sort surviving candidates strictly by effective throughput descending
         surviving.sort(key=lambda c: c.effective_speed_mbps or 0.0, reverse=True)
         ctx.candidates = surviving
-
-        logger.info(
-            "PhysicsDiagnosticStage completed: %d candidates diagnosed, %d retained.",
-            len(ctx.candidates),
-            len(surviving),
-        )
         return ctx
