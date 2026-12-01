@@ -55,13 +55,25 @@ jobs:
           path: xflow_ci/bin/xray
           key: xflow-xray-bin-${{ runner.os }}-${{ runner.arch }}-v1
 
-      - name: Restore SQLite state cache
-        uses: actions/cache@v6
-        with:
-          path: xflow_ci/data/xrayflow.db
-          key: xflow-db-${{ runner.os }}-${{ github.run_id }}
-          restore-keys: |
-            xflow-db-${{ runner.os }}-
+      - name: Restore SQLite state from xflow-state
+        id: restore_state
+        run: |
+          set -euo pipefail
+          mkdir -p xflow_ci/data
+          BASE_STATE_SHA=""
+          if git ls-remote --exit-code --heads origin xflow-state >/dev/null 2>&1; then
+            git fetch --depth=1 origin xflow-state
+            BASE_STATE_SHA="$(git rev-parse FETCH_HEAD)"
+            if git cat-file -e "${BASE_STATE_SHA}:xrayflow.db" 2>/dev/null; then
+              git show "${BASE_STATE_SHA}:xrayflow.db" > xflow_ci/data/xrayflow.db
+              echo "Restored xflow_ci/data/xrayflow.db from origin/xflow-state (${BASE_STATE_SHA})."
+            else
+              echo "::warning::origin/xflow-state (${BASE_STATE_SHA}) has no xrayflow.db; starting cold."
+            fi
+          else
+            echo "origin/xflow-state does not exist yet; starting with a fresh SQLite database."
+          fi
+          echo "base_state_sha=${BASE_STATE_SHA}" >> "${GITHUB_OUTPUT}"
 
       - name: Install xflow_ci dependencies
         run: |
@@ -117,7 +129,7 @@ jobs:
 
           data = json.loads(meta_path.read_text(encoding="utf-8"))
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as gh_out:
-              for key in ("publish_output", "status", "surviving_count", "workflow"):
+              for key in ("publish_output", "status", "surviving_count", "workflow", "blacklist_additions_count"):
                   val = data.get(key, "")
                   if isinstance(val, bool):
                       out_val = str(val).lower()
@@ -128,22 +140,91 @@ jobs:
                   gh_out.write(f"{key}={out_val}\n")
           PY
 
-      - name: Publish xflow.txt to default branch
-        if: steps.xflow_run.outputs.publish_output == 'true'
+      - name: Save SQLite state to xflow-state
+        if: success()
         env:
+          BASE_STATE_SHA: ${{ steps.restore_state.outputs.base_state_sha }}
+          WORKFLOW_NAME: ${{ steps.xflow_run.outputs.workflow }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+
+          DB_PATH="xflow_ci/data/xrayflow.db"
+          if [ ! -s "${DB_PATH}" ]; then
+            echo "::warning::${DB_PATH} is missing or empty; skipping xflow-state update."
+            exit 0
+          fi
+
+          python - <<'PY'
+          import sqlite3
+          import sys
+
+          with sqlite3.connect("xflow_ci/data/xrayflow.db") as conn:
+              row = conn.execute("PRAGMA quick_check;").fetchone()
+          if not row or row[0] != "ok":
+              print(f"::error::SQLite PRAGMA quick_check failed: {row}", file=sys.stderr)
+              sys.exit(1)
+          print("SQLite PRAGMA quick_check passed: ok")
+          PY
+
+          CURRENT_STATE_SHA="$(git ls-remote --heads origin xflow-state | awk '{print $1}')"
+          if [ "${CURRENT_STATE_SHA}" != "${BASE_STATE_SHA}" ]; then
+            echo "::warning::origin/xflow-state changed during run (${BASE_STATE_SHA:-<absent>} -> ${CURRENT_STATE_SHA:-<absent>}); skipping DB push to preserve manual upload."
+            exit 0
+          fi
+
+          ORIGIN_URL="$(git remote get-url origin)"
+          AUTH_HEADER="AUTHORIZATION: basic $(printf 'x-access-token:%s' "${GITHUB_TOKEN}" | base64 -w0)"
+          STATE_DIR="$(mktemp -d)"
+          trap 'rm -rf "${STATE_DIR}"' EXIT
+
+          cp "${DB_PATH}" "${STATE_DIR}/xrayflow.db"
+          git -C "${STATE_DIR}" init -q
+          git -C "${STATE_DIR}" checkout --orphan xflow-state >/dev/null 2>&1
+          git -C "${STATE_DIR}" config user.name "github-actions[bot]"
+          git -C "${STATE_DIR}" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "${STATE_DIR}" add xrayflow.db
+          git -C "${STATE_DIR}" commit -q -m "chore(xflow-state): update xrayflow.db (${WORKFLOW_NAME} run ${GITHUB_RUN_ID})"
+          git -C "${STATE_DIR}" remote add origin "${ORIGIN_URL}"
+          git -C "${STATE_DIR}" -c "http.https://github.com/.extraheader=${AUTH_HEADER}" push --force origin xflow-state
+          echo "Saved xrayflow.db to orphan branch xflow-state."
+
+      - name: Publish xflow.txt and blacklist.txt to default branch
+        if: steps.xflow_run.outputs.publish_output == 'true' || (steps.xflow_run.outputs.blacklist_additions_count != '' && steps.xflow_run.outputs.blacklist_additions_count != '0')
+        env:
+          PUBLISH_OUTPUT: ${{ steps.xflow_run.outputs.publish_output }}
+          BLACKLIST_ADDITIONS_COUNT: ${{ steps.xflow_run.outputs.blacklist_additions_count }}
           WORKFLOW_NAME: ${{ steps.xflow_run.outputs.workflow }}
           SURVIVING_COUNT: ${{ steps.xflow_run.outputs.surviving_count }}
         run: |
           set -euo pipefail
 
-          STAGED_FILE="xflow_ci/results/candidate_xflow.txt"
-          if [ ! -s "${STAGED_FILE}" ]; then
-            echo "::warning::Staged output '${STAGED_FILE}' is missing or empty; skipping xflow.txt publish."
-            exit 0
+          HAS_XFLOW=0
+          STAGE_COPY="${RUNNER_TEMP}/candidate_xflow.txt"
+          if [ "${PUBLISH_OUTPUT}" = "true" ]; then
+            STAGED_FILE="xflow_ci/results/candidate_xflow.txt"
+            if [ -s "${STAGED_FILE}" ]; then
+              cp "${STAGED_FILE}" "${STAGE_COPY}"
+              HAS_XFLOW=1
+            else
+              echo "::warning::Staged output '${STAGED_FILE}' is missing or empty; skipping xflow.txt publish."
+            fi
           fi
 
-          STAGE_COPY="${RUNNER_TEMP}/candidate_xflow.txt"
-          cp "${STAGED_FILE}" "${STAGE_COPY}"
+          HAS_BLACKLIST=0
+          BLACKLIST_COPY="${RUNNER_TEMP}/blacklist_additions.txt"
+          if [ -n "${BLACKLIST_ADDITIONS_COUNT}" ] && [ "${BLACKLIST_ADDITIONS_COUNT}" != "0" ]; then
+            ADDITIONS_FILE="xflow_ci/results/blacklist_additions.txt"
+            if [ -s "${ADDITIONS_FILE}" ]; then
+              cp "${ADDITIONS_FILE}" "${BLACKLIST_COPY}"
+              HAS_BLACKLIST=1
+            fi
+          fi
+
+          if [ "${HAS_XFLOW}" -eq 0 ] && [ "${HAS_BLACKLIST}" -eq 0 ]; then
+            echo "No candidate_xflow.txt or blacklist additions to publish."
+            exit 0
+          fi
 
           BRANCH="${GITHUB_REF_NAME:-main}"
           git config user.name "github-actions[bot]"
@@ -153,17 +234,61 @@ jobs:
             echo "Publish attempt ${attempt}/4 against origin/${BRANCH}..."
             git fetch origin "${BRANCH}"
             git reset --hard "origin/${BRANCH}"
-            cp "${STAGE_COPY}" xflow.txt
 
-            git add xflow.txt
+            if [ "${HAS_XFLOW}" -eq 1 ]; then
+              cp "${STAGE_COPY}" xflow.txt
+              git add xflow.txt
+            fi
+
+            if [ "${HAS_BLACKLIST}" -eq 1 ]; then
+              BLACKLIST_COPY="${BLACKLIST_COPY}" python - <<'PY'
+          import os
+          from pathlib import Path
+
+          target = Path("xflow_ci/data/blacklist.txt")
+          target.parent.mkdir(parents=True, exist_ok=True)
+          existing_raw = target.read_text(encoding="utf-8", errors="ignore") if target.is_file() else ""
+
+          existing_keys = set()
+          for line in existing_raw.splitlines():
+              key = line.split("#", 1)[0].strip().lower().strip("[]")
+              if key:
+                  existing_keys.add(key)
+
+          additions = []
+          for line in Path(os.environ["BLACKLIST_COPY"]).read_text(encoding="utf-8", errors="ignore").splitlines():
+              stripped = line.strip()
+              if not stripped:
+                  continue
+              key = stripped.split("#", 1)[0].strip().lower().strip("[]")
+              if key and key not in existing_keys:
+                  additions.append(stripped)
+                  existing_keys.add(key)
+
+          if additions:
+              prefix = "\n" if (existing_raw and not existing_raw.endswith("\n")) else ""
+              with target.open("a", encoding="utf-8", newline="\n") as fh:
+                  fh.write(prefix + "\n".join(additions) + "\n")
+          PY
+              git add xflow_ci/data/blacklist.txt
+            fi
+
             if git diff --cached --quiet; then
-              echo "xflow.txt already matches remote origin/${BRANCH}; no commit needed."
+              echo "Target files already match remote origin/${BRANCH}; no commit needed."
               exit 0
             fi
 
-            git commit -m "chore(xflow): update xflow.txt (${SURVIVING_COUNT} nodes via ${WORKFLOW_NAME})"
+            if [ "${HAS_XFLOW}" -eq 1 ] && [ "${HAS_BLACKLIST}" -eq 1 ]; then
+              COMMIT_MSG="chore(xflow): update xflow.txt (${SURVIVING_COUNT} nodes) and blacklist.txt (+${BLACKLIST_ADDITIONS_COUNT}) via ${WORKFLOW_NAME}"
+            elif [ "${HAS_XFLOW}" -eq 1 ]; then
+              COMMIT_MSG="chore(xflow): update xflow.txt (${SURVIVING_COUNT} nodes via ${WORKFLOW_NAME})"
+            else
+              COMMIT_MSG="chore(xflow): sync blacklist.txt (+${BLACKLIST_ADDITIONS_COUNT} entries via ${WORKFLOW_NAME})"
+            fi
+
+            git commit -m "${COMMIT_MSG}"
             if git push origin "HEAD:${BRANCH}"; then
-              echo "Published xflow.txt successfully on attempt ${attempt}."
+              echo "Published to ${BRANCH} successfully on attempt ${attempt}."
               exit 0
             fi
 
@@ -171,7 +296,7 @@ jobs:
             sleep $((attempt * 2))
           done
 
-          echo "::error::Failed to publish xflow.txt after 4 attempts due to concurrent remote pushes."
+          echo "::error::Failed to publish to ${BRANCH} after 4 attempts due to concurrent remote pushes."
           exit 1
 
       - name: Upload run artifacts
