@@ -982,3 +982,15 @@ e0741e54733381c261a9471c19dc739c27426d59225b1004b04352b70c8b2eec  # GreyNoise: I
 5536b92dd9f6f8ce71cca5eabc69ded2cb0064f28430f6f42b58db5e60bd6335  # GreyNoise: Internet Scanning Noise (suspicious)
 132.145.80.230  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
 cabfdfbcfdc300bed8b68d75721b4502f8cdfa7e15682b77d9f6fb8de885a410  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+38.145.220.193  # Banned Google Region: IR
+ae6fb85cba815bd08c45534a1498c3ed217c4dbbf8788790693b4c04f469f1fd  # Banned Google Region: IR
+95e489t.pl17.h1clayd.shop  # Banned Google Region: RU
+6c92fc0676522668d4ffb8b891b34c479ac64e491de02b35400a73876874d015  # Banned Google Region: RU
+15.204.247.124  # Banned Google Region: IR
+973f01abca9685df295f39abcc7a544af0200d71e51785c078b0ba13dd2df30c  # Banned Google Region: IR
+51.79.49.116  # GreyNoise: Internet Scanning Noise (suspicious)
+324fea43da1e3eb932f8f2e5623f80e92913ff2cd7c96e531f782938390e9e12  # GreyNoise: Internet Scanning Noise (suspicious)
+172.245.106.236  # GreyNoise: Internet Scanning Noise (suspicious)
+c164bbe987ff46be87874d6d66296dfa43d508c1d55ed6f7d1f5cd93dcd0456e  # GreyNoise: Internet Scanning Noise (suspicious)
+145.223.68.58  # GreyNoise: Internet Scanning Noise (unknown)
+bab8880ee0c4714c92c088a77bb192ceaeaf3e3098541111598ad727c6af6213  # GreyNoise: Internet Scanning Noise (unknown)
