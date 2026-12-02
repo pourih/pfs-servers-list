@@ -960,3 +960,23 @@ a409bbfd598bda4812fa2e5d530bf141a031e0654f6d66fee5460a72027e3449  # GreyNoise: I
 228d8da69355f7f894355542b729224420f6abff1f3e5927235dec62cd0367f2  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
 179.43.140.24  # GreyNoise: Internet Scanning Noise (suspicious)
 5cecda06fe50e92de7469651a75e415490b20cdf36ef721870216fe143d8e59f  # GreyNoise: Internet Scanning Noise (suspicious)
+23.191.200.206  # Banned Google Region: IR
+cc21dead6130147e77c66ddeed3c1ad83f154c0452291d39462ac9823d9a3810  # Banned Google Region: IR
+13.143.239.224  # Banned Google Region: RU
+a01f9a73e16b95d51ed84cc58605a54a4ce1bc15b828191ea1e16016b9ec583b  # Banned Google Region: RU
+94.156.122.124  # IPv6 Exit IP: 2a13:7dc0:2000:290::1
+7332e61db079dbb253045ec02a573b3761447fd8c64fee8c1c008019a1f818a9  # IPv6 Exit IP: 2a13:7dc0:2000:290::1
+164.37.224.245  # Rotating Exit IP: 79.182.55.109 -> 79.182.55.112
+db03d1f7b8f190b3cdcae10ff301f22a26ddf33c9d0d8d42a56f577a956b7995  # Rotating Exit IP: 79.182.55.109 -> 79.182.55.112
+162.159.130.234  # Rotating Exit IP: 104.28.157.171 -> 104.28.166.204
+0b7250aedbc241e9ffb7b8075601b3826e22a5fefe9d87934bdd07f570d6fde9  # Rotating Exit IP: 104.28.157.171 -> 104.28.166.204
+185.71.216.177  # Rotating Exit IP: 67.159.49.35 -> 67.159.49.34
+bb1b6b97128793955b0f1964290f3515858d1b530b31e3aef55ea8e709bf2371  # Rotating Exit IP: 67.159.49.35 -> 67.159.49.34
+38.60.224.173  # GreyNoise: Internet Scanning Noise (unknown)
+bb32d93354a59924e0fbda25cbec13f7266d9ba7e8df0ccb874a0c55b643b187  # GreyNoise: Internet Scanning Noise (unknown)
+38.83.114.83  # GreyNoise: Internet Scanning Noise (unknown)
+e0741e54733381c261a9471c19dc739c27426d59225b1004b04352b70c8b2eec  # GreyNoise: Internet Scanning Noise (unknown)
+23.162.152.127  # GreyNoise: Internet Scanning Noise (suspicious)
+5536b92dd9f6f8ce71cca5eabc69ded2cb0064f28430f6f42b58db5e60bd6335  # GreyNoise: Internet Scanning Noise (suspicious)
+132.145.80.230  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+cabfdfbcfdc300bed8b68d75721b4502f8cdfa7e15682b77d9f6fb8de885a410  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
