@@ -1118,3 +1118,33 @@ xray-ikmqcro3-rapid-river-6.cloady.io  # GreyNoise: Internet Scanning Noise (unk
 71f16cb229582b26b928832f0464ce1e853c5722882f39d37cb12fbc771ebf19  # GreyNoise: Internet Scanning Noise (unknown)
 47.251.25.74  # GreyNoise: Internet Scanning Noise (unknown)
 96864ad486cebd7840b441f67dca4379107970ee482b1987d322b114fa0743b2  # GreyNoise: Internet Scanning Noise (unknown)
+85d9e9g.pl17.h1clayd.shop  # Banned Google Region: RU
+40ea4a235ef60eff073386056cc690c54ec89a0eb142c422b3011860a2b1eb7f  # Banned Google Region: RU
+143.246.211.240  # Banned Google Region: IR
+e594f2de2066367ffed91747e0cf2fea20308ba3c28e91a7eec42335924a17e9  # Banned Google Region: IR
+191.217.215.228  # Banned Google Region: IR
+5cd8f76b471676dcdcf461d07fb2bfa2003eee231fb0b97c42dfa4c11caefa0d  # Banned Google Region: IR
+104.21.76.96  # Banned Google Region: RU
+d1a8a6e3b8890405c237e191508c696757319413e2bbda33a4d90929fbee07cd  # Banned Google Region: RU
+194.238.79.86  # Banned Region: RU
+9a086021cf9c8da8dcbb7b1f9b9f70973552c57358d8cbc1f2202e87aafc707b  # Banned Region: RU
+57.129.52.47  # Banned Google Region: IR
+3152b4fb2df2b44efbd02577f6856d70506b30eeb8fc89aaf0190ff4ffb981c5  # Banned Google Region: IR
+156.245.232.239  # Banned Region: HK
+411ef93a6d6a7ce59d0d11dd7db9c9812fd4e0f5e2b0cda038ab1e0daefd1100  # Banned Region: HK
+185.71.216.95  # Banned Google Region: IR
+75d381e9d1067635c90997dd223eec5932346c2534cc1b0fa0aa8f3e34d667a1  # Banned Google Region: IR
+jdwacdi.cvewfjg.shop  # IPv6 Exit IP: 2a0a:4cc0:c0:6563:28c5:15ff:fe62:9c90
+96b407a3eb80a3e70138ab5a4dbd40dbbb188156d60332f2b084ad9173165437  # IPv6 Exit IP: 2a0a:4cc0:c0:6563:28c5:15ff:fe62:9c90
+195.123.213.28  # IPv6 Exit IP: 2a02:27ac::20d1
+11cf61240703052b0ff48be52f2b6812099e5100d4c7b19cdad4b0755ba4c452  # IPv6 Exit IP: 2a02:27ac::20d1
+leviko-at9650.shopingggg.ir  # Rotating Exit IP: 51.241.209.4 -> 51.241.209.6
+de97ee1ec5561ac246a60742e72ec6428885716512351e853d135ab9b65ead56  # Rotating Exit IP: 51.241.209.4 -> 51.241.209.6
+104.16.10.185  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+482ed63d325f8e07d8378cdc599706445459664d06e707689f80efbab24a9666  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+leviko-de9126.shopingggg.ir  # GreyNoise: Internet Scanning Noise (suspicious)
+4ca8c05f824e10212368996f5585fbf3768c663634c95607b667b087279cc07c  # GreyNoise: Internet Scanning Noise (suspicious)
+138.199.55.230  # GreyNoise: Malicious Activity
+7c6cf960f6b2fbaa3bae3bb59cd003bdf8d76609a7715a46af0c0e4a80eeecc3  # GreyNoise: Malicious Activity
+198.105.123.53  # GreyNoise: Internet Scanning Noise (unknown)
+9f805d137969efcb49e892cf9980b99ebcabeeb95dc1d686c6f72dd223523872  # GreyNoise: Internet Scanning Noise (unknown)
