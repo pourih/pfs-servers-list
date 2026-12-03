@@ -1238,3 +1238,33 @@ ba533d8e5ce912c5e0bcec150ac2ef469a10d6b1cfba76d4a1dc73ce49f86283  # IPv6 Exit IP
 49c7f6f4b0f3e5c1ca246f87646ebc0f6577251b6c772a19a4b897bbc34df65a  # GreyNoise: Internet Scanning Noise (unknown)
 149.88.107.51  # GreyNoise: Internet Scanning Noise (unknown)
 63dfb91cdace43ca497df02b326b42d1603e49d1446701564b3b4e53e20c9441  # GreyNoise: Internet Scanning Noise (unknown)
+152.53.127.214  # Banned Google Region: IR
+685e18bedd4c490635806ddac9e49cd1174f1125d51ea9bc29158de21a757211  # Banned Google Region: IR
+150.251.141.227  # Banned Google Region: RU
+c09ba8dadadeeaeee397bee95d4f8cbc751009488ad36bc3480a0258fd215402  # Banned Google Region: RU
+inlay.merlano.monster  # Banned Google Region: RU
+470b6e3b17aefe3073a6b86b98d9f125671caeb3530b2da0730d00ed7bee1c70  # Banned Google Region: RU
+79.182.70.192  # Banned Google Region: IR
+a22adf681d76345ff1a83b92145a4d417cd7a8ef35adc5f04a21906386a71bbf  # Banned Google Region: IR
+9.247.54.228  # Banned Google Region: RU
+273566b1e0b73f636df9c53ef3e925a08e1702dafeef86e8ae30ff24fd2f10a6  # Banned Google Region: RU
+45.86.158.235  # Banned Google Region: RU
+15a7d431c02c2ebff152908d60122b27c21b1e44a6a824ec8c96189d7daa7e99  # Banned Google Region: RU
+178.172.227.228  # Banned Google Region: IR
+818d7315e7a57b3fca9a6e49a426a4ac9ad9e802ed915e8ebce9c770a3341b63  # Banned Google Region: IR
+83.141.70.167  # Banned Google Region: RU
+2c63b9703c17e229b12969bf480028334e627d6454f93ea2069cfa4fd4a617d5  # Banned Google Region: RU
+e60833x.nl7.h1clayd.click  # Banned Google Region: RU
+d4a6b7197b9f2bcd5f26498f652cadc2ab68abf7c872be642a032c4feced76e8  # Banned Google Region: RU
+62.210.24.143  # IPv6 Exit IP: 2001:bc8:32d7:181::200
+e18b4ba753d8163e261a36454899784a13da7b146f4e3e1e55c4001cd774ee99  # IPv6 Exit IP: 2001:bc8:32d7:181::200
+104.16.10.84  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+4d26763af270d124d89aea8d0cc749d33faaa360f9727dc46c414618828d8fe0  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+162.159.192.6  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+a36484f96016d86fe8b144fda18f03836408f0822fbb8a499e773d2b66e15853  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+lesson10.schoolpizorbz.xyz  # GreyNoise: Internet Scanning Noise (suspicious)
+5d8e2469e79ff2b7b32358a90588f9d0a11c8900c4e175fb18432f6af0a41c54  # GreyNoise: Internet Scanning Noise (suspicious)
+8.211.131.30  # GreyNoise: Internet Scanning Noise (unknown)
+58c6a752dcfd9abc3cca69267e33bbc38e232954ddd41880d89aef287b76f849  # GreyNoise: Internet Scanning Noise (unknown)
+leviko-fi9113.shopingggg.ir  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+4ae6b54b453615999771235768ee1b335f5cd07de579e06d1a19a28c16e1eda3  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
