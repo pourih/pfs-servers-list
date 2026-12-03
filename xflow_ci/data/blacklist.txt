@@ -1082,3 +1082,37 @@ fi3.nucu4ka.space  # GreyNoise: Internet Scanning Noise (unknown)
 5edea5ce931815f30be9b9f30bb2146f4835031ee1ec9db1ffa8e7a74e113a62  # GreyNoise: Internet Scanning Noise (unknown)
 43.129.80.179  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
 3672070f4260242d3ea8d110e6303b9d7ae0aa1162babaf8b613a689ee6b6d39  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+sync.2ml.bid  # Banned Google Region: RU
+15882c7ff0ec46c479b54c9c82accaf653ff3391835c17a423590d04c9e79bf4  # Banned Google Region: RU
+f2b773t.nl12.h1clayd.click  # Banned Google Region: RU
+a2805aa785ff4afb71470d370f5521f46c1fe3a507c01270e36d4e8e1a99d896  # Banned Google Region: RU
+201.51.12.98  # Banned Region: RU
+f612db9630a794dbad6b261c3b4db462665c3e12d648f2a67ff6b29877f19298  # Banned Region: RU
+5.23.53.44  # Banned Google Region: RU
+124036dd19ba806f5ae4149557efea19db25decb93ec52b26b6ef3e3429b26cd  # Banned Google Region: RU
+31.58.191.93  # Banned Google Region: RU
+e0bc70c4b6b0935233bdbec1ef2af1e04cd04cb3eadaf14f70f805b46fd97794  # Banned Google Region: RU
+104.27.0.1  # Banned Google Region: RU
+2fa748ff04ff8bc812c0be378aef0b888df9fe9a54f68a0a1b09c794f2fdd4e5  # Banned Google Region: RU
+172.66.0.1  # Banned Google Region: RU
+212b31d55e03f746e7a532857ff1cf5dcffb137cffe6b4376f20c1719b7c24b0  # Banned Google Region: RU
+46.29.255.123  # Banned Google Region: IR
+7e7182b32d0eb59a58919d25e7271aa20bf906bc77a216d61aa465a6c5584dbe  # Banned Google Region: IR
+154.9.227.100  # IPv6 Exit IP: 2001:41d0:801:2000::508a
+307a18338e5572cd69866cf484bbec329aa27d7be2f4e04f8c0e46de66b21340  # IPv6 Exit IP: 2001:41d0:801:2000::508a
+104.16.10.72  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+e1be82f735e884aab4efaef6e1fcda76e3cbcf71dafa88a1d299018bd2534f2f  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+8.6.112.148  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+009bfc44c03aabcee72c2df9315bee83dd20930179c2b3ce6abbf576c765d410  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+user.betust.net  # GreyNoise: Malicious Activity
+0ea826f82f984f1ff900a7d2a251852bb8606cfb017053ce34df1a4ec5d4d3da  # GreyNoise: Malicious Activity
+51.222.155.32  # GreyNoise: Internet Scanning Noise (suspicious)
+69790a3da6fab00ee0308cdb70f2a6018d7fcbdc32565e6b6017a61733541695  # GreyNoise: Internet Scanning Noise (suspicious)
+103.14.27.207  # GreyNoise: Internet Scanning Noise (suspicious)
+72ac8f841f9f53e95cdcfe1018b3a0e9a4fa84d7b8778f82e5c9be7fc498768f  # GreyNoise: Internet Scanning Noise (suspicious)
+67.220.95.49  # GreyNoise: Internet Scanning Noise (suspicious)
+65c7f4d2736986c771a4c2262871029b1d2647d78fb5f22397c612ea5f3306a3  # GreyNoise: Internet Scanning Noise (suspicious)
+xray-ikmqcro3-rapid-river-6.cloady.io  # GreyNoise: Internet Scanning Noise (unknown)
+71f16cb229582b26b928832f0464ce1e853c5722882f39d37cb12fbc771ebf19  # GreyNoise: Internet Scanning Noise (unknown)
+47.251.25.74  # GreyNoise: Internet Scanning Noise (unknown)
+96864ad486cebd7840b441f67dca4379107970ee482b1987d322b114fa0743b2  # GreyNoise: Internet Scanning Noise (unknown)
