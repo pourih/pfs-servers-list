@@ -994,3 +994,55 @@ ae6fb85cba815bd08c45534a1498c3ed217c4dbbf8788790693b4c04f469f1fd  # Banned Googl
 c164bbe987ff46be87874d6d66296dfa43d508c1d55ed6f7d1f5cd93dcd0456e  # GreyNoise: Internet Scanning Noise (suspicious)
 145.223.68.58  # GreyNoise: Internet Scanning Noise (unknown)
 bab8880ee0c4714c92c088a77bb192ceaeaf3e3098541111598ad727c6af6213  # GreyNoise: Internet Scanning Noise (unknown)
+15.235.121.109  # Banned Google Region: IR
+1628f65107f1ef0399224ecb6960778473b9ffbed816b62fd370cb01a0f4de52  # Banned Google Region: IR
+54.39.96.233  # Banned Google Region: IR
+9267bd6b30100a411a15ba732927013f13e6fc1395af3fdfb8ea667318992034  # Banned Google Region: IR
+216.219.92.98  # Banned Google Region: RU
+648a192c38d5714492ba9e011ed5a46e88c1f0dbecd9c0e0cf9edbcac3652608  # Banned Google Region: RU
+201.4.100.9  # Banned Google Region: RU
+57599e6153e98f3f6d11fade5d2b382f6acc690f2680c0652dd45c396f792329  # Banned Google Region: RU
+leviko-us2858.shopingggg.ir  # Banned Google Region: IR
+13dae3f9c0d9c1a4e6cac51be41a036fb0174a9a7d4e4405455e7a420754f37c  # Banned Google Region: IR
+45.194.66.177  # Banned Google Region: RU
+c600fd353a8ba5ce4f45c7f8c5b650a5ed7187bcba60115d765642306f9afb01  # Banned Google Region: RU
+31.77.9.90  # Banned Google Region: RU
+55b6b184c277d306f9c77c6a3a4ff995a0fce3a4590306282c168c2526c88e56  # Banned Google Region: RU
+193.3.189.14  # Banned Google Region: RU
+4eb1d77b055c714ad1102e1b5a373914da3d7e6b3fdb7026249f39f8f27fa412  # Banned Google Region: RU
+45.15.161.5  # Banned Google Region: RU
+201aea8b9a9843982da6b8b74621f07204882e713b8673a426792dd4db1a713d  # Banned Google Region: RU
+196.196.148.247  # Banned Google Region: RU
+46b17832c08602193792a6bb23baa583f743d2871922fbd42f7d15769776d5e7  # Banned Google Region: RU
+161.97.160.224  # Banned Google Region: RU
+bc393a2a120da045c57b35cc435c032ff24fc9259c9992bae8b7e616abba44bf  # Banned Google Region: RU
+84.247.155.196  # Banned Google Region: IR
+9f9f0ba269bafdf994c613de7f4e187803c012cfb9475390491bb44e2cfe54f5  # Banned Google Region: IR
+13.141.37.4  # Banned Google Region: RU
+1a4e9f86d66c267bb21fcb9f30ef0828c1b0d002ebc2dd363b001265175c3e72  # Banned Google Region: RU
+8.217.1.203  # Banned Region: HK
+0ef1b28ff3cc19fd82580fa1eb7c4cfd95803bd0fef0328dc233fe3cb0915075  # Banned Region: HK
+jp.sth-outline.giize.com  # IPv6 Exit IP: 2600:3c18::2000:2aff:fe5a:3f5e
+93721844fd8b159267b4236a3a7cce91355e3156408c48feba0e2dd0ab7065c9  # IPv6 Exit IP: 2600:3c18::2000:2aff:fe5a:3f5e
+140.245.113.33  # IPv6 Exit IP: 2603:c024:451b:2900:0:fc0e:479:2e1d
+9afc7798442d10e6df3bdef0aa9963bf6e0f92652cf3057b5556aaca08b26ea9  # IPv6 Exit IP: 2603:c024:451b:2900:0:fc0e:479:2e1d
+web-tomcat.pages.dev  # Rotating Exit IP: 104.28.167.107 -> 104.28.161.128
+ef1a70311be5b048e5a9ed400eae62ad77a79d5aee4df098004ff2e02075fa4a  # Rotating Exit IP: 104.28.167.107 -> 104.28.161.128
+104.20.22.159  # Rotating Exit IP: 104.28.167.107 -> 104.28.152.252
+8ae01aaa8e68396e6401efc50c17e33237abb14b680c40493d4c4a2d896442ca  # Rotating Exit IP: 104.28.167.107 -> 104.28.152.252
+129.153.71.28  # Rotating Exit IP: 168.138.46.67 -> 138.2.31.37
+9db7485b67e30c8c39bade6a3228f2727233f2edd538f8b3e802f1acfad376c6  # Rotating Exit IP: 168.138.46.67 -> 138.2.31.37
+79.127.184.75  # GreyNoise: Internet Scanning Noise (unknown)
+2f90c813527b4906dc12b49f57177fef79f6b161fbe28ede5baf54f3426bb549  # GreyNoise: Internet Scanning Noise (unknown)
+46.62.152.237  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+3e85996093e30eda367e77144219cbb89611565c3eb146f2a39fd8c05686f76e  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+47.74.40.77  # GreyNoise: Internet Scanning Noise (unknown)
+995831709f2b653cd6584ffe24222375d671d13a8a13f7e5accffae6dbd55efd  # GreyNoise: Internet Scanning Noise (unknown)
+38.54.59.102  # GreyNoise: Internet Scanning Noise (unknown)
+911f5151ceba6d4b2e266536119f22699146d393306ef939c046998466664925  # GreyNoise: Internet Scanning Noise (unknown)
+151.245.106.49  # GreyNoise: Internet Scanning Noise (suspicious)
+2da32b332997a75b414df1b2ef80c09fb5145e628940cba67ec5d2542d8b6121  # GreyNoise: Internet Scanning Noise (suspicious)
+47.245.54.15  # GreyNoise: Internet Scanning Noise (unknown)
+88077838d34a2a3cb0cc2d8405b3451e9e5a3bd3c799916fc1cd52bc5f078b34  # GreyNoise: Internet Scanning Noise (unknown)
+nele.neobo-tooth.ru  # GreyNoise: Internet Scanning Noise (unknown)
+9569658ecff3c286bba2cd32e0727f531bf2f1a0ec8e9c17c006f7f868556cbb  # GreyNoise: Internet Scanning Noise (unknown)
