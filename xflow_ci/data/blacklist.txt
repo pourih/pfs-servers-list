@@ -1270,3 +1270,27 @@ lesson10.schoolpizorbz.xyz  # GreyNoise: Internet Scanning Noise (suspicious)
 58c6a752dcfd9abc3cca69267e33bbc38e232954ddd41880d89aef287b76f849  # GreyNoise: Internet Scanning Noise (unknown)
 leviko-fi9113.shopingggg.ir  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
 4ae6b54b453615999771235768ee1b335f5cd07de579e06d1a19a28c16e1eda3  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+91.134.35.72  # Banned Google Region: IR
+cf8442014e033648f9e662a42cdc298bf36ae7d21e0f134a7f4d0774d6a8d05e  # Banned Google Region: IR
+jdvymxi.cvewfjg.shop  # Banned Google Region: IR
+c97eff9be26d4a086dce49016fee55d0f67be939d5233ddf0d7614e0fce9152e  # Banned Google Region: IR
+5.180.27.134  # Banned Google Region: IR
+f25e3422e99113d57ccaab87715732120511e18d0c7ed309660273aee458ff21  # Banned Google Region: IR
+196.240.125.18  # Banned Google Region: RU
+def158b217a2a57afff4465abdc7ad5534538cc5ed1cbcc56391bf88f24f147e  # Banned Google Region: RU
+103.238.227.211  # Banned Region: HK
+568662a7126d477bef977edeabed8e58172df8d931770e38b30e3445dac0d0fa  # Banned Region: HK
+79.182.70.220  # Banned Region: RU
+c787b55d8851ff2a09916fe180bcafccc880a250f1c02d765499caa5c51a7d58  # Banned Region: RU
+196.196.148.85  # Banned Region: RU
+78533b6b513e86d2c9cd4970a1057499856f7c0be97b1b2e86b5685403498166  # Banned Region: RU
+45.153.245.217  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+0d88c2fa03dab900e73799ec69c4d48f358aa5948a8117881f969cec7e85e7f7  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+188.114.98.5  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+96ca71ab4ce5bb36ae5f36a2bdbec05e065473216aa3bd5fe7056ca0d3935049  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+167.17.64.42  # GreyNoise: Internet Scanning Noise (suspicious)
+5d2bb4d063f1139fa9c9e638fa35289cf9d912931d033d9c78b2f254b4031ebf  # GreyNoise: Internet Scanning Noise (suspicious)
+142.202.51.42  # GreyNoise: Internet Scanning Noise (unknown)
+84633a24b788db353bfd30148c1a0b5ac3ebe0c875f7e9d6c170d247c904753b  # GreyNoise: Internet Scanning Noise (unknown)
+51.89.194.151  # GreyNoise: Internet Scanning Noise (unknown)
+4b4e1e295efcf345b122819bbc1ab6e325a5c73cf73219e65b1eb9a5ccdc5ddd  # GreyNoise: Internet Scanning Noise (unknown)
