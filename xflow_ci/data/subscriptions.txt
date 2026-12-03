@@ -2,6 +2,8 @@
 # One URL per line. Empty lines and lines starting with '#' are ignored.
 # Do NOT add xflow.txt (circular) or pfs_servers.txt (managed by sync.yml).
 
+https://raw.githubusercontent.com/pourih/pfs-servers-list/refs/heads/main/xflow.txt
+
 https://raw.githubusercontent.com/HakurouKen/free-node/refs/heads/main/public
 https://raw.githubusercontent.com/sinavm/SVM/refs/heads/main/subscriptions/xray/base64/mix
 https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/Z.txt
