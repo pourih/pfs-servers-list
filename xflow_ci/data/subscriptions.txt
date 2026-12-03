@@ -1,6 +1,5 @@
 # List of V2Ray/Xray subscription URLs (HTTP/HTTPS)
 # One URL per line. Empty lines and lines starting with '#' are ignored.
-# Do NOT add xflow.txt (circular) or pfs_servers.txt (managed by sync.yml).
 
 https://raw.githubusercontent.com/pourih/pfs-servers-list/refs/heads/main/xflow.txt
 
