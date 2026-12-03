@@ -1044,3 +1044,41 @@ ef1a70311be5b048e5a9ed400eae62ad77a79d5aee4df098004ff2e02075fa4a  # Rotating Exi
 88077838d34a2a3cb0cc2d8405b3451e9e5a3bd3c799916fc1cd52bc5f078b34  # GreyNoise: Internet Scanning Noise (unknown)
 nele.neobo-tooth.ru  # GreyNoise: Internet Scanning Noise (unknown)
 9569658ecff3c286bba2cd32e0727f531bf2f1a0ec8e9c17c006f7f868556cbb  # GreyNoise: Internet Scanning Noise (unknown)
+172.64.80.1  # Banned Google Region: RU
+53dd22233dba58a8f3f3e0a6e331df845ca856e2d01434346960eec671c0979c  # Banned Google Region: RU
+3e043ex.de40.h1clayd.shop  # Banned Google Region: RU
+cf6e070e9d7c7909445d99d81c7bc07786c1b2c2306597dc395d83d438b5460f  # Banned Google Region: RU
+31.77.9.66  # Banned Google Region: RU
+68b5dbf8e3c3b99baaf322454476dbd7294824160198d4c9a4b337dc562f55b6  # Banned Google Region: RU
+31.59.117.196  # Banned Google Region: RU
+23f6a757a570d538ad75da3311e04645613554611826431580b082c712269768  # Banned Google Region: RU
+878a3bx.pl17.h1clayd.shop  # Banned Google Region: RU
+8a8ccab2d0d1bb32502b8ee413e8118e89a0b2f7b9cc6c6bd425f5dd2ddbf289  # Banned Google Region: RU
+177.202.76.30  # Banned Google Region: RU
+816c472313e2dc35b004bc59e372d40cd5d8b3c587e82963e2a1e03dfc08c243  # Banned Google Region: RU
+201.24.116.192  # Banned Region: RU
+b7edfc2df341dcde6279a0eb1db7f6caa36d643ff45301d76953404e56a16fc6  # Banned Region: RU
+196.245.153.111  # Banned Google Region: RU
+9096fff1c65ea0a8b293aa538350683312b7df4a3ac63e54cfd311ab5df4abe7  # Banned Google Region: RU
+46.28.71.247  # Banned Google Region: RU
+ab604f7fb6513953b20337042254b7d7cba069825dfd1910edf0cb3dd614b1f5  # Banned Google Region: RU
+31.57.108.24  # Banned Google Region: IR
+27fa68bac12e7398c7f7e4a17bc1244e29be7bdec810f55a58f637ebf38a9974  # Banned Google Region: IR
+152.53.239.182  # IPv6 Exit IP: 2a0a:4cc0:c0:638f:44c5:f8ff:fee0:b1a
+5e61aa419ade10f26d25a6ddfeccc6839fb6aece4c59836e342f1999f893e710  # IPv6 Exit IP: 2a0a:4cc0:c0:638f:44c5:f8ff:fee0:b1a
+45.32.57.15  # Rotating Exit IP: 104.28.165.172 -> 104.28.165.170
+34b0b25f57df4a028a661297d99b1bf8e19a832d7be2b7057bec2a2f6986a259  # Rotating Exit IP: 104.28.165.172 -> 104.28.165.170
+8.34.70.237  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+050400e3617b3dece40c404f91de6b8112863932b22f8e2059edcc053ad2b589  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+144.31.125.60  # GreyNoise: Internet Scanning Noise (unknown)
+4dd5b6c9c58caaf0e1d538027477a6e2d362cbffb9ed8ed8696398769e93ef57  # GreyNoise: Internet Scanning Noise (unknown)
+46.250.250.149  # GreyNoise: Internet Scanning Noise (unknown)
+81cb17e626c7fc0b46c17da0fb56fb059ddaae70d3ad4c1b105e63991b106832  # GreyNoise: Internet Scanning Noise (unknown)
+31.77.13.2  # GreyNoise: Internet Scanning Noise (unknown)
+96a14fdf26ab7cbc5373f3d97e8708cf9389e9c8808a50e3ac3f748ff2068ba9  # GreyNoise: Internet Scanning Noise (unknown)
+51.15.16.68  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+f15b894540c235dfa9671d563c57de230af342e0fac54d131576fed91600c7d0  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+fi3.nucu4ka.space  # GreyNoise: Internet Scanning Noise (unknown)
+5edea5ce931815f30be9b9f30bb2146f4835031ee1ec9db1ffa8e7a74e113a62  # GreyNoise: Internet Scanning Noise (unknown)
+43.129.80.179  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+3672070f4260242d3ea8d110e6303b9d7ae0aa1162babaf8b613a689ee6b6d39  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
