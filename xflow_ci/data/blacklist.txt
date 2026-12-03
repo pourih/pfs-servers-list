@@ -1180,3 +1180,51 @@ c67d39abb417166e23208d3d9fde163bcdb0e961824e3a4f042ec4325f3e28c2  # GreyNoise: S
 e7535a862b398949bf2bead31728401762a8e5a99db0e849b6638b167a515d89  # GreyNoise: Internet Scanning Noise (unknown)
 f1a8d9g.se5.h1clayd.shop  # GreyNoise: Internet Scanning Noise (unknown)
 26de38d51202f394a386957283910edd7bfab6fdae6975abb466c30cae04d888  # GreyNoise: Internet Scanning Noise (unknown)
+xray1-direct-mci1-fs-ce.freesocks.work  # Banned Google Region: IR
+82913c1776432b9fe26de2b5929dd7858de816553f2fa2c1628104fddaf6b13f  # Banned Google Region: IR
+9.247.54.204  # Banned Google Region: RU
+606d85e61f73391afccde70ea678ac45c9ad984401519164f325c7e9733e2f3d  # Banned Google Region: RU
+77.221.132.206  # Banned Google Region: IR
+4335edf0150b5c63d47be1cdf696ebc3d0c15030c5de4ffc62722554cce7247b  # Banned Google Region: IR
+78.40.209.80  # Banned Google Region: IR
+0603365f3352d1377dc049cdc6a0232a42bf59ddd7b5c66fafc655c081b33e48  # Banned Google Region: IR
+23.88.25.29  # Banned Google Region: RU
+2d22da776741912fe209b7c7fa2c04119ddb79981194d9ce16cce8a99be744ec  # Banned Google Region: RU
+ac08d6g.nl12.h1clayd.click  # Banned Google Region: RU
+fb8737b1de16db112e21198adbe87193a22dfe18f10aa8ff2fb52267f734db22  # Banned Google Region: RU
+153.56.229.123  # Banned Google Region: RU
+6281bc164a6bca27c1ce0a2449d0a6dafbbcad16fb3c96c82186aefa85f0dea2  # Banned Google Region: RU
+178.20.208.174  # Banned Region: RU
+9ac47cd1d3cc120bae2f5625728dbf15bd07516cb28190cb579a110e3ccffd51  # Banned Region: RU
+172.64.155.209  # Banned Google Region: RU
+b1f72e316e2027044599f111fdf73caf0241eee210bf3fe27ed4170fcc1dabba  # Banned Google Region: RU
+31.76.91.98  # Banned Google Region: IR
+97121a39c2d16c25da203fc2fcca3dfb5bc860025e9ee5604c8d18a2d522fa62  # Banned Google Region: IR
+leviko-it0235.shopingggg.ir  # Banned Google Region: IR
+3e6a9a97162f846963d1da5732c5547dd8d55758094cda855c28ec1daa7acbed  # Banned Google Region: IR
+31.77.144.255  # Banned Google Region: IR
+bdb48111eb7b56da03612972805850fdd1254fa17df8e8a397e52ef397bb2ad3  # Banned Google Region: IR
+188.114.98.0  # Banned Google Region: RU
+a3e39ac73b9b9f6ae0aa4d869f18ff7cb9995fd0e348cc9bb61473b11b843277  # Banned Google Region: RU
+196.245.153.104  # Banned Region: RU
+cee2067a14c0da5fc2ebc10bd7cca6d8254db139dffd9020b754367a44a40569  # Banned Region: RU
+87.120.106.147  # Banned Google Region: IR
+06046388d391a872020e5ea1732d57b2cf3dcdde91c684afb129f1a8a484a2dd  # Banned Google Region: IR
+152.53.236.182  # IPv6 Exit IP: 2a0a:4cc0:c0:6563:28c5:15ff:fe62:9c90
+5bce5005efca956eacab06e7bfa7f086c835552354a3ff9eba9384175c1c34d3  # IPv6 Exit IP: 2a0a:4cc0:c0:6563:28c5:15ff:fe62:9c90
+62.210.101.87  # IPv6 Exit IP: 2001:bc8:1201:709:ca1f:66ff:fec9:21a8
+ba533d8e5ce912c5e0bcec150ac2ef469a10d6b1cfba76d4a1dc73ce49f86283  # IPv6 Exit IP: 2001:bc8:1201:709:ca1f:66ff:fec9:21a8
+104.105.136.111  # IPv6 Exit IP: 2600:3c18::2000:2aff:fe5a:3f5e
+6378f77dcdfd6976bde94c78e3ce96ac8016569c80169377e10dfbc3634fdb2b  # IPv6 Exit IP: 2600:3c18::2000:2aff:fe5a:3f5e
+104.21.70.228  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+172a20cd4358b1343991a579b8696a989766d1f1ba36e98c769bd4b203da2113  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+162.159.192.5  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+1a05df1518a8474916b17f6b3a1c9886bfd85210501fcbd92580af8a45b01861  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+67.220.74.250  # GreyNoise: Internet Scanning Noise (unknown)
+738d9b9642f6f440947efe7a533d875015329df71fd27071d70d29d6f4a4de5c  # GreyNoise: Internet Scanning Noise (unknown)
+38.128.66.249  # GreyNoise: Internet Scanning Noise (suspicious)
+7b60a5ba4ebfb2ec1908b34a9e3c2abb3e0765dbd15a3c8f00356c4c8c484726  # GreyNoise: Internet Scanning Noise (suspicious)
+38.143.66.142  # GreyNoise: Internet Scanning Noise (unknown)
+49c7f6f4b0f3e5c1ca246f87646ebc0f6577251b6c772a19a4b897bbc34df65a  # GreyNoise: Internet Scanning Noise (unknown)
+149.88.107.51  # GreyNoise: Internet Scanning Noise (unknown)
+63dfb91cdace43ca497df02b326b42d1603e49d1446701564b3b4e53e20c9441  # GreyNoise: Internet Scanning Noise (unknown)
