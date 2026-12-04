@@ -1345,3 +1345,37 @@ af2bcb9683f936106e73ad7dcb1d420e66db87fc7c20c8afbd09e72c5c1bb803  # GreyNoise: I
 c7d338a35dc0f4047e8a90a24fdc0da049d5e80c321861567affc2b632669ccb  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
 8.209.245.25  # GreyNoise: Internet Scanning Noise (unknown)
 d3186391c3d95c49b079e92d9d37f9cf853035ac2c371b00b8fa7be50acbfaf7  # GreyNoise: Internet Scanning Noise (unknown)
+107.150.19.24  # Banned Google Region: RU
+c2b5225e349b9f4a03bd2f6a687c591bae374e348d30345aac5498b4edc23054  # Banned Google Region: RU
+201.8.64.254  # Banned Region: RU
+95884b560484dacc03a279d0ff1a9ea1c9e3642efb816e5a6c1e598365ac7408  # Banned Region: RU
+ea3933t.fi1.h1clayd.click  # Banned Google Region: RU
+8b2a1ab48fac0c0d41e23814cf948677427ac1a34c4fcf50287da2da457644d8  # Banned Google Region: RU
+201.8.64.253  # Banned Google Region: RU
+8caf70e86d7502cf3c31a87345e1c643a2399741f957ab037c0f97eb21ddac11  # Banned Google Region: RU
+196.240.125.226  # Banned Google Region: RU
+a7cc8ecaf57ab1e6a8698bc7cd29552732eac531d6aee071f590e1c8e3e9e26e  # Banned Google Region: RU
+109.248.170.119  # Banned Google Region: IR
+49628056c3ef2e6f60f7a3078d951a8fbf659064850305b0fbcb94d63d59b1b5  # Banned Google Region: IR
+145.249.109.248  # Banned Region: RU
+8b34402f694df3d14a9b92948c917b0f0b72bd2a12b1050d0439f14f9a679e08  # Banned Region: RU
+xsru2.freeddns.org  # Banned Region: RU
+215bb6593c374f81e3dd3b0856510d6e47cbeb76c857256c8f1797219ae5dba2  # Banned Region: RU
+193.58.121.110  # Rotating Exit IP: 193.58.122.3 -> 48.102.206.44
+e636841dd124bac380a40070e8de6bac69e599db1ecfc463c15578219f19c20c  # Rotating Exit IP: 193.58.122.3 -> 48.102.206.44
+104.18.42.98  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+980b0453ea143428d8feb40b6568c7be09bae83a0d35da0051d2e1e1dbe837f8  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+167.88.60.244  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+4cff9d9fee44f94a589dbad989cf3f11b2463d3e3f610d364100f4af90d9de04  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+172.111.36.137  # GreyNoise: Internet Scanning Noise (unknown)
+6140128d02a45ceffc0ff20adbc624815a63904714984bab48f4cbd6abee27ee  # GreyNoise: Internet Scanning Noise (unknown)
+62.93.166.168  # GreyNoise: Internet Scanning Noise (unknown)
+0aff5335d7967b93d4d85c0b9b5609f01351c178e5dc27086c7eafb3ae4b4b9f  # GreyNoise: Internet Scanning Noise (unknown)
+172.111.146.64  # GreyNoise: Internet Scanning Noise (unknown)
+b7c8cbcb2b48c32171aa12f416fb10c760d1f10d60bfc74c7ccac678dbd99a7e  # GreyNoise: Internet Scanning Noise (unknown)
+5.61.37.19  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+5941874f30ccc48df97a7a50322db050184e3c0a4103d163d55f4e6d53d0455d  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+d.666866666.xyz  # GreyNoise: Internet Scanning Noise (unknown)
+633be13f998183b97328c519df6eeb51f4d6cb452daf63a70e1d5507354a4127  # GreyNoise: Internet Scanning Noise (unknown)
+47.250.135.244  # GreyNoise: Internet Scanning Noise (unknown)
+20fd266eb9d77a60b68a366437b07eb7d21a762853e93a08e666495698eb8831  # GreyNoise: Internet Scanning Noise (unknown)
