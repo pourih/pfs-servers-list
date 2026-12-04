@@ -85,16 +85,12 @@ jobs:
         env:
           XFLOW_WORKFLOW: ${{ inputs.workflow || 'scratch' }}
           XFLOW_MIN_NODES: ${{ inputs.min_nodes || '1' }}
-          GREYNOISE_API_KEY: ${{ secrets.GREYNOISE_API_KEY }}
           XFLOW_EXTRA_SUBSCRIPTIONS: ${{ secrets.XFLOW_EXTRA_SUBSCRIPTIONS }}
           XFLOW_GH_RELEASE_TOKEN: ${{ secrets.XFLOW_GH_RELEASE_TOKEN }}
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
 
-          if [ -n "${GREYNOISE_API_KEY:-}" ]; then
-            echo "::add-mask::${GREYNOISE_API_KEY}"
-          fi
           if [ -n "${XFLOW_GH_RELEASE_TOKEN:-}" ]; then
             echo "::add-mask::${XFLOW_GH_RELEASE_TOKEN}"
           fi
