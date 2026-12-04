@@ -1845,3 +1845,77 @@ ru-msk-fvds-01.cccpbot.fuck-rkn.xyz  # GreyNoise: Internet Scanning Noise (suspi
 d0b69c80cb52e2248150d68acce7cb17ef5df3aff8520e3a63da0b2c983493e2  # GreyNoise: Internet Scanning Noise (suspicious)
 89.223.6.106  # GreyNoise: Internet Scanning Noise (unknown)
 07fb1c8525796d1733e634b61168cd3c8b51a4c09c9e3d259c873cebcaa0a296  # GreyNoise: Internet Scanning Noise (unknown)
+v53.emfast.top  # Banned Google Region: IR
+336eb4711e5256df983784933fffb021af21992411fbff8ffc17504fd3da9c38  # Banned Google Region: IR
+185.181.61.35  # Banned Google Region: RU
+3a25580412a0fb45bac5815a38b0b328e03aa40d3a463bf3bedb773ffcd3a877  # Banned Google Region: RU
+46.105.222.157  # Banned Google Region: IR
+c313437f97553569fb001ea20b1e738f6afcd7e496938a1bd30961390b7671f4  # Banned Google Region: IR
+87.239.135.10  # Banned Google Region: RU
+90d2b3ac8a9a78773253c845868a64fb722c3b6c9a6c91aca809275deb860adf  # Banned Google Region: RU
+pl-main-1.luma-node.com  # Banned Google Region: RU
+44256e472480c7ac81c8e7e3606ac0db53f6aa80a3b262f37151c3a40b9c83fb  # Banned Google Region: RU
+2.27.243.120  # Banned Google Region: RU
+69d97803bf85764d72f922ece04629e6eec86581314cab58a9e2978b756fd23b  # Banned Google Region: RU
+31.77.138.211  # Banned Google Region: RU
+cf5d315812cd85eeb978393ad7581e86b2022cd6f74eff7034e6490c339e28e5  # Banned Google Region: RU
+195.206.235.110  # Banned Google Region: RU
+e916af15d3abf294b1eeac433ba5c86fb1a949757b671c9e1fec208ecac2efee  # Banned Google Region: RU
+46.254.19.148  # Banned Google Region: RU
+f91d3bcd48a0f3fd331f7ff9157d579dee24d0c473b36a492d93a738891139e1  # Banned Google Region: RU
+a7dc6bg.pl2.safetunn.shop  # Banned Google Region: RU
+8849cea1b03abc73dda4f755c5429e8287e2b98ebf7aadd28b0785a0ff428fa1  # Banned Google Region: RU
+v6hn.mediastok.shop  # Banned Google Region: RU
+2c4d013f45a6367273b6b2ba60ee1bf7fc605b9f84db595537d9a03767747ce3  # Banned Google Region: RU
+ger10.starmy.store  # Banned Google Region: RU
+3899f4f4ee36f50d7055703c0e9e246d19375338b4ec4ed4ca5f81332f49fe64  # Banned Google Region: RU
+691fd6t.de15.hopnode.icu  # Banned Google Region: RU
+6b8f88631a9619c2cbd5497b8ea1770edbf2f2d621a7cce969ba18e061a7e514  # Banned Google Region: RU
+45.92.161.166  # Banned Google Region: RU
+6f9525bdae4b22e8043a955cbf3b56caaaedd4507213478f5de29dfb404480f3  # Banned Google Region: RU
+201.34.135.111  # Banned Google Region: RU
+05e3e00e982c77fdf883b07c36443fe8dbcc6714963a00b5e9ddeeaaf3bd6980  # Banned Google Region: RU
+85.208.86.15  # Banned Region: RU
+edd44d4a9069b95b2c48fe4a18e1c4193c8d72424bedeb4723de2dde0d3c9ea8  # Banned Region: RU
+188.225.37.75  # Banned Google Region: RU
+d5458d9bd37b65f45eaebc5f348896bda3eff4838613ae2a7162dbc2b4f9f085  # Banned Google Region: RU
+150.241.81.197  # Banned Google Region: RU
+521bcfd97b7d82b3580605f58ccf26274b0e47960a9689fb23bd5df0722928dd  # Banned Google Region: RU
+node-msk2.111500.xyz  # Banned Google Region: RU
+aa4e4a760da84b5f87fdd0f1253efe1e909e15af81baa15634b7ee028dde0a10  # Banned Google Region: RU
+104.18.37.116  # Banned Google Region: RU
+f1eb05412218c4a5f7b641cd2b25304f14b6ac563238a7563f5f247b21898489  # Banned Google Region: RU
+89.125.13.161  # Banned Google Region: RU
+c51c1a979ac543ac378d0ea2541bae5f7719e5cd2e4be69a23ffb80da5b74a49  # Banned Google Region: RU
+188.225.18.199  # Banned Google Region: RU
+b2335c70d6aaaaafededab7941f2dab0aee4811490d6530ca3f62f6af7303d51  # Banned Google Region: RU
+cdn-mow2.xecox.com  # Banned Google Region: RU
+93b9c1054bd7b1e575b11a5e6999116229e0caa4ea804ab83279c0aaabb068e2  # Banned Google Region: RU
+103.106.229.177  # IPv6 Exit IP: 2a11:840:67:1b:216:3eff:fe7d:8baa
+91da5fd6e7d6b97a2e5c5bdf2bbe4b80f26f631dd6c5d20e4f75f340112e8a06  # IPv6 Exit IP: 2a11:840:67:1b:216:3eff:fe7d:8baa
+144.31.241.175  # IPv6 Exit IP: 2a01:ecc0:d00:278::2
+5829f0a6a6983535f3ace9d30140b42827cfcbfbdfc6ee20abe6b2685255af48  # IPv6 Exit IP: 2a01:ecc0:d00:278::2
+187.54.0.166  # IPv6 Exit IP: 2a01:ecc0:a:419::2
+3dd4e1a8a7fc0d6671ba13c3cbf000580b4a1af23fb4ad338999e00552afd211  # IPv6 Exit IP: 2a01:ecc0:a:419::2
+193.188.21.253  # IPv6 Exit IP: 2a0b:4140:e690::2
+b3ee952e2db95b23fefbda812e59cb468caedb4484760cc81b0268488822df69  # IPv6 Exit IP: 2a0b:4140:e690::2
+193.168.200.67  # Rotating Exit IP: 193.168.200.67 -> 2a0e:97c0:3f6::3b0
+8951f74fc0a0a28b5d36d040a901c30545a9f8a3f728f6c87e7de04eddebf496  # Rotating Exit IP: 193.168.200.67 -> 2a0e:97c0:3f6::3b0
+104.21.24.238  # GreyNoise: Internet Scanning Noise (unknown)
+f9b78047c14f1223b4b5f5b381fc0aa6bae40e660e817a68eea65b2a34551ee6  # GreyNoise: Internet Scanning Noise (unknown)
+104.17.50.227  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+483fd8014d16f06349a1edcb3bdd838bab065aa860624597b49244022cbd1b93  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+38.64.138.187  # GreyNoise: Internet Scanning Noise (suspicious)
+c1ab96683c08cb1f9395e63e9d43cf0b29723ca9470db6c5b5504c20a2bd030f  # GreyNoise: Internet Scanning Noise (suspicious)
+8.6.112.168  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+65c0cbaeb0420941245b70386efe09d1da893d2f385e33af889bf50fbe737ca7  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+167.88.63.37  # GreyNoise: Internet Scanning Noise (unknown)
+e769d2ec9f93b88bfc88e1167be6a1c590ed9900b58e2a55fa3ff834218fbcac  # GreyNoise: Internet Scanning Noise (unknown)
+193.29.139.234  # GreyNoise: Malicious Activity
+843db85ad99940e2a8d7229ed687e9777067aaf79576686f7601286459e72fdf  # GreyNoise: Malicious Activity
+178.214.125.4  # GreyNoise: Internet Scanning Noise (unknown)
+59c18471cdc9b6f9276549e11c89bd2b0af8c38890b797adc64a0aaa0204d9e5  # GreyNoise: Internet Scanning Noise (unknown)
+waw.projectcube.tech  # GreyNoise: Internet Scanning Noise (unknown)
+997d43b6363b25ea5f0738e51724cc144214f331542333d80c86cdbe2a7b136a  # GreyNoise: Internet Scanning Noise (unknown)
+77.83.247.149  # GreyNoise: Internet Scanning Noise (suspicious)
+f94d2ab641e24d4109d523d3bba0d6d35b4c64e52a11d135a81e56defcf3317c  # GreyNoise: Internet Scanning Noise (suspicious)
