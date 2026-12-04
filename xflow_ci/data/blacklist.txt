@@ -1753,3 +1753,75 @@ d07302b21b39d231e20190f1eac7af13faddd949d070e53b40b841e4d9430556  # GreyNoise: I
 e8516e87c90a32a05acd9783fd32ac127e485401b216f8928890b33067acba17  # GreyNoise: Internet Scanning Noise (suspicious)
 188.225.33.139  # GreyNoise: Internet Scanning Noise (unknown)
 e4e539d837d947f48ff72e7147225e5753accd107347af2e3c9603983bbca22c  # GreyNoise: Internet Scanning Noise (unknown)
+nl.alpheratzz.org  # Banned Google Region: RU
+61f8a886562178f5cef6cae4c198776ce4d0514b8b4ed0f3d94c9437050a264b  # Banned Google Region: RU
+45.90.99.86  # Banned Google Region: RU
+7add5a9ff3af69fb32b6928773609888d1b0acf8e36b7c9caadf52ef021730d6  # Banned Google Region: RU
+app.streamru14.net  # Banned Google Region: RU
+655c03454bd67f0c2644099498fffe0ef22cf384a5005127950ad609e6194d19  # Banned Google Region: RU
+195.133.135.238  # Banned Google Region: RU
+ec899297482115c98c503f4f7c4f15c6c1f78a1081ec50393604c8a22e11f9f4  # Banned Google Region: RU
+by1.nfnpx.online  # Banned Google Region: RU
+8aa001e3511f83022d3bfeee0127d0c74c5a39ab7740171ec574f3016dd77f6b  # Banned Google Region: RU
+d0c101t.nl28.nodegate.club  # Banned Google Region: RU
+11dfbc382ed98a8f07e8e315430f3b93a4c318b8c743742f885bf38b27c4bf3e  # Banned Google Region: RU
+api.oblachnyservis.cc  # Banned Google Region: RU
+90ba879d0789ec1e77848555080a4ee41fb1a75259a3ba6cccb31aa92f86b8b2  # Banned Google Region: RU
+xray-2-co69ox68-rapid-falcon-8.cloady.io  # Banned Google Region: IR
+73ea2a731f9b42c8b7df9f5515e8d64cda03df981292f17fba099f18c7955ac3  # Banned Google Region: IR
+82.202.177.107  # Banned Google Region: RU
+cef924ff19bfb9a203ab95ba7694c9c1d2a6633936764738aa2677339905170e  # Banned Google Region: RU
+5e20f9103865.xirzema.ir  # Banned Google Region: IR
+9e6e37ebb21e3a9c6cdd0d4e48d060c7f9047951a412aa35a9bb2c703a9735bb  # Banned Google Region: IR
+alderbloom.gerqix.online  # Banned Google Region: RU
+c0c21f05a2cbc188a54f6fd29ddb6c32f559a97404e5e0d64be1d387a8ab1b34  # Banned Google Region: RU
+api.mediasvyaz.cc  # Banned Google Region: RU
+344e7ddd862912c805a0f2835732c29990345ac8c6e2e31573e0aeb5843c19fe  # Banned Google Region: RU
+82.202.138.92  # Banned Region: RU
+6329ed03494e71cd7ca3b2307a6690762cabeb862e0152f6b5ba244dff9f614d  # Banned Region: RU
+insightfailover.ratethatrestaurant.org  # Banned Google Region: RU
+4850f687db4853ec4a7cee5248054f71d8dbb2bd89877d2efce214b59c19cafb  # Banned Google Region: RU
+82.202.157.252  # Banned Google Region: RU
+b44acc660dc29f2bcb55b7417a1aa30de9c44a1e5957f2bcf62202806e7b7b15  # Banned Google Region: RU
+106.15.107.224  # Banned Region: CN
+9982b6e76d65f165f688ddccd331d24a98382fbd8632411c53be8b22dc6d4e48  # Banned Region: CN
+3c9afat.pl4.nodegate.club  # Banned Google Region: RU
+c4179d2bb469270112683b84575e02817bbd42948a0ae0b62eea2357d32772bf  # Banned Google Region: RU
+cdn-eu2.xecox.com  # Banned Google Region: RU
+23a2cfb81b383dcee6e43ee206eaf3e2d2bc2191fbf5d8d3141b2ad82a2e41b1  # Banned Google Region: RU
+196.245.153.92  # Banned Google Region: RU
+3d91c4c01e6843310c9751f7b6e2bb4db10530c33c178bc2869453e99ba00e99  # Banned Google Region: RU
+media-pl2.starmy.store  # Banned Google Region: RU
+660033220ea5b3952e2266e323c67a0373801231e1bb03673380c01bed592a8f  # Banned Google Region: RU
+147.93.173.45  # Banned Google Region: IR
+903aa96375c0dae72b79b1baadfce28066b85f884bb9f9ec0bfa92c870c46f51  # Banned Google Region: IR
+126c4cx.de15.hopnode.icu  # Banned Google Region: RU
+7aa4a7558a6c9cfc29ee9cb41ba9959004affc2cac0949c00448cf3d027ad167  # Banned Google Region: RU
+95.129.236.149  # Banned Google Region: RU
+0b3f287e4ef8545762a11c84d4624c94f93e304fa119fae57f41087c52f0e418  # Banned Google Region: RU
+185.86.145.214  # Banned Google Region: RU
+cebdd19583bc407916e14203057e308b84d3c90d1be272096f1810f1822d0539  # Banned Google Region: RU
+sub3.newvpnsubscribe.cfd  # Banned Google Region: RU
+58f1afe57d3eb8202f797a0af57d15eb55a1373c7e8a285878b69d581838fd17  # Banned Google Region: RU
+38.55.96.246  # Banned Region: HK
+23217bbcedc5eae7eff3ff73a735835f8c2bee435ad9d8cca1aef41288168cfd  # Banned Region: HK
+188.225.33.224  # Banned Google Region: RU
+64991da086579b368cd067e2cf4b68341852e526891e61b6031f30a7089adffa  # Banned Google Region: RU
+94.228.169.99  # IPv6 Exit IP: 2a0b:4140:8167::2
+8993e8482b8c45d113f811fae8845807f44ac1dec79226b261451548c66398c8  # IPv6 Exit IP: 2a0b:4140:8167::2
+188.114.96.179  # Rotating Exit IP: 20.57.38.55 -> 20.168.95.137
+ec86ea9c1f29976c38b4a1689a48326c8455473d6f3731abdb2fdd805fcab8f2  # Rotating Exit IP: 20.57.38.55 -> 20.168.95.137
+de1.0a0.uk  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+7c8fed76be55d25cbe93d61f3cfa7144a6eeb3c86a85d8b8d0bfc4c09d8e8546  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+104.24.0.1  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+e17fb2434fe6205064a18f903094dcf2ec9787cdf2f5e5f3e42864c750dfe481  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+leviko-de7255.shopingggg.ir  # GreyNoise: Internet Scanning Noise (unknown)
+f8d2b230c6d1a576ece7e8702bbb946e81a919e8cda0ee963b457552e01c79e5  # GreyNoise: Internet Scanning Noise (unknown)
+38.91.106.159  # GreyNoise: Internet Scanning Noise (unknown)
+a89351f944add2b498d205ce2095afe51f593ed1f1ba8ec22ab4d6c35dc34628  # GreyNoise: Internet Scanning Noise (unknown)
+188.114.96.178  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+4c63b7ef5fb89a72a374b59ae5df8d055fe5d9c12df7e3e53af456c2586711e4  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+ru-msk-fvds-01.cccpbot.fuck-rkn.xyz  # GreyNoise: Internet Scanning Noise (suspicious)
+d0b69c80cb52e2248150d68acce7cb17ef5df3aff8520e3a63da0b2c983493e2  # GreyNoise: Internet Scanning Noise (suspicious)
+89.223.6.106  # GreyNoise: Internet Scanning Noise (unknown)
+07fb1c8525796d1733e634b61168cd3c8b51a4c09c9e3d259c873cebcaa0a296  # GreyNoise: Internet Scanning Noise (unknown)
