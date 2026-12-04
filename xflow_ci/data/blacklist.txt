@@ -1462,3 +1462,83 @@ jp.075661.xyz  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
 3cb9b6ede5ce3e72231478ada1eede37822c21dd2c37ad0f3c238c28ef4dbbb6  # GreyNoise: Internet Scanning Noise (unknown)
 217.142.138.61  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
 df5de26bc959244e27ae84fbc958e74b076562d986e37312122ac633ac53b7f3  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+50.7.95.222  # Banned Google Region: RU
+11a79201f48b5f6eb772ad3f87012779cb43d976c4f1c7ac4a4656cfee0b05b7  # Banned Google Region: RU
+177.3.252.240  # Banned Google Region: RU
+5787f1c87bff01f8757aa2dad047d4421e23478a3c995887ff2eaf75968bae3a  # Banned Google Region: RU
+153.76.190.31  # Banned Google Region: RU
+00d06576ba6bc0b7f1da3061d6b536c6101087150a8b1eb2a60f391b8158a8b9  # Banned Google Region: RU
+144.31.174.14  # Banned Google Region: RU
+2ee6847ce00a8da8e584e0ed7e1780496b9a0013c971479174955d10862a9e35  # Banned Google Region: RU
+201.58.190.223  # Banned Google Region: RU
+fb76c347e8e9ec611b41c6019d42b21d587ec841f38677ed854cab8bb0640455  # Banned Google Region: RU
+cdn-eu3.xecox.com  # Banned Google Region: RU
+d39e6360daeade013bbf731bc18c067476bf24c7da96bff0d2de897201c3f97c  # Banned Google Region: RU
+144.31.179.230  # Banned Google Region: RU
+25a668979d724c3292585cd82be8b14a65d7d70998bc6bf79f72cc1351de7742  # Banned Google Region: RU
+game.lockaway.top  # Banned Google Region: RU
+8c11c4e28fc471668c8470370e9fca02d7cab34c75fe78c30c4668b0f48687af  # Banned Google Region: RU
+p11real1.greewebservices.ir  # Banned Google Region: IR
+fe698e15749cc854dbadf9fa57664cc1a9e7283141b5aa7d7ab29ee60db95824  # Banned Google Region: IR
+ee.lockaway.top  # Banned Google Region: RU
+ed96b3b1db0d38e1e51e7a793afbc69969b510e2c94c6357d749e9accb22edfb  # Banned Google Region: RU
+154.37.223.56  # Banned Region: HK
+44c2f1d8ca0c2b6ad9c9e1ba0590b2d66d5e16945afea7beb79ff66c80acf7b5  # Banned Region: HK
+c9na.mediastok.shop  # Banned Google Region: RU
+e5f8482e72345cdb7fbf2ad50642c4f9421b3808d4c51dd524c31dfbde7a33e6  # Banned Google Region: RU
+p11real2.greewebservices.ir  # Banned Google Region: IR
+e9b4c672fe184eb303ea3a7d1a2df00ed8f7868b50d36cc7e1a998788fbe12c1  # Banned Google Region: IR
+178.254.168.67  # Banned Google Region: RU
+0ad63e3fb6cd2c244910bd859da78efe988ae7be17fd705eb108354de2ecd385  # Banned Google Region: RU
+dashboard.greenstore.top  # Banned Google Region: IR
+275afe35fe38c2f24e2ec42d875d29658d2b74e358623604ddb4cc331ca4756c  # Banned Google Region: IR
+88.218.94.135  # Banned Google Region: RU
+70aff96f817ac6f1bafe4c252df8d6070c7d041843deafa4f6fe60256c79c639  # Banned Google Region: RU
+h6zp.mediastok.shop  # Banned Google Region: RU
+6879de87cf0a2fc3501c4c49677b6e109a6e2bb7faff2d7b2b64f4b586ad9893  # Banned Google Region: RU
+82.202.182.49  # Banned Google Region: RU
+ae3e4005b906e1c57421e8ebffa8ac5bdf9947f0ece98a467d84da7225104e85  # Banned Google Region: RU
+13.143.137.100  # Banned Google Region: RU
+0245938c7ae2133656edc0d65a2f88d5854bd9b12f876b542f62827957605021  # Banned Google Region: RU
+85.192.63.155  # Banned Google Region: RU
+cee1755a7dd3182d52b2339e9f0991d6af7e7c17fa6ce0a819142bd1bef39876  # Banned Google Region: RU
+188.225.76.62  # Banned Google Region: RU
+3429fbfa38715ae7d92e8527a738bfc4414b4853b3e6dd02a8243697ec3ec703  # Banned Google Region: RU
+45.9.117.75  # IPv6 Exit IP: 2a01:e5c0:40b6::2
+ac5c43372ca1f23acd653afee61348218d4a13b1d4c3466b28e03a0b66963811  # IPv6 Exit IP: 2a01:e5c0:40b6::2
+46.246.97.245  # IPv6 Exit IP: 2a10:1fc0:9::537d:b3bd
+9927e866e68ba4108538f6925f4abd5f4082e7accf68eebf2af5eb5e242592eb  # IPv6 Exit IP: 2a10:1fc0:9::537d:b3bd
+comoiran.ir  # Rotating Exit IP: 152.233.51.16 -> 152.233.51.8
+5b974be111d5d127dd2de8a89c6823039af94250a18113b589c6f3cbba4f8666  # Rotating Exit IP: 152.233.51.16 -> 152.233.51.8
+f3bca5t.se5.hopnode.icu  # GreyNoise: Internet Scanning Noise (unknown)
+81ddb755b6051f026bd3fedabae5034ec27da9bd875f5001d32f865f61df81ab  # GreyNoise: Internet Scanning Noise (unknown)
+72.249.202.27  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+476f8462d814921ece1909a556ec3f2855719dfd55f8cf1e697b3dd1e519a4fe  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+188.114.96.247  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+25e37227fcd3665890d7eb689a433bc4b5a59b01ac6e939b0b6ba8cab57b8538  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+216.24.57.1  # GreyNoise: Internet Scanning Noise (unknown)
+7579e1d0871c3ff488bf1007bdbe313974a00e9ad830ef43af6bba714fccb94a  # GreyNoise: Internet Scanning Noise (unknown)
+208.69.78.133  # GreyNoise: Internet Scanning Noise (suspicious)
+2edec030e33a67f0e8b68a53ce084f80011517622831fb7f53d6f2c578e7ef55  # GreyNoise: Internet Scanning Noise (suspicious)
+p1real1.greewebservices.ir  # GreyNoise: Internet Scanning Noise (unknown)
+ac570f1789756b305d1eed001114f90171241135297b8659aaf8dd1b521c5c05  # GreyNoise: Internet Scanning Noise (unknown)
+155.181.43.62  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+de699c0e03349a7f155ea59a88cd8d73059ea1c5fdf88125e289c5c76e4d0d1f  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+64.176.2.21  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+0c1f923310848357152a65fa9f1601d77c73b842fbc7f302fbee8ab8691d031d  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+p11real3.greewebservices.ir  # GreyNoise: Internet Scanning Noise (unknown)
+f21420fe3ac50a7a22f0952a8f8f9c8a692468f213df34b97cafa3af375ab727  # GreyNoise: Internet Scanning Noise (unknown)
+45.32.126.249  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+4c11d135abd5164721dca5d1da1c12027a3fa9779145b7502a67702631055357  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+138.124.252.53  # GreyNoise: Internet Scanning Noise (unknown)
+816eecc2e3c5840ba2a020b8f5744a668ee67b96dd1a61f59bf52c43c9eed3ab  # GreyNoise: Internet Scanning Noise (unknown)
+a.xstupid.com  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+13dcc699a3b7cbd624b918a62ec9543f6fe2bb1b4019034b72b57223f7650c17  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+168.113.141.180  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+4b32d48e251a5f5676a3254ce64b0578aca630dc3257bded1f327bcb08aa7c2b  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+64.188.97.65  # GreyNoise: Internet Scanning Noise (unknown)
+78a05dd278a91869107d0714bac0a270047165fa2e8d8c5671622407bb7cf20e  # GreyNoise: Internet Scanning Noise (unknown)
+8.209.222.150  # GreyNoise: Internet Scanning Noise (unknown)
+086d865d1c3c9341f0108de7394422392c7f5447e68eddf3bf666b1ab3aff9f1  # GreyNoise: Internet Scanning Noise (unknown)
+168.113.143.80  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+f9ffd4629ec05b1653d0133edb3594a13c1c2c5876221ec40ce47a1d4af77655  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
