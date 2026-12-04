@@ -55,6 +55,14 @@ jobs:
           path: xflow_ci/bin/xray
           key: xflow-xray-bin-${{ runner.os }}-${{ runner.arch }}-v1
 
+      - name: Cache hygiene threat-intel and GeoIP feeds
+        uses: actions/cache@v6
+        with:
+          path: xflow_ci/data/feeds_cache
+          key: xflow-hygiene-feeds-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            xflow-hygiene-feeds-${{ runner.os }}-
+
       - name: Restore SQLite state from xflow-state
         id: restore_state
         run: |
@@ -278,7 +286,7 @@ jobs:
               COMMIT_MSG="chore(xflow): update xflow.txt (${SURVIVING_COUNT} nodes) and blacklist.txt (+${BLACKLIST_ADDITIONS_COUNT}) via ${WORKFLOW_NAME}"
             elif [ "${HAS_XFLOW}" -eq 1 ]; then
               COMMIT_MSG="chore(xflow): update xflow.txt (${SURVIVING_COUNT} nodes via ${WORKFLOW_NAME})"
-            else
+            else:
               COMMIT_MSG="chore(xflow): sync blacklist.txt (+${BLACKLIST_ADDITIONS_COUNT} entries via ${WORKFLOW_NAME})"
             fi
 
