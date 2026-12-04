@@ -18,6 +18,8 @@ XFLOW_CI_ROOT = Path(__file__).resolve().parent
 if str(XFLOW_CI_ROOT) not in sys.path:
     sys.path.insert(0, str(XFLOW_CI_ROOT))
 
+from hygiene_filter import HygieneFeedError, apply_hygiene_filter
+
 from src.cli.capabilities import configure_console_encoding, create_console
 from src.cli.logging_bridge import cli_logging_bridge
 from src.cli.presenter import CIEventSubscriber, write_github_step_summary
@@ -296,22 +298,55 @@ async def execute_ci_run(
 
             if meta["is_publishing_workflow"]:
                 out_exists = bool(exported_file) and Path(str(exported_file)).is_file()
-                if len(ctx.candidates) >= meta["min_nodes"] and out_exists:
-                    meta["status"] = "success"
-                    meta["publish_output"] = True
+                if out_exists:
+                    rules_path = cfg.base_dir / "data" / "hygiene_rules.yaml"
+                    try:
+                        hygiene_res = apply_hygiene_filter(
+                            candidate_file=Path(str(exported_file)),
+                            rules_path=rules_path,
+                            blacklist_file=cfg.paths.blacklist_file,
+                            base_dir=cfg.base_dir,
+                            db_path=cfg.paths.database_path,
+                            ctx_candidates=ctx.candidates,
+                        )
+                        meta["surviving_count"] = hygiene_res.surviving_count
+                        meta["hygiene_filter"] = hygiene_res.to_meta_dict()
+                        logger.info(
+                            "Hygiene filter: in=%d hard_dropped=%d cap_pruned=%d warned=%d surviving=%d blacklist_added=%d",
+                            hygiene_res.input_count,
+                            hygiene_res.hard_dropped_count,
+                            hygiene_res.cap_pruned_count,
+                            hygiene_res.warned_count,
+                            hygiene_res.surviving_count,
+                            hygiene_res.blacklist_added_count,
+                        )
+                    except HygieneFeedError as err:
+                        meta["status"] = "failed"
+                        meta["publish_output"] = False
+                        presenter.emit_error(f"Hygiene filter aborted: {redact_text(str(err))}")
+                        exit_code = 1
+
+                if exit_code == 0:
+                    surviving = int(meta["surviving_count"])
+                    if surviving >= meta["min_nodes"] and out_exists:
+                        meta["status"] = "success"
+                        meta["publish_output"] = True
+                    else:
+                        meta["status"] = "empty"
+                        meta["publish_output"] = False
+                        presenter.emit_warning(
+                            f"Surviving count ({surviving}) is below --min-nodes={meta['min_nodes']}; "
+                            "skipping xflow.txt update to preserve last known good snapshot."
+                        )
                 else:
-                    meta["status"] = "empty"
                     meta["publish_output"] = False
-                    presenter.emit_warning(
-                        f"Surviving count ({len(ctx.candidates)}) is below --min-nodes={meta['min_nodes']}; "
-                        "skipping xflow.txt update to preserve last known good snapshot."
-                    )
             else:
                 # Non-publishing workflows (such as subrank) succeed without updating xflow.txt.
                 meta["status"] = "success"
                 meta["publish_output"] = False
 
-            presenter.render_final_summary(ctx, elapsed_sec=elapsed, interrupted=False)
+            if exit_code == 0:
+                presenter.render_final_summary(ctx, elapsed_sec=elapsed, interrupted=False)
         elif ctx is not None:
             meta["surviving_count"] = len(ctx.candidates)
             meta["geo_rate_limited"] = int(
