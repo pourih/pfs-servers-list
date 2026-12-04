@@ -12,13 +12,14 @@ import time
 from typing import Any, Sequence
 
 from rich.console import Console
+from rich.panel import Panel
 
 # Ensure xflow_ci/ is importable even when invoked from the repository root.
 XFLOW_CI_ROOT = Path(__file__).resolve().parent
 if str(XFLOW_CI_ROOT) not in sys.path:
     sys.path.insert(0, str(XFLOW_CI_ROOT))
 
-from hygiene_filter import HygieneFeedError, apply_hygiene_filter
+from hygiene_filter import HygieneFeedError, HygieneFilterResult, apply_hygiene_filter
 
 from src.cli.capabilities import configure_console_encoding, create_console
 from src.cli.logging_bridge import cli_logging_bridge
@@ -135,6 +136,49 @@ def _write_blacklist_additions(
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text("\n".join(added) + "\n", encoding="utf-8", newline="\n")
     return added
+
+
+def _render_hygiene_console(console: Console, res: HygieneFilterResult) -> None:
+    """Print post-export hygiene filter stats and drop reasons to the CI console."""
+    lines = [
+        (
+            f"Input: {res.input_count} | Hard-dropped: {res.hard_dropped_count} | "
+            f"Cap-pruned: {res.cap_pruned_count} | Warned: {res.warned_count} | "
+            f"Surviving (xflow.txt): {res.surviving_count} | Blacklist +{res.blacklist_added_count}"
+        )
+    ]
+    if res.hard_drop_reasons:
+        reasons_str = ", ".join(f"{k}={v}" for k, v in sorted(res.hard_drop_reasons.items()))
+        lines.append(f"Hard-drop reasons: {reasons_str}")
+    if res.warning_tag_counts:
+        tags_str = ", ".join(f"[{k}]={v}" for k, v in sorted(res.warning_tag_counts.items()))
+        lines.append(f"Warning tags: {tags_str}")
+    console.print(Panel("\n".join(lines), title="Hygiene Filter Summary", border_style="cyan"))
+
+
+def _append_hygiene_step_summary(summary_path: str | Path | None, meta: dict[str, Any]) -> None:
+    """Append hygiene filter breakdown to GitHub Actions Step Summary if present."""
+    hf = meta.get("hygiene_filter")
+    if not summary_path or not isinstance(hf, dict):
+        return
+    try:
+        target = Path(summary_path)
+        md = [
+            "",
+            "### Hygiene Filter Summary",
+            f"- **Input:** {hf.get('input_count', 0)} -> **Published (`xflow.txt`):** {hf.get('surviving_count', 0)}",
+            f"- **Hard-dropped:** {hf.get('hard_dropped_count', 0)} | **Cap-pruned:** {hf.get('cap_pruned_count', 0)} | **Warned:** {hf.get('warned_count', 0)} | **Blacklist added:** {hf.get('blacklist_added_count', 0)}",
+        ]
+        reasons = hf.get("hard_drop_reasons") or {}
+        if reasons:
+            md.append("- **Hard-drop reasons:** " + ", ".join(f"`{k}` ({v})" for k, v in sorted(reasons.items())))
+        tags = hf.get("warning_tag_counts") or {}
+        if tags:
+            md.append("- **Warning tags:** " + ", ".join(f"`[{k}]` ({v})" for k, v in sorted(tags.items())))
+        with target.open("a", encoding="utf-8", newline="\n") as fh:
+            fh.write("\n".join(md) + "\n")
+    except Exception:
+        pass
 
 
 async def execute_ci_run(
@@ -281,6 +325,7 @@ async def execute_ci_run(
                         presenter.render_final_summary(ctx, elapsed_sec=elapsed, interrupted=True)
                 exit_code = 1
 
+        hygiene_res: HygieneFilterResult | None = None
         if exit_code == 0 and ctx is not None:
             elapsed = round(time.perf_counter() - t_start, 2)
             meta["elapsed_sec"] = elapsed
@@ -311,15 +356,6 @@ async def execute_ci_run(
                         )
                         meta["surviving_count"] = hygiene_res.surviving_count
                         meta["hygiene_filter"] = hygiene_res.to_meta_dict()
-                        logger.info(
-                            "Hygiene filter: in=%d hard_dropped=%d cap_pruned=%d warned=%d surviving=%d blacklist_added=%d",
-                            hygiene_res.input_count,
-                            hygiene_res.hard_dropped_count,
-                            hygiene_res.cap_pruned_count,
-                            hygiene_res.warned_count,
-                            hygiene_res.surviving_count,
-                            hygiene_res.blacklist_added_count,
-                        )
                     except HygieneFeedError as err:
                         meta["status"] = "failed"
                         meta["publish_output"] = False
@@ -347,6 +383,8 @@ async def execute_ci_run(
 
             if exit_code == 0:
                 presenter.render_final_summary(ctx, elapsed_sec=elapsed, interrupted=False)
+                if hygiene_res is not None:
+                    _render_hygiene_console(out_console, hygiene_res)
         elif ctx is not None:
             meta["surviving_count"] = len(ctx.candidates)
             meta["geo_rate_limited"] = int(
@@ -366,6 +404,7 @@ async def execute_ci_run(
         meta["blacklist_additions_file"] = str(additions_path) if added_blacklist else None
         _write_meta_json(meta_target, meta)
         write_github_step_summary(resolved_summary, ctx, meta, presenter)
+        _append_hygiene_step_summary(resolved_summary, meta)
 
     return exit_code, meta
 
