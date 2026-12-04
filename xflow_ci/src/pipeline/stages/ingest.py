@@ -11,6 +11,7 @@ from typing import Any
 import httpx
 
 from src.events.models import IngestProgress, StageDiagnostic
+from src.parser.fingerprint import BlacklistMatcher, generate_endpoint_key
 from src.parser.uri_parser import ParsedNode, extract_uris_from_text, parse_uri
 from src.pipeline.base import Stage, register_stage
 from src.pipeline.context import NodeCandidate, PipelineContext
@@ -22,7 +23,7 @@ logger = logging.getLogger(__name__)
 class IngestStage(Stage):
     """
     Ingests candidate proxy nodes from subscriptions, local text files, and database.
-    Optionally syncs and hydrates node records from SQLite.
+    Optionally pre-filters against blacklist/dead/duplicates, samples round-robin, and syncs to SQLite.
     """
 
     stage_name = "ingest"
@@ -35,6 +36,9 @@ class IngestStage(Stage):
         limit: int | None = None,
         timeout_sec: float = 15.0,
         max_per_source: int | None = None,
+        pre_filter: bool = False,
+        sampling_strategy: str = "sequential",
+        prioritize_first_source: bool = False,
         **extra_params: Any,
     ) -> None:
         super().__init__(**extra_params)
@@ -48,12 +52,29 @@ class IngestStage(Stage):
         self.limit = limit
         self.timeout_sec = max(1.0, float(timeout_sec))
         self.max_per_source = max_per_source if (max_per_source is None or max_per_source > 0) else None
+        self.pre_filter = bool(pre_filter)
+        self.sampling_strategy = str(sampling_strategy or "sequential").strip().lower()
+        self.prioritize_first_source = bool(prioritize_first_source)
 
     def _cap_source_uris(self, uris: list[str]) -> list[str]:
         """Randomly sample extracted URIs when a source exceeds max_per_source."""
         if self.max_per_source and len(uris) > self.max_per_source:
             return random.sample(uris, self.max_per_source)
         return uris
+
+    @staticmethod
+    def _load_dead_node_ids(db: Any) -> tuple[set[str], bool]:
+        """Bulk-load dead node_ids from SQLite when _get_connection is available."""
+        get_conn = getattr(db, "_get_connection", None)
+        if not callable(get_conn):
+            return set(), False
+        try:
+            with get_conn() as conn:
+                rows = conn.execute("SELECT node_id FROM nodes WHERE is_dead = 1").fetchall()
+            return {str(row[0]) for row in rows if row and row[0]}, True
+        except Exception as err:
+            logger.debug("Bulk dead node query skipped: %s", err)
+            return set(), False
 
     async def _fetch_subscription_detailed(
         self, client: httpx.AsyncClient, url: str
@@ -73,7 +94,7 @@ class IngestStage(Stage):
                 last_status = resp.status_code
                 if resp.status_code == 200:
                     extracted = extract_uris_from_text(resp.text)
-                    capped = self._cap_source_uris(extracted)
+                    capped = extracted if self.pre_filter else self._cap_source_uris(extracted)
                     capped_from = len(extracted) if len(extracted) > len(capped) else None
                     return capped, capped_from, resp.status_code, elapsed_ms, None
                 last_err = f"HTTP {resp.status_code}"
@@ -92,10 +113,88 @@ class IngestStage(Stage):
         uris, _, _, _, _ = await self._fetch_subscription_detailed(client, url)
         return uris
 
+    def _select_candidates(
+        self,
+        local_candidates: list[NodeCandidate],
+        remote_buckets: list[list[NodeCandidate]],
+    ) -> list[NodeCandidate]:
+        """Select candidates sequentially or via fair shuffled round-robin across remote buckets."""
+        if self.sampling_strategy != "round_robin":
+            combined = list(local_candidates)
+            for bucket in remote_buckets:
+                combined.extend(bucket)
+            if self.limit is not None and self.limit > 0:
+                return combined[: self.limit]
+            return combined
+
+        selected: list[NodeCandidate] = list(local_candidates)
+        remaining_limit = (
+            max(0, self.limit - len(selected))
+            if (self.limit is not None and self.limit > 0)
+            else None
+        )
+        if remaining_limit == 0:
+            return selected[: self.limit]
+
+        other_buckets = remote_buckets
+        if self.prioritize_first_source and remote_buckets:
+            first_bucket = remote_buckets[0]
+            if remaining_limit is not None:
+                take = first_bucket[:remaining_limit]
+                selected.extend(take)
+                remaining_limit -= len(take)
+            else:
+                selected.extend(first_bucket)
+            other_buckets = remote_buckets[1:]
+
+        if remaining_limit == 0:
+            return selected
+
+        shuffled_buckets = [list(bucket) for bucket in other_buckets if bucket]
+        for bucket in shuffled_buckets:
+            random.shuffle(bucket)
+
+        idx = 0
+        while shuffled_buckets:
+            next_round: list[list[NodeCandidate]] = []
+            for bucket in shuffled_buckets:
+                if remaining_limit is not None and remaining_limit <= 0:
+                    return selected
+                if idx < len(bucket):
+                    selected.append(bucket[idx])
+                    if remaining_limit is not None:
+                        remaining_limit -= 1
+                if idx + 1 < len(bucket):
+                    next_round.append(bucket)
+            shuffled_buckets = next_round
+            idx += 1
+
+        return selected
+
     async def execute(self, ctx: PipelineContext) -> PipelineContext:
         """Execute node ingestion across specified data sources."""
-        ingested_candidates: list[NodeCandidate] = []
+        local_candidates: list[NodeCandidate] = []
+        remote_buckets: list[list[NodeCandidate]] = []
         source_counter = 0
+
+        blacklist_matcher = BlacklistMatcher(ctx.config.paths.blacklist_file) if self.pre_filter else None
+        dead_ids, has_bulk_dead_ids = (
+            self._load_dead_node_ids(ctx.db) if self.pre_filter else (set(), False)
+        )
+        seen_endpoints: set[str] = set()
+
+        def _accept_pre_filter(parsed: ParsedNode) -> bool:
+            if not self.pre_filter:
+                return True
+            if blacklist_matcher and blacklist_matcher.is_blacklisted(parsed):
+                return False
+            if parsed.node_id in dead_ids:
+                return False
+            ep_key = generate_endpoint_key(parsed)
+            if ep_key in seen_endpoints:
+                return False
+            seen_endpoints.add(ep_key)
+            return True
 
         # 1. Load active nodes from SQLite database
         if "database" in self.from_sources:
@@ -106,10 +205,11 @@ class IngestStage(Stage):
             for rec in db_records:
                 parsed = parse_uri(rec.raw_uri)
                 if parsed:
-                    candidate = NodeCandidate.from_node_record(rec, parsed)
-                    candidate.source_url = "database"
-                    ingested_candidates.append(candidate)
                     parsed_db += 1
+                    if _accept_pre_filter(parsed):
+                        candidate = NodeCandidate.from_node_record(rec, parsed)
+                        candidate.source_url = "database"
+                        local_candidates.append(candidate)
                 else:
                     failed_db += 1
             source_counter += 1
@@ -144,8 +244,9 @@ class IngestStage(Stage):
                 for uri in uris:
                     parsed = parse_uri(uri)
                     if parsed:
-                        ingested_candidates.append(NodeCandidate(node=parsed, source_url=source_url))
                         parsed_cnt += 1
+                        if _accept_pre_filter(parsed):
+                            local_candidates.append(NodeCandidate(node=parsed, source_url=source_url))
                     else:
                         failed_cnt += 1
                 source_counter += 1
@@ -247,13 +348,13 @@ class IngestStage(Stage):
                 if p.is_file():
                     _ingest_local_file(p, str(p), deduplicate=False)
 
-        # 4. Sort remote URLs by historical Wilson score if requested
+        # 6. Sort remote URLs by historical Wilson score if requested
         if remote_urls and self.sort_sources_by_subrank:
             leaderboard = ctx.db.get_subrank_leaderboard()
             score_map = {row["source_url"]: float(row["avg_wilson_score"]) for row in leaderboard}
             remote_urls.sort(key=lambda u: score_map.get(u, 0.0), reverse=True)
 
-        # 5. Concurrently fetch all remote subscriptions
+        # 7. Concurrently fetch all remote subscriptions
         if remote_urls:
             ctx.sources.extend(remote_urls)
             async with httpx.AsyncClient(timeout=self.timeout_sec, follow_redirects=True) as client:
@@ -266,15 +367,19 @@ class IngestStage(Stage):
                         uris, capped_from, status_code, elapsed_ms, err_msg = res
                         parsed_cnt = 0
                         failed_cnt = 0
+                        bucket: list[NodeCandidate] = []
                         for uri in uris:
                             parsed = parse_uri(uri)
                             if parsed:
-                                ingested_candidates.append(
-                                    NodeCandidate(node=parsed, source_url=url)
-                                )
                                 parsed_cnt += 1
+                                if _accept_pre_filter(parsed):
+                                    bucket.append(NodeCandidate(node=parsed, source_url=url))
                             else:
                                 failed_cnt += 1
+                        if self.pre_filter and self.max_per_source and len(bucket) > self.max_per_source:
+                            capped_from = capped_from or len(bucket)
+                            bucket = random.sample(bucket, self.max_per_source)
+                        remote_buckets.append(bucket)
                         ctx.event_bus.publish(
                             IngestProgress(
                                 source=url,
@@ -291,6 +396,7 @@ class IngestStage(Stage):
                             )
                         )
                     elif isinstance(res, Exception):
+                        remote_buckets.append([])
                         ctx.event_bus.publish(
                             IngestProgress(
                                 source=url,
@@ -301,14 +407,27 @@ class IngestStage(Stage):
                             )
                         )
 
-        # 6. Synchronize and hydrate from SQLite database
+        # 8. Select final candidates (before DB sync when pre_filter=True)
+        if self.pre_filter:
+            selected_candidates = self._select_candidates(local_candidates, remote_buckets)
+        else:
+            selected_candidates = list(local_candidates)
+            for bucket in remote_buckets:
+                selected_candidates.extend(bucket)
+
+        # 9. Synchronize and hydrate from SQLite database
         if self.sync_to_db:
-            for candidate in ingested_candidates:
+            hydrated_candidates: list[NodeCandidate] = []
+            for candidate in selected_candidates:
+                db_rec = ctx.db.get_node(candidate.node_id)
+                if self.pre_filter and not has_bulk_dead_ids and db_rec and db_rec.is_dead:
+                    continue
+
                 seq_id = ctx.db.upsert_node(candidate.to_node_record())
                 candidate.seq_id = seq_id
 
-                # Hydrate any pre-existing fields from DB
-                db_rec = ctx.db.get_node(candidate.node_id)
+                if db_rec is None:
+                    db_rec = ctx.db.get_node(candidate.node_id)
                 if db_rec:
                     candidate.cumulative_score = db_rec.cumulative_score
                     candidate.consecutive_zero_runs = db_rec.consecutive_zero_runs
@@ -322,11 +441,13 @@ class IngestStage(Stage):
                     if db_rec.google_country:
                         candidate.google_country = db_rec.google_country
                     candidate.is_google_bad = bool(db_rec.is_google_bad)
+                hydrated_candidates.append(candidate)
+            selected_candidates = hydrated_candidates
 
-        # 7. Apply optional limit
-        if self.limit is not None and self.limit > 0:
-            ingested_candidates = ingested_candidates[: self.limit]
+        # 10. Apply legacy limit only when pre_filter=False
+        if not self.pre_filter and self.limit is not None and self.limit > 0:
+            selected_candidates = selected_candidates[: self.limit]
 
-        ctx.candidates.extend(ingested_candidates)
+        ctx.candidates.extend(selected_candidates)
         logger.info("Total candidates after IngestStage: %d", len(ctx.candidates))
         return ctx
