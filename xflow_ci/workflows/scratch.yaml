@@ -6,8 +6,11 @@ pipeline:
     from:
       - "subscriptions"
     sync_to_db: true
+    pre_filter: true
+    sampling_strategy: "round_robin"
+    prioritize_first_source: true
     timeout_sec: 12.0
-    max_per_source: 250
+    max_per_source: null
     limit: 600
 
   - stage: filter
@@ -19,14 +22,14 @@ pipeline:
   - stage: batch_ping
     shuffle: true
     two_pass: false
-    batch_size: 40
-    concurrency: 20
+    batch_size: 80
+    concurrency: 40
     timeout_sec: 5.0
     test_url: "http://cp.cloudflare.com/generate_204"
 
   - stage: geo_lookup
-    batch_size: 40
-    concurrency: 10
+    batch_size: 50
+    concurrency: 20
     timeout_sec: 5.0
     skip_known: true
     two_pass: true
@@ -42,14 +45,14 @@ pipeline:
     auto_blacklist: true
 
   - stage: ip_stability
-    batch_size: 40
-    concurrency: 15
+    batch_size: 50
+    concurrency: 20
     probes: 2
     interval_sec: 1.5
     timeout_sec: 5.0
     two_pass: true
     drop_ipv6: true
-    drop_unresolved: false
+    drop_unresolved: true
     auto_blacklist: true
 
   - stage: filter
@@ -62,7 +65,7 @@ pipeline:
   - stage: greynoise_filter
     batch_size: 40
     concurrency: 10
-    timeout_sec: 5.0
+    timeout_sec: 8.0
     skip_known: true
     two_pass: true
     drop_level_3_business: true
@@ -73,7 +76,7 @@ pipeline:
   - stage: speed_tournament
     payload_url: "https://speed.cloudflare.com/__down?bytes=2000000"
     batch_size: 40
-    concurrency: 4
+    concurrency: 6
     timeout_sec: 8.0
     min_speed_mbps: 0.1
     elimination_divisor: 3
