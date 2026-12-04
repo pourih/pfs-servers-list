@@ -1294,3 +1294,49 @@ c787b55d8851ff2a09916fe180bcafccc880a250f1c02d765499caa5c51a7d58  # Banned Regio
 84633a24b788db353bfd30148c1a0b5ac3ebe0c875f7e9d6c170d247c904753b  # GreyNoise: Internet Scanning Noise (unknown)
 51.89.194.151  # GreyNoise: Internet Scanning Noise (unknown)
 4b4e1e295efcf345b122819bbc1ab6e325a5c73cf73219e65b1eb9a5ccdc5ddd  # GreyNoise: Internet Scanning Noise (unknown)
+185.215.132.18  # Banned Google Region: IR
+8f5fb304a7a8c2b8a79a3673ea631cdd6ead33c2c4c033232f2ddc78d836293b  # Banned Google Region: IR
+83.243.86.215  # Banned Google Region: IR
+ab64f1ee97bdcd55e5b5f3d992e4dafcdfcb7c26646d6e7c0e3ab6d76ab33024  # Banned Google Region: IR
+31.76.114.26  # Banned Google Region: RU
+3837d14f1fa0f5200f76009caa86829b5057e90f893b77efb94a67d432208464  # Banned Google Region: RU
+13.141.36.136  # Banned Google Region: RU
+a94ac034297f5c9c8d129fa2c243c6dcd10e4e0c4e96182f8d62c141761e74c1  # Banned Google Region: RU
+static.237.152.62.46.clients.your-server.de  # Banned Google Region: IR
+d7d531bd90a58550309164f453fb4f22287be8f30a2a3eec26299631d23965f3  # Banned Google Region: IR
+195.206.235.139  # Banned Google Region: RU
+584ed361197d68905605320ca211230c0938beef3268e0d6bdd64e83994befa3  # Banned Google Region: RU
+164.37.224.238  # Banned Google Region: RU
+ee7e318ce1714d81f289f154aadb3ed0902ca340574b41cba51bdf55c98e6382  # Banned Google Region: RU
+195.206.235.74  # Banned Google Region: RU
+16cad26d76af3e9a2fba10c00783344280df51881294229546e0916260d89461  # Banned Google Region: RU
+cat.meowcat.me  # Rotating Exit IP: 48.102.206.44 -> 193.58.122.3
+4d9fe3bc5956ff7ba5084739351d6634d21ad44a8b14fa333dd5ea966a040ba2  # Rotating Exit IP: 48.102.206.44 -> 193.58.122.3
+144.31.119.115  # GreyNoise: Internet Scanning Noise (unknown)
+2e32b2a5a9630d6de3885144fc62bdfbb07ee1964a2fac3b4a2fe2ce1faecb5f  # GreyNoise: Internet Scanning Noise (unknown)
+104.16.10.234  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+4985f707f737cf0b5b22156730732fd4b80e241ac0d771016185375c4ee3617e  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+162.159.195.18  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+b25b569c550697357308755f57e42a422630ec88fd80fa0f9a2659e0806fc8c7  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+172.99.189.133  # GreyNoise: Internet Scanning Noise (unknown)
+9cf90366dceb1c1397f32075ec27334df6a815077948cf854be5899718ab25d1  # GreyNoise: Internet Scanning Noise (unknown)
+193.108.119.87  # GreyNoise: Malicious Activity
+db078a3b439ba0a09cdfccc50c090968b191851c6659cae2cbd15293d3be2d56  # GreyNoise: Malicious Activity
+167.17.64.176  # GreyNoise: Internet Scanning Noise (unknown)
+12be9f675c4a8eaff7491ce675e3c15056d9e543c35e678e2787d765e0279b01  # GreyNoise: Internet Scanning Noise (unknown)
+134.195.199.16  # GreyNoise: Internet Scanning Noise (unknown)
+9269ee30b939c145f0826b31ddadffa29e39bab32373a12ae4f0e06dc05cb1d3  # GreyNoise: Internet Scanning Noise (unknown)
+138.199.55.246  # GreyNoise: Internet Scanning Noise (suspicious)
+d41d0be4748811576a62c188e6c9948081afc182f4417d15ad2cec98e3634674  # GreyNoise: Internet Scanning Noise (suspicious)
+158.101.151.157  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+882d32e27788bef9365eea0997aa07ac12bff9d85e6c9e832af7ced131221545  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+194.15.36.61  # GreyNoise: Internet Scanning Noise (unknown)
+af2bcb9683f936106e73ad7dcb1d420e66db87fc7c20c8afbd09e72c5c1bb803  # GreyNoise: Internet Scanning Noise (unknown)
+45.61.186.3  # GreyNoise: Internet Scanning Noise (suspicious)
+4a86de9dc98805f97171e89984ab4e39ee68ff0554f2517520a30123c8b771c7  # GreyNoise: Internet Scanning Noise (suspicious)
+149.88.106.72  # GreyNoise: Internet Scanning Noise (unknown)
+81e358f271d68c16ea6e302f5c950b139a9bce47af9a7d3d2ba695dc35c8c826  # GreyNoise: Internet Scanning Noise (unknown)
+140.245.51.48  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+c7d338a35dc0f4047e8a90a24fdc0da049d5e80c321861567affc2b632669ccb  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+8.209.245.25  # GreyNoise: Internet Scanning Noise (unknown)
+d3186391c3d95c49b079e92d9d37f9cf853035ac2c371b00b8fa7be50acbfaf7  # GreyNoise: Internet Scanning Noise (unknown)
