@@ -1,3 +1,6 @@
+0.0.0.0 # bogon unspecified address (crashes xray batch_ping)
+127.0.0.1 # loopback address
+
 194.93.61.163
 2.26.20.163
 2.26.21.219
