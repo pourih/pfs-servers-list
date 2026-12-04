@@ -1,0 +1,108 @@
+cache:
+  dir: "data/feeds_cache"
+  ttl_hours: 6
+  timeout_sec: 45.0
+
+feeds:
+  spamhaus_drop_v4: "https://www.spamhaus.org/drop/drop_v4.json"
+  spamhaus_drop_v6: "https://www.spamhaus.org/drop/drop_v6.json"
+  spamhaus_asndrop: "https://www.spamhaus.org/drop/asndrop.json"
+  iptoasn_combined: "https://iptoasn.com/data/ip2asn-combined.tsv.gz"
+  sapics_country_v4: "https://github.com/sapics/ip-location-db/releases/download/latest/user-country-ipv4.csv"
+  sapics_country_v6: "https://github.com/sapics/ip-location-db/releases/download/latest/user-country-ipv6.csv"
+  firehol_level1: "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level1.netset"
+  firehol_proxies: "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_proxies.netset"
+
+# Optional drop toggles: false keeps nodes with a warning tag in their remark.
+toggles:
+  drop_domains: false
+  drop_grpc: false
+  drop_bare_ip_tls: false
+  drop_nonstandard_ports: false
+  drop_proxy_lists: false
+  drop_unverified: false
+
+# Hard-drop rules
+blocked_countries:
+  - IR
+  - RU
+  - BY
+  - CN
+
+allowed_ports:
+  - 443
+  - 8443
+
+max_per_country_provider: 2
+
+denylisted_tlds:
+  - ir
+  - ru
+  - by
+  - cn
+
+denylisted_domain_suffixes:
+  - kdns.fr
+  - dynv6.net
+  - duckdns.org
+  - eu.cc
+  - ccwu.cc
+  - plumstatic.com
+
+blocked_asns:
+  # Chinese-parent clouds
+  - 45102   # Alibaba (US/SG/CN)
+  - 37963   # Alibaba (CN)
+  - 45062   # Alibaba
+  - 132203  # Tencent Cloud
+  - 45090   # Tencent
+  - 136907  # Huawei Cloud
+  - 55990   # Huawei
+  # Sanctioned / bulletproof / abusive / Russian-Iranian whitelist relays
+  - 215540  # Global Connectivity Solutions LLP (Spamhaus ASN-DROP)
+  - 215590  # DpkgSoft / Xorek.Cloud (Spamhaus ASN-DROP)
+  - 210644  # Aeza Group LLC (OFAC/UK sanctioned)
+  - 58065   # Orion Network Limited / FIBERSA SA
+  - 62212   # SmartApe OU
+  - 56694   # SmartApe RU
+  - 207957  # Serv.Host Group Ltd (Moscow)
+  - 50098   # Happy Technologies / Melbicom Moscow
+  - 200350  # Yandex.Cloud LLC
+  - 214822  # MT Finance LLC / RUVDS
+  - 210079  # EuroByte LLC
+  - 29182   # JSC IOT
+  - 60631   # Vandad Vira Hooman LLC / Pars Parva System (IR)
+
+blocked_provider_substrings:
+  - alibaba
+  - aliyun
+  - tencent
+  - huawei
+  - global connectivity solutions
+  - dpkgsoft
+  - xorek
+  - aeza
+  - orion network
+  - fibersa
+  - smartape
+  - serv.host
+  - melbicom
+  - happy technologies
+  - yandex
+  - mt finance
+  - ruvds
+  - eurobyte
+  - jsc iot
+  - vandad vira
+  - pars parva
+
+# Extra proxy-heavy ASNs/CIDRs flagged under [proxy] alongside firehol_proxies
+proxy_heavy_asns:
+  - 41378   # Kirino LLC
+  - 219464  # Forestsnet (commercial proxy pool heavy)
+  - 218621  # Wcloud
+
+proxy_heavy_cidrs:
+  - "38.59.243.0/24"
+  - "194.93.61.0/24"
+  - "153.56.231.0/24"
