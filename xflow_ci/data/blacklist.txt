@@ -1549,3 +1549,71 @@ a.xstupid.com  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
 086d865d1c3c9341f0108de7394422392c7f5447e68eddf3bf666b1ab3aff9f1  # GreyNoise: Internet Scanning Noise (unknown)
 168.113.143.80  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
 f9ffd4629ec05b1653d0133edb3594a13c1c2c5876221ec40ce47a1d4af77655  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+45.144.174.80  # Banned Region: HK
+6429b52dffca57c302cba8b003a4930ed207076b081551cf6a13a927a11a046e  # Banned Region: HK
+179.254.148.55  # Banned Google Region: RU
+c780bd19fec444520eb6a1394aafed04724281994c850d713c123523a762b4da  # Banned Google Region: RU
+5.255.110.39  # Banned Google Region: RU
+f0c6987c6fe90f6a407b3631122f24dcba46cf24878c7bb6a70d74c5ac9c1240  # Banned Google Region: RU
+141.0.187.228  # Banned Google Region: RU
+ffcd028f35822c83f1e4ec0957b370a1d87d6abc81472982f89a795d80cf96fb  # Banned Google Region: RU
+94.185.83.38  # Banned Google Region: RU
+3fc37c411bdbc089ccf27756420ec824a45ec163facb4c3aa07fce4fb46032b7  # Banned Google Region: RU
+196.198.111.229  # Banned Google Region: RU
+e955117375c56b147d882548350060c161378c381894ad841bbdef43aec3914e  # Banned Google Region: RU
+167.17.70.66  # Banned Google Region: IR
+0d596264c872190014ae6d19e4539a439ed4aac3530cb942692457aaf06830ba  # Banned Google Region: IR
+13.141.37.245  # Banned Google Region: RU
+34495005997f57fffef19790ffa05f6e1453f3adf5401588512ddb71f59f9f42  # Banned Google Region: RU
+185.230.136.79  # Banned Google Region: RU
+535e969b0df1b579a2d4ced71f096bb7fa416a06c0369395d3c3b5b81788734b  # Banned Google Region: RU
+50.7.125.62  # Banned Google Region: RU
+410e2e0db87d38227c68b6130be55371b5356c18d8f158ec7e2eb1e7bbf19cef  # Banned Google Region: RU
+196.240.6.117  # Banned Google Region: RU
+00c2beb30af95d0d49e6d3e6104714a82910d935d5dbdb2c40fc168aade7fbb8  # Banned Google Region: RU
+dan.appict.vip  # Banned Google Region: RU
+acb86f0b04955623596e0ac177a0463771e17e991ed6e93371e4303bfdc03bf3  # Banned Google Region: RU
+169.197.141.159  # Banned Google Region: IR
+67452fdd8dbb11426236884e643ca63724738ec5754fe88a2d68a8bed23c9049  # Banned Google Region: IR
+ifi1.modemjibi.com  # Banned Google Region: IR
+0059fd612de0cc147167f21d2f9dcdc0afd6efcf72933ce503cdcf77211a1790  # Banned Google Region: IR
+k7m2.mediastok.shop  # Banned Google Region: RU
+3176d3ec35651a1d280b54715154d4b432f6a962a21c28942720c5ea176bb66e  # Banned Google Region: RU
+94.183.167.218  # Banned Google Region: RU
+1fb1cbaa7c0af8b45777b341c743f23de86ba98ac2e2f7d3e1ed1614c5f51031  # Banned Google Region: RU
+p1real4.greewebservices.ir  # Banned Google Region: IR
+eeb2fb9b51f136b5df3fbfcbd32bba73afb885fde8a2d7e185a375f35c067af5  # Banned Google Region: IR
+15b171g.nl7.h1clayd.click  # Banned Region: RU
+a94b9e3551acc1886821ba8fd40a7ee160da4dbd2f5de7e42ba2dff6b1d2af79  # Banned Region: RU
+153.52.85.198  # Banned Google Region: IR
+a8f51fba547beb21724b0880a1842d84da17ed247b52e45d4f29355bb34df78b  # Banned Google Region: IR
+46.247.109.135  # Banned Google Region: RU
+7426a2020bb5c8f42b7b68f04201fbe442c8412a66d87ef66005ee833c2bb7fa  # Banned Google Region: RU
+154.47.19.225  # Banned Google Region: IR
+b6989643026693b5a0183b6864dda20bd430958709c9f7417b96440ab6d4940d  # Banned Google Region: IR
+3e9da1t.nl22.nodegate.club  # Banned Google Region: RU
+5f2940d50c8d6852d36f7da610ebf9a73be81b60f1992d30f949d1d0f5c8cb1c  # Banned Google Region: RU
+u1nl.richforever.ru  # IPv6 Exit IP: 2a01:ecc0:200:16d9:1287:eb93:8626:3fab
+c9332467efb21fba8cd47028c2c8698abc682f44d8d71f638e56150539090b3d  # IPv6 Exit IP: 2a01:ecc0:200:16d9:1287:eb93:8626:3fab
+146.235.18.14  # IPv6 Exit IP: 2603:c024:450c:77ce:a458:ffca:f1e:1932
+afc1da2125bf9bcdcaa744464920c277d16061c6ad22548addd08ce2073878b1  # IPv6 Exit IP: 2603:c024:450c:77ce:a458:ffca:f1e:1932
+37.221.76.116  # Rotating Exit IP: 67.159.49.36 -> 67.159.49.37
+bd77a8e2ece1c85d5e26515a0d23555d66ec297507e38c0f93b36aec6a95b1e6  # Rotating Exit IP: 67.159.49.36 -> 67.159.49.37
+104.16.10.135  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+09c911b3a3fe280656313ba456efff3d2dc761835e19f9e11417a78051d8f218  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+191.217.243.173  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+e4fee0b1d221f945576ad12f584526ec7b3527142060aa9faa8df1a088aac61a  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+8.6.112.182  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+a2c9c55727b7dc9b9fa7fa39a22483b490fe50a2827ff3dd6c8da51c40fc7cc2  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+91.107.152.118  # GreyNoise: Internet Scanning Noise (unknown)
+38d7cd7c519c0559b67ad02efaf2d1efad07787fd907267209d70873c51afc98  # GreyNoise: Internet Scanning Noise (unknown)
+5.45.69.160  # GreyNoise: Internet Scanning Noise (unknown)
+761d03075320b33f7676f65ce2c256f44650610fecb86cc842864a4b74216d66  # GreyNoise: Internet Scanning Noise (unknown)
+cloud-de01.dynv6.net  # GreyNoise: Internet Scanning Noise (unknown)
+0a51be32551f0243668fe8a9266eb9017d18c8f0e62f835e0e7c9f0f7030380c  # GreyNoise: Internet Scanning Noise (unknown)
+8.216.3.83  # GreyNoise: Internet Scanning Noise (suspicious)
+33923ba034e3415b583e2f73578eba1ec7da330dbaeb9cf94db7ef39d6b0eb30  # GreyNoise: Internet Scanning Noise (suspicious)
+cdn.uploadboy.info  # GreyNoise: Internet Scanning Noise (unknown)
+3951b907e2bd45594975dc59894e030cef453f852fe9677ff9d251feb9c88541  # GreyNoise: Internet Scanning Noise (unknown)
+85.155.243.124  # GreyNoise: Internet Scanning Noise (unknown)
+1a3a47849d0717da6b78f0f2be6bb9f02e6ba29a891c600cd3d957373bce8c0d  # GreyNoise: Internet Scanning Noise (unknown)
