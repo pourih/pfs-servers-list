@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import asyncio
 import logging
-import os
 import random
 import time
 from typing import Any
@@ -90,22 +89,19 @@ class GreyNoiseStage(Stage):
         sem: asyncio.Semaphore,
         port: int,
     ) -> tuple[dict[str, Any] | None, bool, str | None]:
-        """Query GreyNoise with HTTP 429 Retry-After backoff and optional API key header."""
+        """Query GreyNoise with HTTP 429 Retry-After backoff and transient 5xx retry."""
         if getattr(self._query_greynoise, "__func__", None) is not GreyNoiseStage._query_greynoise:
             res = await self._query_greynoise(sem, port)
             return res, False, (None if res is not None else "GreyNoise query returned None")
 
         async with sem:
             headers = {"User-Agent": "curl/8.5.0", "Accept": "application/json", "Connection": "close"}
-            api_key = os.getenv("GREYNOISE_API_KEY", "").strip()
-            if api_key:
-                headers["key"] = api_key
 
             last_err: str | None = None
             rate_limited = False
             for attempt in range(2):
                 try:
-                    async def _do_query() -> tuple[dict[str, Any] | None, bool, str | None]:
+                    async def _do_query() -> tuple[dict[str, Any] | None, bool, int | None, str | None]:
                         async with httpx.AsyncClient(
                             proxy=f"socks5://127.0.0.1:{port}",
                             timeout=httpx.Timeout(self.timeout_sec),
@@ -116,18 +112,21 @@ class GreyNoiseStage(Stage):
                             if resp.status_code == 200:
                                 data = resp.json()
                                 if isinstance(data, dict):
-                                    return data, False, None
-                                return None, False, "GreyNoise non-dict JSON"
+                                    return data, False, 200, None
+                                return None, False, 200, "GreyNoise non-dict JSON"
                             if resp.status_code == 429:
                                 retry_after = resp.headers.get("Retry-After", "")
                                 return (
                                     None,
                                     True,
+                                    429,
                                     f"GreyNoise HTTP 429 rate limited (Retry-After: {retry_after or 'unset'})",
                                 )
-                            return None, False, f"GreyNoise HTTP {resp.status_code}"
+                            return None, False, resp.status_code, f"GreyNoise HTTP {resp.status_code}"
 
-                    res, is_rl, err_msg = await asyncio.wait_for(_do_query(), timeout=self.timeout_sec)
+                    res, is_rl, status_code, err_msg = await asyncio.wait_for(
+                        _do_query(), timeout=self.timeout_sec
+                    )
                     if res is not None:
                         return res, False, None
                     last_err = err_msg
@@ -137,9 +136,11 @@ class GreyNoiseStage(Stage):
                             await asyncio.sleep(1.0 + random.uniform(0.2, 0.8))
                             continue
                         return None, True, last_err
+                    if status_code in (500, 502, 503, 504) and attempt == 0:
+                        await asyncio.sleep(0.5 + random.uniform(0.1, 0.4))
                 except Exception as err:
-                    last_err = str(err)
-                    logger.debug("GreyNoise query attempt %d error on port %d: %s", attempt + 1, port, err)
+                    last_err = str(err) or type(err).__name__
+                    logger.debug("GreyNoise query attempt %d error on port %d: %s", attempt + 1, port, last_err)
                     if attempt == 0:
                         await asyncio.sleep(0.5)
             return None, rate_limited, last_err
@@ -210,7 +211,7 @@ class GreyNoiseStage(Stage):
                 try:
                     data, rl, q_err = await self._query_greynoise_detailed(sem, port)
                 except Exception as err:
-                    q_err = str(err)
+                    q_err = str(err) or type(err).__name__
 
                 ip_str = cand.exit_ip or ""
                 is_dirty = False
@@ -296,7 +297,7 @@ class GreyNoiseStage(Stage):
                         reason=f"Batch startup error: {err}",
                         unverified=True,
                         pass_num=pass_num,
-                        error=str(err),
+                        error=str(err) or type(err).__name__,
                     ))
 
             await run_xray_batches(
