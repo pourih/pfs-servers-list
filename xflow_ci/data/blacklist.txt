@@ -1379,3 +1379,79 @@ d.666866666.xyz  # GreyNoise: Internet Scanning Noise (unknown)
 633be13f998183b97328c519df6eeb51f4d6cb452daf63a70e1d5507354a4127  # GreyNoise: Internet Scanning Noise (unknown)
 47.250.135.244  # GreyNoise: Internet Scanning Noise (unknown)
 20fd266eb9d77a60b68a366437b07eb7d21a762853e93a08e666495698eb8831  # GreyNoise: Internet Scanning Noise (unknown)
+94.183.221.207  # Banned Google Region: RU
+414186684a81989644259f05fb42380281ab1c86d5a0ffa1e6c93ca85945d0dc  # Banned Google Region: RU
+n3.fernstatic.com  # Banned Google Region: RU
+54e5b754b6fc6f34b196739734b2c5e67334b1263a9398afc838931f6c00a784  # Banned Google Region: RU
+196.240.125.227  # Banned Google Region: RU
+ee29f2f17f131c689a97fedca806c71b10b350f339f0265d76aa1a544d666caa  # Banned Google Region: RU
+204.28.128.85  # Banned Google Region: IR
+3ed85d7ee307ab151eed3831621389635b1ab5bc938a57522df694a77b33ed7b  # Banned Google Region: IR
+api.videobereg.cc  # Banned Google Region: RU
+15b8b95869a971022349fd84b3eec88bb0b61c752bd98af7357661df7161e376  # Banned Google Region: RU
+31.59.86.87  # Banned Google Region: RU
+07c8f6f1c5110539b92ab47495f593ec798fb7b30f58a583a9d7da6b1ce02765  # Banned Google Region: RU
+109.122.195.183  # Banned Google Region: RU
+b1a2e35d86c72a74e542bc22bb1e647d1a43f400d6a34e87c82d352a673e9206  # Banned Google Region: RU
+185.212.149.7  # Banned Google Region: IR
+ccae6c6b72dde52365c09b11f4dc8cefc50eaceeaada77da00e0b6219ef3b5cb  # Banned Google Region: IR
+13.143.67.245  # Banned Google Region: RU
+f912d472a8aa60971decf87b19eca3b57c1f40971096ccee94da1e124800f69d  # Banned Google Region: RU
+geforce-rtx.simproonline.biz.tr  # Banned Google Region: IR
+92ea93c6849c36d9694bd0b5ab0508e4cb4527f8473a1b02efff7b353936bf07  # Banned Google Region: IR
+971cd2901d661747c345e616af68937d76cd4261b24a31247a225d1c8b5b9a65  # Banned Google Region: IR
+178.250.158.91  # Banned Google Region: RU
+7e6e0a768bbfb3617be7bd10219ac0124319b3f380d6a08a6a4a6cf394f65267  # Banned Google Region: RU
+a7dc6bg.pl7.nodegate.club  # Banned Google Region: RU
+f404156a3d7ecfe15cac739555c4a9aef9eca243bab3e5da772cea54dc74c7d8  # Banned Google Region: RU
+e60764t.pl7.nodegate.club  # Banned Google Region: RU
+aebe712974d148e4c3daaa612ad896a40ada8ee80f27dfcd77ad5ababe677fea  # Banned Google Region: RU
+217.60.52.102  # Banned Google Region: RU
+cfb0a65bdc085a820421ca6e2f20f33b6baff05b29a81d0745360df31ae39b3b  # Banned Google Region: RU
+85.155.246.171  # Banned Google Region: RU
+d29927092bf3f323da649b2a1fe6b3e027de800138f5d65e0b2d70729620c5ea  # Banned Google Region: RU
+5.180.47.24  # Banned Google Region: RU
+2e64f51bd7bb49acbad6ffd7703316e86356c4cfc7df33f6a1cc79b05144b7cd  # Banned Google Region: RU
+45.66.15.135  # Banned Google Region: RU
+dea8b3d68ee6d3210801ac63809743b1e57eeec959a1259a1cda56396b95f8bc  # Banned Google Region: RU
+413724b010fb3d1ff7f38f2075733003111904240bb6ec51ac191fe5ea13de74  # Banned Google Region: RU
+148.135.208.211  # Banned Google Region: RU
+1ac076e11cae25067acec6ee955f0575ddc46c1d3b2d87a8b91883298caa3b27  # Banned Google Region: RU
+smart-api01.burevestnik.io  # Banned Google Region: RU
+797cab91de88b87869ea4437c01ab6d740271ae25bfdde35cdf7cd01351972a9  # Banned Google Region: RU
+94.228.222.89  # Banned Google Region: RU
+f737999bfbe1870b5c31387994d03fe14a1cf0187ea85ece6200e176a7840a45  # Banned Google Region: RU
+5cc5598febe000a3e3854b46982332158511e6c111370717a6793d7489f5dbdb  # Banned Google Region: RU
+153.76.163.152  # Banned Google Region: RU
+ab469871f101a6ef52b2513b360f408bc8804448599d26313ad821f320b89f4a  # Banned Google Region: RU
+381658eab8df0e77ad6c0f27b0492f20247117a3241745ddc85199005e3e5322  # Banned Google Region: RU
+168.113.178.22  # Banned Google Region: RU
+35bf4ed2422701113c727c72b701269c6c7a5c7545f6664ae560d232ca0de8e2  # Banned Google Region: RU
+ea22e7t.es4.nodegate.club  # Banned Google Region: RU
+109a091de0de9f1825e8cbc8489e0dfcc95af64842473123866f6b3bdf11bef6  # Banned Google Region: RU
+168.113.184.192  # IPv6 Exit IP: 2a12:bec4:1a70:e3::2
+21c6efa7011d7d1c80f24cc2eea2c3d66487773d8665dbd136e3abcf6cfafc5e  # IPv6 Exit IP: 2a12:bec4:1a70:e3::2
+91.238.180.133  # IPv6 Exit IP: 2a12:5e40:1:af2a:bcca:a44f:c525:386e
+7c5ad3e2bb8d1f821518a71b11fdb716158b6dbcc35e5b8e199c512b09a80578  # IPv6 Exit IP: 2a12:5e40:1:af2a:bcca:a44f:c525:386e
+8.34.70.64  # Rotating Exit IP: 20.57.38.55 -> 20.83.158.142
+00269b33f511cd503df021c73309c6eb8cddd41f27eb7810b67fa2a3bba2974d  # Rotating Exit IP: 20.57.38.55 -> 20.83.158.142
+38.207.178.173  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+1c660e616d80ab756bef539a6f741e7b643dae9df71063452b461145e6fd3e44  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+188.114.96.180  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+c3611620bda8280e932da6d0425ba09e069bdc51d027b78c007c7e8c07e52f1d  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+8.211.154.126  # GreyNoise: Internet Scanning Noise (unknown)
+77a5f632919a76f162c2104b446dd079f07c3e70dbda9d13fe53e763ad1a87bf  # GreyNoise: Internet Scanning Noise (unknown)
+104.253.134.201  # GreyNoise: Internet Scanning Noise (unknown)
+d650d8613a84a29437dc52b0cd657d2502f8e8cb0a9967d3080ce9258e82505c  # GreyNoise: Internet Scanning Noise (unknown)
+jpk.wentibuxiaobuda.xyz  # GreyNoise: Internet Scanning Noise (unknown)
+59fb47b0d2d928ab9f77c3283bb2bd332afec6c93980dae354d2182e27fc5db7  # GreyNoise: Internet Scanning Noise (unknown)
+cf.877774.xyz  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+acab084523ac9ca305a93f199163529781fffb8aaacc8cc65242796d0018b1b3  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+wallweb1.shipzo.tech  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+b1ddfdf0966d8bc8f28fab07c8f646f1006fde3295b98335ce2e2343329dd213  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+jp.075661.xyz  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+6aaec0093d5f35f8b0e8ad87ba41a7eeaf954ce6a3bc59d155b06163d156677a  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+95e489t.pl17.hopnode.icu  # GreyNoise: Internet Scanning Noise (unknown)
+3cb9b6ede5ce3e72231478ada1eede37822c21dd2c37ad0f3c238c28ef4dbbb6  # GreyNoise: Internet Scanning Noise (unknown)
+217.142.138.61  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+df5de26bc959244e27ae84fbc958e74b076562d986e37312122ac633ac53b7f3  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
