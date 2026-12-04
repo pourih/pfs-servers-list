@@ -1671,3 +1671,72 @@ a1a641d81b2d11e234fca5ed09adee761c8a3e713c8ed2dfd15cd83a68517b82  # GreyNoise: S
 8784fa40b78dc387d9de10a9d9c6b5d88155e9f37dcd54b9c8ba592c26b16652  # GreyNoise: Malicious Activity
 648bddt.fi6.hopnode.icu  # GreyNoise: Internet Scanning Noise (unknown)
 25b9b7b8bbb0b70edb3e450ed4550a73c36c368a243d10ddbbe58e29495d74f8  # GreyNoise: Internet Scanning Noise (unknown)
+151.247.228.243  # Banned Google Region: RU
+1f27872485477bb46ce590ded11c7d895ed74b23705841dde5dba25d70a77005  # Banned Google Region: RU
+138.124.37.18  # Banned Google Region: RU
+8696e58fbd74ec16caf04211c4382cf1e302ecaba0c079ac31ef357070113a89  # Banned Google Region: RU
+168.138.43.75  # Banned Google Region: IR
+6dd89e46f13d2b51e5aeee1ad191322646c07ef3790d134add789f94f8f15737  # Banned Google Region: IR
+d2hplu8rn1zhez.cloudfront.net  # Banned Google Region: IR
+656ef023dc37bd54300c2a388e1ff0feb16dadf51a9acba209cfe2d6aa0119c1  # Banned Google Region: IR
+192.9.250.241  # Banned Google Region: IR
+589a6a27875c9f6f940918469e657f495015db2b269a67d585da3718d6455598  # Banned Google Region: IR
+185.86.145.190  # Banned Google Region: RU
+a4ff9c47de5b296f9392c3f1103aca5fd5dcf7fa5b54dad95ba7481dc40bd19b  # Banned Google Region: RU
+153.75.93.13  # Banned Google Region: RU
+e3b72e22fe0c1a898659b64cba16bf2dc281ae44621b54140c0eede1d0287dd6  # Banned Google Region: RU
+xgzluusi.edgecdn.pro  # Banned Google Region: RU
+234d16042ce8af88ca774873316bac3aac05fade1f1972b5199b86d69257e9ec  # Banned Google Region: RU
+85.11.161.246  # Banned Region: HK
+392e3c129806d89fabba0531a8e25fa7b2603954391cc2735c57b5259b38332e  # Banned Region: HK
+leviko-de8339.shopingggg.ir  # Banned Google Region: RU
+751b38eb3fb07ad94a2c2f5d9980497464bf553ea3e006aaaf75402b5f65d9db  # Banned Google Region: RU
+5.255.100.156  # Banned Google Region: RU
+4658287d3bb9b19cba5241798014834494ac35f2dc2a18b2cc19e6fdd8364b28  # Banned Google Region: RU
+104.18.0.181  # Banned Google Region: RU
+79e96b43cc087dd73e89ad8b1c7032b8e20deaebd99da6bd1d0b8feee8d5d0a2  # Banned Google Region: RU
+650a10b63eabf10c0dcb24da06819a16615b48ec145d2b81914b6e1c4a313e85  # Banned Google Region: RU
+195.137.226.66  # Banned Google Region: IR
+7e67a39097594c841830f96d7608c3e497ada3e46d28a1ad3e55f454b26ad074  # Banned Google Region: IR
+46.254.19.228  # Banned Google Region: RU
+12be67293b2dca6e06ef3b826ca2cfe0d15a195c2911464af3299497bcc7a5da  # Banned Google Region: RU
+135.126.63.88  # Banned Google Region: RU
+db7fca06843f89f9a48ec2dd10e9c89ef74b78263aabeff46ef5fa813ac082c3  # Banned Google Region: RU
+185.42.24.140  # Banned Google Region: RU
+41434d67ff8bb9ce7a9527f0a4faa7529f07bd065d62b100bab4542b18200011  # Banned Google Region: RU
+162.159.140.245  # Banned Google Region: RU
+30da7e4942cc1dbef56c170613e235f671048130e566d3b409f1d6904e37d9f2  # Banned Google Region: RU
+uk.fusetea.ir  # Banned Google Region: IR
+d4021d3fa47265f5568e6b45167f4471fd0bf0ed8b2f6faf0e1120425be51a8a  # Banned Google Region: IR
+e60764t.pl2.safetunn.shop  # Banned Google Region: RU
+753beb33c038a90d42cf14dcd5f798e78f16cc07e660a9715df9684f31c8e2d6  # Banned Google Region: RU
+136.148.77.250  # Banned Google Region: IR
+162fc3342362fc5eaa2c3ed8891306c7f143fa00a543369980e4c5ac4b0dca28  # Banned Google Region: IR
+216.57.105.110  # Banned Google Region: RU
+df3c893d910f32453ac5440bbbf85d333fb347ac1a6c483462468971da023596  # Banned Google Region: RU
+55661dt.nl9.hopnode.icu  # Banned Google Region: RU
+72cdb9a4d7528fa89d323ebc9136994262b978b5093223bddee7d40b1f269ba9  # Banned Google Region: RU
+82.202.178.137  # Banned Google Region: RU
+dfbc82dfd110eff085d71e5ad600b3e56e5663fe4e41943429380acd931cd5b2  # Banned Google Region: RU
+104.21.80.180  # Banned Google Region: RU
+e299f0907e694584dcb8f58b4a0cb66361e2ed34d407ddaa4b6afe8fb88fbb5a  # Banned Google Region: RU
+81.163.23.123  # IPv6 Exit IP: 2a14:1e00:1:1a::1
+1393bc70daf6c6cfd71cfd601c65d47e9eca351b4a281d98f44e16f66a0ceb4f  # IPv6 Exit IP: 2a14:1e00:1:1a::1
+104.18.32.47  # IPv6 Exit IP: 2a09:bac5:37af:ebe::178:37
+fe44415426ea77299937063f054a4c611c9bb95e5880cf17aa8cf2d931bcf0ce  # IPv6 Exit IP: 2a09:bac5:37af:ebe::178:37
+103.219.195.65  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+dfd635bb2f09429e59f618c5a2e716e1784aa2fa93a471a3bdfcb4a589e412e9  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+188.114.96.250  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+b74ec093becb5da62e422c4713df0afbc01489f5311e50c548240cfd8b05603c  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+69.10.61.54  # GreyNoise: Internet Scanning Noise (unknown)
+4bd0c6e93c855b87ddbd2781644af72c1a522df6e1261562b1c55ee7e21dbb9a  # GreyNoise: Internet Scanning Noise (unknown)
+149.104.107.41  # GreyNoise: Internet Scanning Noise (unknown)
+93e29028b0c4ef03f08e25e24d005e5b6818f25386cf404343787ad85ca46064  # GreyNoise: Internet Scanning Noise (unknown)
+202.61.246.28  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+05bfa850e293f4d78d704a0d893dfe7b65e5e00274bc68069dc718ab953cd084  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+168.113.143.31  # GreyNoise: Internet Scanning Noise (unknown)
+d07302b21b39d231e20190f1eac7af13faddd949d070e53b40b841e4d9430556  # GreyNoise: Internet Scanning Noise (unknown)
+77.239.124.122  # GreyNoise: Internet Scanning Noise (suspicious)
+e8516e87c90a32a05acd9783fd32ac127e485401b216f8928890b33067acba17  # GreyNoise: Internet Scanning Noise (suspicious)
+188.225.33.139  # GreyNoise: Internet Scanning Noise (unknown)
+e4e539d837d947f48ff72e7147225e5753accd107347af2e3c9603983bbca22c  # GreyNoise: Internet Scanning Noise (unknown)
