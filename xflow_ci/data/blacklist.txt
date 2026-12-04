@@ -1623,3 +1623,51 @@ cdn.uploadboy.info  # GreyNoise: Internet Scanning Noise (unknown)
 3951b907e2bd45594975dc59894e030cef453f852fe9677ff9d251feb9c88541  # GreyNoise: Internet Scanning Noise (unknown)
 85.155.243.124  # GreyNoise: Internet Scanning Noise (unknown)
 1a3a47849d0717da6b78f0f2be6bb9f02e6ba29a891c600cd3d957373bce8c0d  # GreyNoise: Internet Scanning Noise (unknown)
+91.107.169.224  # Banned Google Region: IR
+8e931ffd324dc6c87fe87cc18f9ebd299c71e2b3f042e06bd6824789843bd177  # Banned Google Region: IR
+vasya.lockaway.top  # Banned Google Region: RU
+7dff65494080e447ae0b883a3946522489e72dc9e8e664d0fcfae25c10ab1ba8  # Banned Google Region: RU
+31.77.138.5  # Banned Google Region: IR
+43ef1aaf78f6180a47dec8bb3002248bead4e3ab55ba06f6b4151067e254fcd4  # Banned Google Region: IR
+m6ct.mediastok.shop  # Banned Google Region: RU
+97c46ed5a8a8ed84ced6dee4b075130b49461a7dc00bc5ab5be25e35fcdfbffa  # Banned Google Region: RU
+45.92.143.21  # Banned Google Region: RU
+b5abfc43947afb05942756798c1123b3207d90d68b7407272b9133f1db71389f  # Banned Google Region: RU
+www.comoiran.ir  # Banned Google Region: IR
+41e4fa020125c92514a04d9329f4b826cfdf30fc665e15baa19b2fb65275d8d3  # Banned Google Region: IR
+188.114.97.7  # Banned Google Region: IR
+2e15c77d02a72f6d4ad03a22d37a32094a9faf7e3f03b8a65fc0f7dc118bbb9a  # Banned Google Region: IR
+hostelers-vocatives.freevideochats.org  # Banned Google Region: IR
+5b7ca78d1c027d6e43bf16ff61faa13ec86f7c55b426ef78552bb1590b828eb5  # Banned Google Region: IR
+h6.smart-life.agency  # Banned Google Region: RU
+e7de378ac562b301fed016d46d8932ce5d4a91d8a60c11c1e7aeeceef6f6bc06  # Banned Google Region: RU
+d6ae3ft.pl4.nodegate.club  # Banned Google Region: RU
+23ccbe3cc1a6b367966ccc74f8aeb1d702109faf2d01d33c046bd2d342fe7efa  # Banned Google Region: RU
+176.114.83.136  # Banned Google Region: RU
+c3c11b7be431e1863f00d931b78ea3194946a95041e52cea3928e9fd9461014e  # Banned Google Region: RU
+bd5102t.de21.nodegate.club  # Banned Google Region: RU
+e005c0f91b7365c17084a62499640167806c67f66d609bc3195a6a33384611ea  # Banned Google Region: RU
+5.39.223.19  # IPv6 Exit IP: 2a05:b40:0:816::2
+3af1aa83567144bbbba25d4a4b07aad115904f4428ad50ec73c8d19fce1c09ec  # IPv6 Exit IP: 2a05:b40:0:816::2
+8.6.112.232  # Rotating Exit IP: 172.182.244.1 -> 20.83.228.247
+0a6973e2c7a525794e76d9f71bb6cb907759462c6344c4e9500bca60aef8f9ca  # Rotating Exit IP: 172.182.244.1 -> 20.83.228.247
+161.33.200.217  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+09ea0077bef2a898fc43eda03c20141ee9238335e56b02e694ab212816b7c0e7  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+p1real2.greewebservices.ir  # GreyNoise: Internet Scanning Noise (unknown)
+a121b25e4283e8d032494b2759e23ed928bb8562628bc1584f64cd980b2f5dd3  # GreyNoise: Internet Scanning Noise (unknown)
+kinoklub-20261201.poiskfilma.org  # GreyNoise: Internet Scanning Noise (unknown)
+f5ae032f5b09e5ef80d00dfb6f489da19ba5d8e24e48a8d33788bb9ac8ffb1cc  # GreyNoise: Internet Scanning Noise (unknown)
+f1a8d9g.se5.hopnode.icu  # GreyNoise: Internet Scanning Noise (unknown)
+e3025ccbabf7744a47106a7be1ea32ac2499fd7850fd6ffce98007c3f6cd2978  # GreyNoise: Internet Scanning Noise (unknown)
+13.140.74.242  # GreyNoise: Internet Scanning Noise (unknown)
+80ed60a6f6e52681d2bb7f3667dfa87d243861129159ad5bfc29b84cf06fd809  # GreyNoise: Internet Scanning Noise (unknown)
+104.21.0.87  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+16e7ee89e57dc9f02e49e89e762261d4bd195522bb299232486130b6ba2826bf  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+8.6.112.112  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+a1a641d81b2d11e234fca5ed09adee761c8a3e713c8ed2dfd15cd83a68517b82  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+212.102.38.25  # GreyNoise: Scanning Activity Observed (Trust Level 2)
+64f9e8cb560dadcb7fecacc9cb9e4d83695ca78b41ddaa972248473bac099dd7  # GreyNoise: Scanning Activity Observed (Trust Level 2)
+188.114.99.0  # GreyNoise: Malicious Activity
+8784fa40b78dc387d9de10a9d9c6b5d88155e9f37dcd54b9c8ba592c26b16652  # GreyNoise: Malicious Activity
+648bddt.fi6.hopnode.icu  # GreyNoise: Internet Scanning Noise (unknown)
+25b9b7b8bbb0b70edb3e450ed4550a73c36c368a243d10ddbbe58e29495d74f8  # GreyNoise: Internet Scanning Noise (unknown)
