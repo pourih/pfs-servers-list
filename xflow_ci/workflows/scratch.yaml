@@ -10,8 +10,8 @@ pipeline:
     sampling_strategy: "round_robin"
     prioritize_first_source: true
     timeout_sec: 12.0
-    max_per_source: null
-    limit: 600
+    max_per_source: 150
+    limit: null
 
   - stage: filter
     dedup_by: "addr_port"
