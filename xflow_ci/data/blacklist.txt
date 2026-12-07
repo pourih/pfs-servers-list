@@ -1,3 +1,5 @@
+154.40.137.87
+
 169.40.42.168  # Banned Google Region: IR
 95619a1636baa3b149c6866dc64e9d29dbcf803b6561c721a0c54a0af176d085  # Banned Google Region: IR
 107.150.19.24  # Banned Google Region: RU
