@@ -3108,3 +3108,205 @@ tyo.safe-connect.info # hygiene: entry_spamhaus_asndrop:AS154177
 sssss.55-p1.kdns.fr # hygiene: denylisted_domain:kdns.fr
 152.234.243.214 # hygiene: cross_continent_mismatch:DE->NG
 8.216.5.230 # hygiene: protocol:ss
+104.167.197.59  # Banned Google Region: RU
+6786b06f3b67abef59b39f59facc8457fd1e54dd7b28476fd6baadfcb6afe1f2  # Banned Google Region: RU
+103.106.231.99  # Banned Google Region: RU
+7964d7e2eb2ac42c0fe5359ed1e8ede760f34d9ac7cf0e02b4884acf8724aec6  # Banned Google Region: RU
+185.192.124.146  # Banned Google Region: RU
+9aa2fc56c437f13eb98fcf3acadd792dd1e55e16fbcfcf7a1cf3a62958a6214f  # Banned Google Region: RU
+92.246.136.172  # Banned Google Region: RU
+4883f9bf041696bd968d4b3a69d9214d411100f320df578dbce30b97a83cfa21  # Banned Google Region: RU
+91.92.49.71  # Banned Google Region: RU
+04687ae9e7c7f2a3842b04018889b18c584acc9641ae6e6db6afaac897d587a0  # Banned Google Region: RU
+94.249.186.28  # Banned Google Region: RU
+eb70f8048a432121a01f14f4908c5a07dee7dcbf1cd9adeb3544461ab7229af3  # Banned Google Region: RU
+5.175.161.102  # Banned Google Region: RU
+2fadd20fe6624a425a763397a1f1372f4a79d9f2679fafa84c9b669bf120c1c4  # Banned Google Region: RU
+152.53.127.214  # Banned Google Region: IR
+685e18bedd4c490635806ddac9e49cd1174f1125d51ea9bc29158de21a757211  # Banned Google Region: IR
+188.137.158.7  # Banned Google Region: RU
+cf6f8195f5f7b3bb77c8e223dcad28a766c42ee4172189225295aca96d57071d  # Banned Google Region: RU
+191.217.205.170  # Banned Google Region: RU
+16013820749cc5930d7243a3af9047255dbe56616d4452c48c9214fed45c3a0c  # Banned Google Region: RU
+196.198.111.230  # Banned Google Region: RU
+5ad8049e8de5654c97f37b1809b4ce9212cbee9d676474c6f1dc61b35a508051  # Banned Google Region: RU
+edge-938e08.cdn-edge-cache.art  # Banned Google Region: RU
+4a12c16d0929cbbd8353c7ca36702c3c1f639b7c7ac2aefb5e9e3000963e732e  # Banned Google Region: RU
+de63-node.rumedia-cdn.com  # Banned Google Region: IR
+48aaec92720a5e1e4275122691e183a4257d90e1bc1c1244ab2e1cfeaff0bb93  # Banned Google Region: IR
+2.27.24.185  # Banned Google Region: RU
+3a21301629e29b5ab2aff5fb1affe66787f6bb499ecd82e4b8dc0df2ec7f1767  # Banned Google Region: RU
+185.93.33.23  # Banned Google Region: RU
+5aca115813d1c6dee03a7456f65f21631cab17a187ce1371b8d14c829dc97081  # Banned Google Region: RU
+no.cnd.germany.tarafdara.party  # Banned Google Region: RU
+05d2f426bfaeb9807b7628f35395335e1d4917c066511540e034ff79508bfc4a  # Banned Google Region: RU
+nuremberg.gosgenarchive.com  # Banned Google Region: RU
+a2aacf3f53c83594c094e894c6dd447de94a5d6d48a0b6870bbe9289b34c5af8  # Banned Google Region: RU
+ae-v1.sys-api-gateway.net  # Banned Google Region: RU
+69f0daf02787cfd14cfa5c3da82a861de9789ee8dfb1a3184f50fd0dff2f3aac  # Banned Google Region: RU
+hannover.gosgenarchive.com  # Banned Google Region: RU
+9e1b0a8f02b3409fbd97b1a6cb284f1fc27a714d6169a480bdf92f3be3e5912c  # Banned Google Region: RU
+hon.sys-api-gateway.net  # Banned Region: HK
+40b5a961fc08656e16c39cdba1663b837399388a139ae464052d7737a2ff45d3  # Banned Region: HK
+gw-ee-s2.api-mesh.dev  # Banned Google Region: RU
+9d2cdab56570b0d3f101b98258870eef65da8e75ed358042b8e4336b71e6a9f1  # Banned Google Region: RU
+91.215.41.72  # Banned Google Region: RU
+907aa861137a9aa5307005950d028489febd279fc4ce275b7d1fd51886425b89  # Banned Google Region: RU
+185.81.129.99  # Banned Google Region: RU
+562894fffa30a016d86ea148a5cbd39a9161bc28cd85febc2673f5a49241004a  # Banned Google Region: RU
+dresden.gosgenarchive.com  # Banned Google Region: RU
+37361ecd3d2261c52159e806688a5ca16151d3cf8531701c4f110480c8af0418  # Banned Google Region: RU
+newyork.gosgenarchive.com  # Banned Region: RU
+7e3976b68821bd184ef5212728f8d37cbc22a4120a43006a52bd15071164276d  # Banned Region: RU
+94.228.161.188  # Banned Google Region: RU
+c9478b1d6e7e252f9aefcd75ae50de344c6c416f88294d488ab7352a1aac4611  # Banned Google Region: RU
+59a6b1ae61202924ca88b83f2d7c833563f8aba715ad5dca075ce2b2d8c1ac30  # Banned Google Region: RU
+2cb044e5a683ba85f85f7b9c02f19a6dc4e68344cd4ea0c29e6685369b163c0c  # Banned Region: RU
+krasnodar.gosgenarchive.com  # Banned Google Region: RU
+f9d4a64e0c5751be0a38a8930338ee8bea65c167e419802127355f6e6894a5a3  # Banned Google Region: RU
+stuttgart.gosgenarchive.com  # Banned Google Region: RU
+b6c34c74bf0039f7418731ec527f3e4817f95cbe9397186bb0891dc614276d2a  # Banned Google Region: RU
+109.69.16.115  # Banned Google Region: RU
+0468825e1231f81794ab6fbd227336cf64d6f5fae2c245a5ebc2cf60e30d95c4  # Banned Google Region: RU
+8bdc5dx.nl16.safetunn.shop  # Banned Google Region: RU
+48290384fc94b3e2931a1d36712384c900bbe5a658b9d37df7ddefdef74e4553  # Banned Google Region: RU
+193.111.205.27  # Banned Google Region: RU
+76493aa338bb8484f29254b8ef8f12a16c91b733ae8bcb4a2d25fafc8feccdb6  # Banned Google Region: RU
+vologda.gosgenarchive.com  # Banned Region: RU
+9284b600ffa55e26a201837c9119dd76f80c0252a9a0c54cc8eb0bb9524278ab  # Banned Region: RU
+185.185.69.99  # Banned Google Region: RU
+98670014351f928cc48d9c5e824bc5b3b7f31c63ecf8f242433602a96e66bf8b  # Banned Google Region: RU
+yellow-3hmq5ehr3ievlnabv8l2.concept7.ru  # Banned Google Region: RU
+026327e1cb9c9937136c3b8b2ccc2f8e6e346bd63797e732d2ff08abd7972a25  # Banned Google Region: RU
+206.1.96.112  # Banned Google Region: RU
+eb24c987a7cef34c9a5b232a1bcd1bfc99b28a2ae817eb36e4592740987dae9a  # Banned Google Region: RU
+178.130.133.71  # Banned Google Region: RU
+9b6d5b47e43482326ec70c82a2a542ff6d144991ebcab172eabf52048fcad55f  # Banned Google Region: RU
+files49.larchpointlabs.com  # Banned Google Region: RU
+70d26eef6406ea889421b71c47db96e8b67056ece0fb81cc1add1d716fdd5118  # Banned Google Region: RU
+201.24.125.191  # Banned Google Region: RU
+c7acb5f0a51a734b4607c05c7a9491b04b3e0cd454a5ecdba25bc26540c76a16  # Banned Google Region: RU
+3f36efx.us3.nodegate.club  # Banned Google Region: RU
+72ce041ac1825d9a20492a0ef60247bb6d7be979c8be83b39c810070e23a26c1  # Banned Google Region: RU
+164.37.224.51  # Banned Region: RU
+c8629df56ada6261d3100996758428a47728e3eab8fdcd7c2b1486831b385300  # Banned Region: RU
+web.belka.tv  # Banned Google Region: RU
+7a5f50e77ff987ad6f12fb8a4c0877f873d546cbacf46370c7cc81c7d052ac90  # Banned Google Region: RU
+8cc3e3t.us12.safetunn.shop  # Banned Google Region: RU
+0defc62903ccc5de49e095d54df998ebd1606a9db647454e710961b337c18cf4  # Banned Google Region: RU
+yt-msk.ru.telecomconnect.org  # Banned Google Region: RU
+fd4acf107f63843270627e242c70343f98be0fcd5571e7f9c43522a2141047c5  # Banned Google Region: RU
+yt-ripe.ru.telecomconnect.org  # Banned Region: RU
+09ad1737c0a0abd4af3f60fddbdca26809fee0f35f530977362e767710b6f02c  # Banned Region: RU
+13.141.37.181  # Banned Google Region: RU
+cae91ad5920beaae07b5ca95d90318b255b85929937c3b5baf3f8c6a4523ad6a  # Banned Google Region: RU
+196.196.148.187  # Banned Google Region: RU
+267d07082a83276e49345ac116b0d46b6bc27870eb133c64cd4cd9259f73a46a  # Banned Google Region: RU
+se-4.telecomconnect.org  # Banned Google Region: RU
+9101783a9a03d297aae06ccdf36f057f396131f35faa76ec6cc229a380f9531f  # Banned Google Region: RU
+196.196.148.63  # Banned Google Region: RU
+ae38c806b48bee65049a6b025200eb896fa8d37e3356df73fafa4cb5bb2421c8  # Banned Google Region: RU
+193.233.218.73  # Banned Google Region: RU
+fb95834db7f65749b085d1b1e9bd6cf7e9611b8893bd1b1204717c58d1c6dd7a  # Banned Google Region: RU
+de9.scalenot.com  # Banned Google Region: RU
+95887c3d15d41b5053d8e733a358d3ea58c1a82e0b1d61b937d9503bb065471d  # Banned Google Region: RU
+132.243.65.32  # Banned Google Region: RU
+fe8e8e9f2627da407c0428cc5d9067f83bf125c0f3f7256a58cac64690b402a6  # Banned Google Region: RU
+132.243.65.72  # Banned Google Region: RU
+e9adfcc09c82f67b323c2142472b30f8340a0f3672af5002f497e03f7adbf93d  # Banned Google Region: RU
+138.124.6.110  # Banned Google Region: RU
+3982f7eeb5cb18dfc51fd959d4de501578e72b01b341d5299016bd48827f5420  # Banned Google Region: RU
+finka1.shhgang.top  # Banned Google Region: RU
+a4f7436e2f856e3d02ae76a39a7bc3aca6b07345aae0d28731b7645b9955ebb7  # Banned Google Region: RU
+94.228.162.233  # IPv6 Exit IP: 2a12:5940:6eb7::2
+30bc1080be6d36e119f3d52fad7df0d719fedd4be294f52b39e08b349b88bf5a  # IPv6 Exit IP: 2a12:5940:6eb7::2
+138.16.191.88  # IPv6 Exit IP: 2a0b:4140:c0b3::2
+078d8ac2147935637fe27d630a297a545d205ef1e06911f7120f9e7e11930e9b  # IPv6 Exit IP: 2a0b:4140:c0b3::2
+201.10.75.187  # IPv6 Exit IP: 2a01:ecc0:1000:c79::2
+a548b59b05010a6d9746b692fedb993eb6ee2f82683176156713f523cbe84292  # IPv6 Exit IP: 2a01:ecc0:1000:c79::2
+2.27.24.46  # IPv6 Exit IP: 2401:c080:1c01:bba:5400:6ff:fe62:6b83
+cf42e3d8139c01bac45c74081360b07089cd1b88d03936df1e2285f563c642da  # IPv6 Exit IP: 2401:c080:1c01:bba:5400:6ff:fe62:6b83
+162.159.195.206  # Rotating Exit IP: 20.109.38.250 -> 172.184.247.9
+4bff404e18d44a0973b2b4cd4c5220d5ef1467f3bde508053d11414a753c0326  # Rotating Exit IP: 20.109.38.250 -> 172.184.247.9
+188.114.97.138  # Rotating Exit IP: 20.169.99.195 -> 172.184.247.9
+09c0cea6534cb5d512a0f920323104672d2330a9f320639ef4aa3d0ec7ff2c23  # Rotating Exit IP: 20.169.99.195 -> 172.184.247.9
+188.114.96.140  # Rotating Exit IP: 20.169.99.195 -> 172.184.247.9
+929551c62889595e24067284cfc2877d1dbdff0a2c48e772b76bd08e8e19de3c  # Rotating Exit IP: 20.169.99.195 -> 172.184.247.9
+8.39.214.52  # Rotating Exit IP: 135.232.224.87 -> 172.184.247.9
+e6d72b2ec45b539386de50ce3cf1df15ad46e47ea7f1a37ef0c59afe9493d116  # Rotating Exit IP: 135.232.224.87 -> 172.184.247.9
+188.114.97.9  # Rotating Exit IP: 52.165.213.178 -> 172.184.247.9
+c153cc7009b446bbf5212f609831fccf2d7fd5a21a0d40e2df59b40d16f0ceb7  # Rotating Exit IP: 52.165.213.178 -> 172.184.247.9
+167.88.60.244  # Rotating Exit IP: 52.165.87.32 -> 172.184.247.9
+4cff9d9fee44f94a589dbad989cf3f11b2463d3e3f610d364100f4af90d9de04  # Rotating Exit IP: 52.165.87.32 -> 172.184.247.9
+8.6.112.50  # Rotating Exit IP: 20.169.99.195 -> 172.184.247.9
+e429dc2c598b836fffd63caecbaca5079a90ecc11cff9959e8cff5f161468a54  # Rotating Exit IP: 20.169.99.195 -> 172.184.247.9
+8.6.112.160  # Rotating Exit IP: 52.165.213.178 -> 172.184.247.9
+e6a90ab0d439b56842ad9bd020dc3ec3c433f8a3cfa066d63f3aaf61e4765357  # Rotating Exit IP: 52.165.213.178 -> 172.184.247.9
+8.34.70.71  # Rotating Exit IP: 135.232.224.87 -> 172.184.247.9
+ab52e6788a4623f030d8baa3839f387ffb38266e8918d910117401590752e996  # Rotating Exit IP: 135.232.224.87 -> 172.184.247.9
+8.34.70.248  # Rotating Exit IP: 20.109.38.250 -> 172.184.247.9
+23362bb3b85daba353a921a386a50ef72c590baac4fe921ab03804b45d208c2d  # Rotating Exit IP: 20.109.38.250 -> 172.184.247.9
+188.114.96.191  # Rotating Exit IP: 52.165.87.32 -> 172.184.247.9
+cdd834b39bc0d57e5bfc5c9dc86190bb4e2ec1f2c6c158bcb891c940e064cdd7  # Rotating Exit IP: 52.165.87.32 -> 172.184.247.9
+188.114.97.115  # Rotating Exit IP: 20.169.99.195 -> 172.184.247.9
+a710457f9e39455b4753bec5ea1199e6aa1a4e815dce96968bf7884f73f639ac  # Rotating Exit IP: 20.169.99.195 -> 172.184.247.9
+188.114.96.59  # Rotating Exit IP: 52.165.213.178 -> 172.184.247.9
+ad3265c370d3c8b5c97eec01bf7a4a377e3778ad21cd4ff973720b81052807c1  # Rotating Exit IP: 52.165.213.178 -> 172.184.247.9
+188.114.96.123  # Rotating Exit IP: 20.99.246.102 -> 172.184.247.9
+394dcad8cd9767c630ccfbecacaeca459b9e79f02df1e2c5a84b6479f391779b  # Rotating Exit IP: 20.99.246.102 -> 172.184.247.9
+188.114.96.246  # Rotating Exit IP: 20.169.99.195 -> 172.184.247.9
+9cbff1979cf59dcfe66c7bed10ddd4a455638a6f30398988c5a6b50d229198c7  # Rotating Exit IP: 20.169.99.195 -> 172.184.247.9
+48.102.133.182  # Rotating Exit IP: 144.31.127.236 -> 2.26.20.163
+3b2074c6953723f1843215309c68db444f2aa1d68caee73f9f7bde20253709b1  # Rotating Exit IP: 144.31.127.236 -> 2.26.20.163
+68.183.72.92  # Rotating Exit IP: 104.28.155.182 -> 104.28.162.111
+474c0a31458ba55146d8cac09291a43ffa4be2812e22e5278d877d791d0f3783  # Rotating Exit IP: 104.28.155.182 -> 104.28.162.111
+103.201.131.202  # GreyNoise: Malicious Activity
+51d97daa5d2ec11529f53cbb821cb2b4ca11ec4df14ec17d32680cf17b703b35  # GreyNoise: Malicious Activity
+188.114.96.162  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+42599d14ec6861d51780cdf3da5464fa8d426a51a674d29b29c8a45c914fbb87  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+67.220.95.49  # GreyNoise: Internet Scanning Noise (suspicious)
+65c7f4d2736986c771a4c2262871029b1d2647d78fb5f22397c612ea5f3306a3  # GreyNoise: Internet Scanning Noise (suspicious)
+172.111.36.147  # GreyNoise: Malicious Activity
+9c2c43a5bcea97f0c2b4c2d7f1490163d202ed916312ece66a3697af33a298f7  # GreyNoise: Malicious Activity
+108.181.133.138  # GreyNoise: Internet Scanning Noise (unknown)
+f5eee5915e14b7939f49634e36b7e982a0d876d5170800be7cadf13b3e8526d2  # GreyNoise: Internet Scanning Noise (unknown)
+162.251.62.35  # GreyNoise: Internet Scanning Noise (suspicious)
+be89dfab0f7dc80c454d7a360b3abb09e7a75ec04c607283263c66445f3d504a  # GreyNoise: Internet Scanning Noise (suspicious)
+38.91.106.182  # GreyNoise: Internet Scanning Noise (suspicious)
+6fdf69a94c0d010a045c88e10df5c72c99836465a13d6bbcd2e72f0357351333  # GreyNoise: Internet Scanning Noise (suspicious)
+81.27.101.84  # GreyNoise: Internet Scanning Noise (suspicious)
+c6d41a185d347b21f1e77edd1358f559ded04b2107567acbd4b7984c376b8803  # GreyNoise: Internet Scanning Noise (suspicious)
+31.76.30.253  # GreyNoise: Internet Scanning Noise (unknown)
+7ebf4b59b5f7aa285868e3ae1fc4caf818ee3d2c709c4ecaa3feabac8c38bceb  # GreyNoise: Internet Scanning Noise (unknown)
+n1-in.sys-api-gateway.net  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+6a796df804cab764444c04fbfe140f7b4498fe6309a8c898e07e016a89f8a5d0  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+109.73.202.17  # GreyNoise: Internet Scanning Noise (suspicious)
+826262f5dd5ae39beb12b1056c4f0bf36b44f3a8fc80ac066ff5c1556d25831c  # GreyNoise: Internet Scanning Noise (suspicious)
+in-1.telecomconnect.org  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+c567a8f48449702987449bda23655d98a2f6f755436943594dc47fd25ed60359  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+5.42.104.191  # GreyNoise: Internet Scanning Noise (suspicious)
+e792bc7625db14b91d583cc36710006f37f5db113bbc0a1d7480a67f0a9d4fe9  # GreyNoise: Internet Scanning Noise (suspicious)
+wallweb-fae2.shipzo.tech  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+0420e35d590edec6fe73d1728d0f086c150c3b4096910bba0ba61aeafe3f5cb8  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+93.123.101.198  # GreyNoise: Internet Scanning Noise (suspicious)
+50a9cf8d90984c65af05f9172e3ddf178b5c899123abadc98e23d66f42cd9b72  # GreyNoise: Internet Scanning Noise (suspicious)
+129.146.143.80  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+23d23343176cece1075d058b2d09916b6f7e490c1816d9da7ac4f6bc17f3b4ab  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+waw2.projectcube.tech  # GreyNoise: Internet Scanning Noise (unknown)
+bb3f6b79f8eaa75216c6b9d2977c01464b71ae7911173dbaaff2d8fe93ce1c86  # GreyNoise: Internet Scanning Noise (unknown)
+wallweb-285c.acq.lat # hygiene: ws_transport
+leviko-no4383.shopingggg.ir # hygiene: denylisted_tld:.ir
+217.60.25.67 # hygiene: cross_continent_mismatch:AE->PL
+ger3.nihaoschool.space # hygiene: blocked_exit_provider:dpkgsoft
+45.9.120.46 # hygiene: entry_spamhaus_asndrop:AS203273
+188.225.37.165 # hygiene: entry_blocked_country:RU
+177.3.209.36 # hygiene: ws_transport
+b99f90x.es2.hopnode.icu # hygiene: blocked_exit_provider:orion network
+206.1.101.221 # hygiene: blocked_exit_provider:global connectivity solutions
+164.5.225.92 # hygiene: cross_continent_mismatch:FI->US
+94.156.250.170 # hygiene: unknown_exit
+priliv.tihiyomutick.ru # hygiene: denylisted_tld:.ru
+ffff.02o.ccwu.cc # hygiene: unknown_exit
+a.66-02.kdns.fr # hygiene: denylisted_domain:kdns.fr
+saratov.gosgenarchive.com # hygiene: entry_spamhaus_asndrop:AS215439
+31.13.208.191 # hygiene: entry_spamhaus_asndrop:AS215439
