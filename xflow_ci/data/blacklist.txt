@@ -4513,3 +4513,99 @@ e4ebe2d76ca3a62740313a91b05ece46f904dc3d67e90dd832a55cec4ab514a8  # GreyNoise: I
 94.184.39.177 # hygiene: protocol:ss
 201.58.181.15 # hygiene: entry_spamhaus_asndrop:AS219337
 185.86.145.62 # hygiene: unknown_exit
+196.198.111.238  # Banned Google Region: RU
+89ee518e1d54ce808b03e90f78a58e9904aa81bf8af0627933e9543df0dde8cf  # Banned Google Region: RU
+196.198.111.221  # Banned Google Region: RU
+ff1e69ddbe92b45d3a1c6b6e52852b649d5621216037517968796257c41a3450  # Banned Google Region: RU
+leviko-de2021.shopingggg.ir  # Banned Google Region: IR
+32ef75f8193f900112a2cce3083e38df9cf7929605b89bb618c41310187f0566  # Banned Google Region: IR
+153.51.169.98  # Banned Google Region: RU
+af8a35af6502f0457109bf5fcf0b8b0e42520b499bf54007454f328b50bf4e12  # Banned Google Region: RU
+45.10.219.15  # Banned Google Region: RU
+0ebf6d2ae4aac8b64aed7f9c859bbfc42c72e663ba8afa12d1a2e2334a99ccd3  # Banned Google Region: RU
+msk-bridge.vz-or.com  # Banned Google Region: RU
+5ab61e79cb9123c1ff0ff422d9d0f6d7a349a90bceab2d19e9da4bd6d07cb5a0  # Banned Google Region: RU
+196.198.111.250  # Banned Google Region: RU
+10cc840376568307c4ab031e1a8430a841c3e02d8123c6aa8349b2fb740d74cb  # Banned Google Region: RU
+193.233.127.196  # Banned Region: RU
+d7f2485ab06df57e0fb6fddc3fd58af0cefa41deebdec94743f7758611c3bd5b  # Banned Region: RU
+178.170.197.156  # Banned Region: RU
+2d8abf980fe8510277077c6fd583d7d330badc79be9e55caf99c383cccc629b4  # Banned Region: RU
+48.103.230.16  # Banned Google Region: RU
+89545c8ce823c5dedf4f8cede94b7fff72b573b2676e94fa74e1c11c16061b86  # Banned Google Region: RU
+fc82dfx.nl8.h1clayd.click  # Banned Google Region: RU
+b5d75cf73b606deaa6086b707a41c459affa331945970b7b23e0082fa73f76a4  # Banned Google Region: RU
+13.141.36.63  # Banned Google Region: RU
+5514f7c47cf4f5d338405e811c6701d282e42565d6db7335ac14b77413154077  # Banned Google Region: RU
+188.114.97.159  # Rotating Exit IP: 172.184.247.9 -> 52.156.141.243
+99f55b5c479d132f64dd9a5c907810e1f455bf1fb4a9b2c1ce83338787345782  # Rotating Exit IP: 172.184.247.9 -> 52.156.141.243
+8.34.70.178  # Rotating Exit IP: 145.132.103.32 -> 52.156.141.243
+e8919cbbd8f51d579a286372474c77cfd49cd51edd2c2cd925a707af505b2e4e  # Rotating Exit IP: 145.132.103.32 -> 52.156.141.243
+188.114.96.253  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+7460ec6ca7421875b78b8e8c47315af4c09fb487c8ea5c91f0c42f67e55bd77a  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+162.159.195.5  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+4a0e1027bf066b99ae95fc04b8d808caef36c2c9ffcbedb5979c538269521b8e  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+188.114.97.129  # Rotating Exit IP: 172.182.226.235 -> 52.156.141.243
+e0135bce000a5720c33178074e76c841235786fce83c93a466b150f973787954  # Rotating Exit IP: 172.182.226.235 -> 52.156.141.243
+188.114.97.26  # Rotating Exit IP: 52.173.182.166 -> 52.156.141.243
+1832c5cf747e917e0b2872f954cc17f647ec52a4b4736d75dfaf3ae4406123ab  # Rotating Exit IP: 52.173.182.166 -> 52.156.141.243
+8.35.211.68  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+159b30e0435ccf54552d6725ca7fb85e5dcb49a579fe3e1c76bee2a7c5096643  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+162.159.195.219  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+31c3fabb6036ca93c50ee89c95b56dcbf63e35f37fb20697cbeb2a1c6f066324  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+188.114.96.87  # Rotating Exit IP: 20.169.72.169 -> 52.156.141.243
+a08229d497ec97fef6fbe511ba52426e6e5b59401f866d285f3c23dbce1a6196  # Rotating Exit IP: 20.169.72.169 -> 52.156.141.243
+188.114.97.193  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+7d68f23bd22bf890f4c0294bc516e4be117ba8e2c86d62a845ff68f742f5251c  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+188.114.96.23  # Rotating Exit IP: 20.109.38.250 -> 52.156.141.243
+f78fdbfae5131fe424e73c6f2620636846ad0132e8afa003a2575495cca09097  # Rotating Exit IP: 20.109.38.250 -> 52.156.141.243
+188.114.96.245  # Rotating Exit IP: 145.132.103.32 -> 52.156.141.243
+5b39abb5d8348530bfa51540c17b73c4f7992c4b8027edb0c8548278c83c4982  # Rotating Exit IP: 145.132.103.32 -> 52.156.141.243
+162.159.195.74  # Rotating Exit IP: 52.173.182.166 -> 52.156.141.243
+acae9222e6db7ca0bf3d2de4f8934d742fd86f2399fe5ac4796c78bd906dbfd2  # Rotating Exit IP: 52.173.182.166 -> 52.156.141.243
+188.114.96.169  # Rotating Exit IP: 172.182.226.235 -> 52.156.141.243
+08ddd21bd1d1de3857c139d2ff21d9fdba91e86a25d1fd0f30e81b53ac7495d4  # Rotating Exit IP: 172.182.226.235 -> 52.156.141.243
+162.159.195.4  # Rotating Exit IP: 145.132.103.32 -> 52.156.141.243
+ca1c12ae346ddfceba516d49a4cb1c5ceef160d49f668071086de7613bb10010  # Rotating Exit IP: 145.132.103.32 -> 52.156.141.243
+8.39.214.25  # Rotating Exit IP: 135.119.110.169 -> 52.156.141.243
+c7be6426d8debf7c39005ea703ab05c0903fae5368d82078de2ce5a14a489ea5  # Rotating Exit IP: 135.119.110.169 -> 52.156.141.243
+188.114.98.2  # Rotating Exit IP: 20.169.72.169 -> 52.156.141.243
+57cf39cab0f95d5251a58275772022b13c59cbabc5c1b59996cfd2993dc7d7b4  # Rotating Exit IP: 20.169.72.169 -> 52.156.141.243
+8.6.112.154  # Rotating Exit IP: 172.182.226.235 -> 52.156.141.243
+ce0f7016ab6857deafeea1513b0caf7b494705c445013289ee84cc67b2946173  # Rotating Exit IP: 172.182.226.235 -> 52.156.141.243
+8.6.112.205  # Rotating Exit IP: 68.154.116.79 -> 52.156.141.243
+f50a743795ef7f4e837f4339f159816cd4b6ea80fe72850d25aa9c729be1dc48  # Rotating Exit IP: 68.154.116.79 -> 52.156.141.243
+188.114.97.252  # Rotating Exit IP: 172.182.226.235 -> 52.156.141.243
+72f9c692bea26e5d488038ee0c3e5113a24bf3513af1a7def12da06e7928eb62  # Rotating Exit IP: 172.182.226.235 -> 52.156.141.243
+8.6.112.175  # Rotating Exit IP: 3.41.210.69 -> 52.156.141.243
+75970a7ea079ee251e8dbc2261677a6ce4ffc403a3290f57a421edb50cf5c842  # Rotating Exit IP: 3.41.210.69 -> 52.156.141.243
+4606de9872a00829901fe413636aeeb364ff82895272e6546ab802c44e5f8956  # Rotating Exit IP: 20.169.99.195 -> 52.156.141.243
+188.114.97.208  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+6887791cfd5e130667e6e8f94ddcf6f6739526f8bcb11b8c72ea42610214e97f  # Rotating Exit IP: 40.75.131.159 -> 52.156.141.243
+212.2.36.103  # Rotating Exit IP: 136.148.219.35 -> 136.148.213.56
+bb5c985b1def8fce314cd0e6d8e2bd92585bf181db59965a402549eed236e1dc  # Rotating Exit IP: 136.148.219.35 -> 136.148.213.56
+demsn.welnax.ir  # Rotating Exit IP: 46.8.112.223 -> 143.246.139.171
+11cfa4aa106308a17edd3ef046efda24fa4bddb959b365ac2c7885f5e19c8a62  # Rotating Exit IP: 46.8.112.223 -> 143.246.139.171
+104.19.56.65  # Rotating Exit IP: 104.28.161.185 -> 104.28.167.7
+b0d6e897e0d5df9d947a7b593ff8bed2d9362eb121306472cf0faf8182942b5a  # Rotating Exit IP: 104.28.161.185 -> 104.28.167.7
+153.56.228.241  # Rotating Exit IP: 78.109.17.44 -> 206.168.215.180
+be1f20f44b925c1ae45a0ad63b3bfb0168127a627e38fcdd3f5cf1dddbba7eef  # Rotating Exit IP: 78.109.17.44 -> 206.168.215.180
+104.16.111.102  # GreyNoise: Malicious Activity
+c67d39abb417166e23208d3d9fde163bcdb0e961824e3a4f042ec4325f3e28c2  # GreyNoise: Malicious Activity
+se.masikvpn.lol  # GreyNoise: Internet Scanning Noise (unknown)
+17684a7c559c0447faf13ee709160a519cf8cef51d1f4361ce8974a644c00f1d  # GreyNoise: Internet Scanning Noise (unknown)
+2.27.12.161  # GreyNoise: Internet Scanning Noise (unknown)
+f210463e4e542dd39487026eeb0526d67c235be14af58638b870569e680e0328  # GreyNoise: Internet Scanning Noise (unknown)
+78.135.73.190  # GreyNoise: Internet Scanning Noise (unknown)
+2f859f325d63c6bc98603f7229a3458b1db24cf4e662431d461918e7e46698a1  # GreyNoise: Internet Scanning Noise (unknown)
+188.114.96.110  # GreyNoise: Malicious Activity
+8fa00f1d094ae8dec9c75db41a316a79682362a9ec24b09331fd86ba354f16df  # GreyNoise: Malicious Activity
+h2.20260721-72f1-4608-8e6d-621aa9dbfce2.ccwu.cc  # GreyNoise: Internet Scanning Noise (suspicious)
+6833864ae1aa4113174f270439eccd9a5ac50d80374a9177b483108c2011d89f  # GreyNoise: Internet Scanning Noise (suspicious)
+140.238.55.215  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+c9840cdc8fa56a2beb201c4e7e6ef7081752f72b9d25bb6b61bf49d2ab18a77b  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+95.182.89.112  # GreyNoise: Internet Scanning Noise (unknown)
+11cdce84aa487cde485ff81a3b8af1ee4bbbf584aa932b5d911c42d4832ced8c  # GreyNoise: Internet Scanning Noise (unknown)
+172.111.36.244 # hygiene: protocol:vmess
+179.255.176.26 # hygiene: cross_continent_mismatch:FR->CA
+199.19.77.51 # hygiene: unknown_exit
