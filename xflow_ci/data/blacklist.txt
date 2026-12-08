@@ -4610,3 +4610,73 @@ c9840cdc8fa56a2beb201c4e7e6ef7081752f72b9d25bb6b61bf49d2ab18a77b  # GreyNoise: S
 172.111.36.244 # hygiene: protocol:vmess
 179.255.176.26 # hygiene: cross_continent_mismatch:FR->CA
 199.19.77.51 # hygiene: unknown_exit
+109.122.195.183  # Banned Google Region: RU
+b1a2e35d86c72a74e542bc22bb1e647d1a43f400d6a34e87c82d352a673e9206  # Banned Google Region: RU
+77.83.198.35  # Banned Google Region: RU
+927c9be6c540d5eca2d9fc55350f0b8f0cbbca672c01488936e6cb93727a58d4  # Banned Google Region: RU
+196.242.10.27  # Banned Google Region: RU
+0528e9d2440ccf1254030378e9dce6220ca6c497a2dbf01f9b8a77c9eced9d50  # Banned Google Region: RU
+144.31.174.7  # Banned Google Region: RU
+d96f06831e1334fc038fe6122ed3e8b6c6efca037692f8ead95f6038af1c83c5  # Banned Google Region: RU
+de.tlsov.pro  # Banned Google Region: RU
+7d04b2bc26c250181eb9512981c226ec1a72afc8db8da963a7f7ed6ca1b9498c  # Banned Google Region: RU
+news.cityguide.site  # Banned Region: RU
+9f75bb6d3552cfa83c6fef573ec18f53398888b8eb082113b27a9d8041e53a95  # Banned Region: RU
+144.31.166.216  # Banned Google Region: RU
+953839b261eaa2c4f3236a8a2c27dfb8a920ef292b65e2be09f8d88f8e100b5c  # Banned Google Region: RU
+85.198.99.24  # Banned Region: RU
+308accd6e8c985285f0214343a992809e2ba466063e2b05937878a48382e78eb  # Banned Region: RU
+03e780759df01bf88f3c3ccd72ed3ad3b7d787fa40c06e3d1377f52087670289  # Banned Region: RU
+155.212.145.89  # Banned Google Region: RU
+9b0ec3697b1f71eaf0ef835c3dbaf780459618b2870148671ec25c880e772af4  # Banned Google Region: RU
+45.141.76.7  # Banned Google Region: RU
+0637ef9d0e2d30d186cb3f4c3dfe6aafde3468af7785d6c0256d8aa7f2851b64  # Banned Google Region: RU
+04281bd1369f0b5b0dd3322f1156197d3f75a9759fd5aac8c294d924093b4c9a  # Banned Google Region: IR
+84.23.55.108  # Banned Google Region: RU
+47a26eb19a6b7d54e0f8de59680fcb67daf52638e7b20d1dc5ee99ead06327f2  # Banned Google Region: RU
+77.221.157.45  # Banned Google Region: RU
+2c6e58232fd4d4c9530f72b905e145296b068108cb771567a9ef866d47a876c5  # Banned Google Region: RU
+atelier.marmeliones.ru  # Banned Google Region: RU
+45f3cc892eeb32655d8a2b14c145cd8b716d01314fa944facbda02c4ae0452a5  # Banned Google Region: RU
+186.246.10.91  # Banned Google Region: RU
+9c899305b6ed0be5603d9d9c300795bb73ef396e61da0563d2cf2ff58ea7cd21  # Banned Google Region: RU
+150.241.74.111  # IPv6 Exit IP: 2a01:ecc0:c80:cf::2
+b8ba21a92936e3bd7485b844ad89b4e53d705e9659fe6fd5a55b8666827d0621  # IPv6 Exit IP: 2a01:ecc0:c80:cf::2
+8.34.70.79  # Rotating Exit IP: 172.182.226.235 -> 134.33.84.110
+a371937bee23a6b1493a8f00b1f4510740a9ffb701233ff4ddcedcb21fad3f3e  # Rotating Exit IP: 172.182.226.235 -> 134.33.84.110
+8.6.112.158  # Rotating Exit IP: 20.169.72.169 -> 134.33.84.110
+83a5ccb16434b5512326cd4dd534a3361def770906a56f0560ec90da968d081c  # Rotating Exit IP: 20.169.72.169 -> 134.33.84.110
+8.6.112.179  # Rotating Exit IP: 3.41.210.69 -> 134.33.84.110
+76b10b972993078783f4582b4486f60fa771b24cb9767d3c4bc92bbaf5c25466  # Rotating Exit IP: 3.41.210.69 -> 134.33.84.110
+8.6.112.135  # Rotating Exit IP: 40.75.131.159 -> 134.33.84.110
+f55cbd4e375540438bae211f8e2cf95af259cc635c36eb0cc705653c9e01f5f6  # Rotating Exit IP: 40.75.131.159 -> 134.33.84.110
+8.6.112.20  # Rotating Exit IP: 40.75.131.159 -> 134.33.84.110
+019ffe5f3892399c844f4b912ec7de208492b47654153e23174bae644aab48e6  # Rotating Exit IP: 40.75.131.159 -> 134.33.84.110
+8.6.112.233  # Rotating Exit IP: 52.156.141.243 -> 134.33.84.110
+207acb0cce00de680b4af6f287febec094c2041815ffeb5be55d8ddd31d4a99b  # Rotating Exit IP: 52.156.141.243 -> 134.33.84.110
+188.114.97.178  # Rotating Exit IP: 172.184.247.9 -> 134.33.84.110
+0da51d20c0daeab80019f09d8cd7d165a10d3fa378bdcdc5cc6e5652a7a67059  # Rotating Exit IP: 172.184.247.9 -> 134.33.84.110
+162.159.195.159  # Rotating Exit IP: 145.132.103.32 -> 134.33.84.110
+fac398c08927b4eac6e78d8d83783545e4806040d6d152c003faead305d67f3e  # Rotating Exit IP: 145.132.103.32 -> 134.33.84.110
+188.114.97.22  # Rotating Exit IP: 40.75.131.159 -> 134.33.84.110
+f97d3007426d5aefab8cb5b634cb6cfaf98e0062500eca1b57abb756ac89b02e  # Rotating Exit IP: 40.75.131.159 -> 134.33.84.110
+188.114.97.231  # Rotating Exit IP: 52.173.182.166 -> 134.33.84.110
+eb862db10b76f37cda15194af806e19a1a51be22080ad5cb737a1860ab755a8c  # Rotating Exit IP: 52.173.182.166 -> 134.33.84.110
+8.6.112.97  # Rotating Exit IP: 135.232.224.87 -> 134.33.84.110
+94a8aec9d14beae9b59594bc7ef42767e97069a6848c6c2c7fbc6ec714df0214  # Rotating Exit IP: 135.232.224.87 -> 134.33.84.110
+188.114.97.35  # Rotating Exit IP: 145.132.103.32 -> 134.33.84.110
+d590d3815d36e2fca23a6ec11135beaed829e42409c1c871aef92a7c053c5c14  # Rotating Exit IP: 145.132.103.32 -> 134.33.84.110
+188.114.96.104  # Rotating Exit IP: 145.132.103.32 -> 134.33.84.110
+113924b6600117cc65bfc340a97763d373f17656ab25729e6a020c98525e3966  # Rotating Exit IP: 145.132.103.32 -> 134.33.84.110
+162.159.195.115  # Rotating Exit IP: 52.165.213.178 -> 134.33.84.110
+e1bf50097a14efc3c40397391be25e21cebf94e33b47e64b4096826fcde6510a  # Rotating Exit IP: 52.165.213.178 -> 134.33.84.110
+188.114.97.245  # Rotating Exit IP: 52.173.182.166 -> 134.33.84.110
+f17115f0553ef33564bd32752ba06e226a2f1334f1cdce1e80e7bf10a9f9650e  # Rotating Exit IP: 52.173.182.166 -> 134.33.84.110
+x5.c0-8.ccwu.cc  # GreyNoise: Internet Scanning Noise (suspicious)
+e946bc1749168542f1062f96133fbf68f4c053f08731b0ec857067610a670778  # GreyNoise: Internet Scanning Noise (suspicious)
+154.12.53.59  # GreyNoise: Malicious Activity
+5f3bc3a7ba946679d77b6c2230ab49547967a474f69e0cc65514b2b0eac15298  # GreyNoise: Malicious Activity
+wire.nscl.ir  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+4075d9edcfc3d4cb63d3815f82688dc861b82276ccdc8cc03364ad72e3051751  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+45.133.149.220 # hygiene: entry_blocked_country:RU
+8.216.8.84 # hygiene: protocol:ss
