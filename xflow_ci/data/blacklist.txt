@@ -4321,3 +4321,89 @@ xntohcfe.nexprox.tech # hygiene: entry_blocked_country:RU
 8.216.10.204 # hygiene: protocol:ss
 23.165.200.150 # hygiene: protocol:vmess
 91.193.18.72 # hygiene: blocked_exit_provider:global connectivity solutions
+193.29.139.234  # Banned Google Region: IR
+843db85ad99940e2a8d7229ed687e9777067aaf79576686f7601286459e72fdf  # Banned Google Region: IR
+h4.smart-life.agency  # Banned Google Region: RU
+152e53841472d5c3a8f3f82a7f2320ebebe3bef4638fe424facfce658c45476f  # Banned Google Region: RU
+196.198.111.251  # Banned Google Region: RU
+89462033f25b9a711bbf5cdc3d7cb3f49892eda26dc565c2e0ffb52220f7363b  # Banned Google Region: RU
+89.35.14.41  # Banned Google Region: RU
+15f75dc39d7e472a3419308602eefa8da79d82dc561153a9bfd6c4ba4f2c0937  # Banned Google Region: RU
+184.107.106.77  # Banned Google Region: IR
+fcb3a09b5ea2a675274487bb1d7009bd5c55338207133018aea5a49233a13779  # Banned Google Region: IR
+104.16.183.101  # Banned Google Region: RU
+ac430be1b8490f4e261e2199d0c158d59d3f6a6588c13e0039d18de16cda5087  # Banned Google Region: RU
+81.177.219.8  # Banned Google Region: RU
+a358219f3eb74a17f7611d835569b0d8f89e79d6a33a7fbc7644db7d804a48d8  # Banned Google Region: RU
+82.202.181.11  # IPv6 Exit IP: 2001:41d0:701:1100::948e
+755eae85b7ee0eef6071f8afe69e7a53598328f1a2b5fd62a1cd752f3ea2827e  # IPv6 Exit IP: 2001:41d0:701:1100::948e
+104.21.209.174  # IPv6 Exit IP: 2a01:4f9:c010:b8fa::1
+97e60d45585040963802ee371dc85143fd05290d7ffd1dc4f70f43416c2cb708  # IPv6 Exit IP: 2a01:4f9:c010:b8fa::1
+132.243.65.160  # IPv6 Exit IP: 2a12:bec4:150:1b7::2
+ccaeb450d8616acf439a88ad1ffa6ce650a0fedea2e38ed4cc0860cb140c2037  # IPv6 Exit IP: 2a12:bec4:150:1b7::2
+188.114.97.228  # Rotating Exit IP: 20.169.72.169 -> 172.182.226.235
+da7fa13c82563f8e31cda809287001f1f0c67adb093ed5540ccc671233ea4a29  # Rotating Exit IP: 20.169.72.169 -> 172.182.226.235
+8.6.112.207  # Rotating Exit IP: 20.169.72.169 -> 172.182.226.235
+4141991d7e75351e5371dc71cfdc5fbef11fea02a72cca1cca2b6b1f4e681118  # Rotating Exit IP: 20.169.72.169 -> 172.182.226.235
+162.159.195.193  # Rotating Exit IP: 20.169.99.195 -> 172.182.226.235
+80062d122355e854b233cf6363498f25b7b99cdaf84c5372003db45902076146  # Rotating Exit IP: 20.169.99.195 -> 172.182.226.235
+8.34.70.185  # Rotating Exit IP: 20.99.246.102 -> 172.182.226.235
+b6d295a648ae1d7be94f5f116420115edee4f05340603949d3a6e59fb8172144  # Rotating Exit IP: 20.99.246.102 -> 172.182.226.235
+162.159.192.17  # Rotating Exit IP: 20.109.38.250 -> 172.182.226.235
+d8e839aba097eede7435744891db60ed9e153f764cc08553e6f87a6c75f00101  # Rotating Exit IP: 20.109.38.250 -> 172.182.226.235
+162.159.195.127  # Rotating Exit IP: 3.41.210.69 -> 172.182.226.235
+5a0596df747d75d880ce2bbc92da71d07ccd4f5ef581f03bb29a0cf34f1d44f5  # Rotating Exit IP: 3.41.210.69 -> 172.182.226.235
+8.6.112.88  # Rotating Exit IP: 20.169.99.195 -> 172.182.226.235
+9b229eeec6838d92c7da6d6c8cb5b4771acd73bb2887858ae28f961713fe80a8  # Rotating Exit IP: 20.169.99.195 -> 172.182.226.235
+8.6.112.66  # Rotating Exit IP: 52.173.182.166 -> 172.182.226.235
+2955fb2effbc452dcf8df05347358b2f85b70279ac556c9f70eba6b7c7d5e2ec  # Rotating Exit IP: 52.173.182.166 -> 172.182.226.235
+188.114.97.141  # Rotating Exit IP: 68.154.116.79 -> 172.182.226.235
+036f1c519cda83df1700127cb0d0081d6af06d374c055f62bc51ad0f021abbdd  # Rotating Exit IP: 68.154.116.79 -> 172.182.226.235
+8.6.112.37  # Rotating Exit IP: 172.203.214.183 -> 172.182.226.235
+5a38e71aee557e836a53cf6924367b5911dbbbeb5cbc482074379bbb8df48f21  # Rotating Exit IP: 172.203.214.183 -> 172.182.226.235
+8.6.112.14  # Rotating Exit IP: 20.109.38.250 -> 172.182.226.235
+65882f7b3a220619156b23a764f6d4ce92fd6fa74b4c1f74a8db657ee11fedae  # Rotating Exit IP: 20.109.38.250 -> 172.182.226.235
+188.114.97.44  # Rotating Exit IP: 3.41.210.69 -> 172.182.226.235
+70dbc1bdf76a50124de5798543d2c69105fc415d49659a1b244bc29ebf56b156  # Rotating Exit IP: 3.41.210.69 -> 172.182.226.235
+8.6.112.176  # Rotating Exit IP: 145.132.103.32 -> 172.182.226.235
+b9561aaeaab05ea7a0526dee2c5b48000d1ce6efa413d508c0ce64fede4d4b2c  # Rotating Exit IP: 145.132.103.32 -> 172.182.226.235
+8.6.112.12  # Rotating Exit IP: 20.109.38.250 -> 172.182.226.235
+a7f655a68a503aeca54a0fd77b2cd2a4190e071c9768c12f9951e52be4cc9421  # Rotating Exit IP: 20.109.38.250 -> 172.182.226.235
+188.114.96.77  # Rotating Exit IP: 52.173.182.166 -> 172.182.226.235
+0375f1e3a487e76b99f65fa8b8fc9b3cbe5efc52d5e704464e4dc7f870ff033b  # Rotating Exit IP: 52.173.182.166 -> 172.182.226.235
+188.114.97.140  # Rotating Exit IP: 20.109.38.250 -> 172.182.226.235
+749abecf39e31dd886316868f06ea9d84ac540daafd2919c7bc109cdfbe20361  # Rotating Exit IP: 20.109.38.250 -> 172.182.226.235
+8.6.112.152  # Rotating Exit IP: 20.169.72.169 -> 172.182.226.235
+ba45721bbc1778fe1c665e7c0f12b74b03118202d10a166caf07c17d513a1ba6  # Rotating Exit IP: 20.169.72.169 -> 172.182.226.235
+8.6.112.165  # Rotating Exit IP: 3.41.210.69 -> 172.182.226.235
+dd54eec0dd42ea118290d044fbdce26e756764d96a7a5ee57e2f17098df43baf  # Rotating Exit IP: 3.41.210.69 -> 172.182.226.235
+8.34.70.230  # Rotating Exit IP: 3.41.210.69 -> 172.182.226.235
+c9b41b9f10802a997ab427563862846d221194aaf83decd86a11ccab0e78118e  # Rotating Exit IP: 3.41.210.69 -> 172.182.226.235
+8.6.112.128  # Rotating Exit IP: 52.173.182.166 -> 172.182.226.235
+4164dd6980886032362cd8abfbada908679c96450a1e644235e5d3324c695bec  # Rotating Exit IP: 52.173.182.166 -> 172.182.226.235
+188.114.97.0  # Rotating Exit IP: 3.41.210.69 -> 172.182.226.235
+7b7d820f38f3745b7459bed4b97b5f71773e507c6e24e6bcfb76a34deaf9861b  # Rotating Exit IP: 3.41.210.69 -> 172.182.226.235
+8.6.112.64  # Rotating Exit IP: 145.132.103.32 -> 172.182.226.235
+23a207f2e709ff2d6278f22f48b7fda8c8822cfb9a7b5b425060ece3e05979c9  # Rotating Exit IP: 145.132.103.32 -> 172.182.226.235
+162.159.195.26  # Rotating Exit IP: 20.169.72.169 -> 172.182.226.235
+cbf1254169a00aa57a06075394eed9fbacba825185a47d923d4ee60e5615ebf7  # Rotating Exit IP: 20.169.72.169 -> 172.182.226.235
+152.69.200.216  # GreyNoise: Malicious Activity
+ac30c2ecbac114e19e93c768bb245fa6edf7377881e0c78840dcbcd03c2c7aaa  # GreyNoise: Malicious Activity
+40.80.94.58  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+0ebb443fff19132d8556d0ee9e1af3cdebe110d24c46fa45e29f723a38086ea3  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+168.138.205.100  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+363e71e1b91621c1b78ee60d0d3dcf1e47927e74f098f29fc9abe519762a6afe  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+8.6.112.242  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+d144745867b81538392a5140061e533598c50fb47c54c08a02d129c8e48ab416  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+179.254.92.134  # GreyNoise: Internet Scanning Noise (suspicious)
+3e5b52fafc56f6faece3fe8a8525587b6434e0d7cbc41a0043142c7b2cc1c9c8  # GreyNoise: Internet Scanning Noise (suspicious)
+155.212.188.86  # GreyNoise: Internet Scanning Noise (unknown)
+570ed4cc315f38a004e674a8dadd6af3ec6db009c2af6d2328a192177a40c3c2  # GreyNoise: Internet Scanning Noise (unknown)
+direct-turkey.gamecenter-apple.info  # GreyNoise: Internet Scanning Noise (unknown)
+13d2c96cc8bee8d217e98328d508e19f5bffe2624e9ccce05872a59d9ae0fb67  # GreyNoise: Internet Scanning Noise (unknown)
+176.108.247.141 # hygiene: entry_blocked_country:RU
+07ea0931.fi16.safetunn.shop # hygiene: blocked_exit_provider:global connectivity solutions
+8.209.249.205 # hygiene: protocol:ss
+188.225.39.33 # hygiene: unknown_exit
+80d592x.nl6.hopnode.icu # hygiene: entry_blocked_asn:AS58065
+1d26beg.fi20.hopnode.icu # hygiene: blocked_exit_provider:global connectivity solutions
