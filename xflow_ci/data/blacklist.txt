@@ -5,6 +5,7 @@
 192.255.149.219
 136.176.68.34
 fr3.starmy.store
+142.111.17.243
 
 169.40.42.168  # Banned Google Region: IR
 95619a1636baa3b149c6866dc64e9d29dbcf803b6561c721a0c54a0af176d085  # Banned Google Region: IR
