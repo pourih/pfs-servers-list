@@ -6189,3 +6189,101 @@ cdn-usa.peregrine-sub.net # hygiene: entry_blocked_country:RU
 45.133.149.212 # hygiene: entry_blocked_country:RU
 185.223.57.105 # hygiene: blocked_exit_provider:global connectivity solutions
 ledger79.illustrates.help # hygiene: ws_transport
+169.40.37.218  # Banned Google Region: RU
+2cc0e151a0adf07044ebba1f20fac46a83faa319aeeb5844dbc83f24504cb2bd  # Banned Google Region: RU
+187.55.160.245  # Banned Google Region: RU
+60772bdd3ad78c4daf6c440b8c4d1d6c329ac6271bb68246e63a432e63457d45  # Banned Google Region: RU
+45.145.40.35  # Banned Google Region: RU
+8915339c334767040f81bce4d216835d2eb3a9abceaa701b8b7c682edcf291be  # Banned Google Region: RU
+leviko-fr6835.shopingggg.ir  # Banned Google Region: IR
+0c942e6ab15cf4045bb7368db5dd97f31c806c8a69656be6b146de1d5dec55c5  # Banned Google Region: IR
+nl2.soshelper.space  # Banned Google Region: RU
+ae84fbbb1aa42d64b5dda6d1ac4401791fc03942a28d372437e9c37b174cc8e1  # Banned Google Region: RU
+54.37.136.194  # Banned Google Region: IR
+4ddb7e2eda8fc0a487254833b0082a4a8379f5a104757e6f2a2ed58ce9ff2d77  # Banned Google Region: IR
+nl3.soshelper.space  # Banned Google Region: RU
+36c4d456d2cce37ecd6bb0c181ecc95ff1e5ac4fcdbcfb20aa33a288826378fa  # Banned Google Region: RU
+45.198.0.244  # Banned Google Region: RU
+90c2d791b0769008f0e8eda0a541ddeaba0115dbadbe6efbbcda876a70c562b1  # Banned Google Region: RU
+167.17.70.66  # Banned Google Region: RU
+2fa488720a550d4e3bdc7485fb60d8182518a1a8ce200a7e4120dbcbd67af2bb  # Banned Google Region: RU
+185.14.47.138  # Banned Region: HK
+df17916aee7caf3824a3a7b061eeac5b6372ab04437fce71621699a2db8f6c4b  # Banned Region: HK
+us1.soshelper.space  # Banned Google Region: RU
+dc7311cf47c7cb6789e96dd648a9f3df59b7dcd59785749d01f808d8c8aa112a  # Banned Google Region: RU
+peaceful-lamprey.otter826.click  # Banned Region: HK
+3232a1e92f37abc0e8d8222cca28d1c7c0f0e2fd6e5f3ff2a1e5dbd28e48bba5  # Banned Region: HK
+marigold.gerqix.online  # Banned Google Region: RU
+f962d2c5275af3e8b4846b3de2d17169abbf2b06dcd0132a71480f337f2d3bac  # Banned Google Region: RU
+147.45.157.234  # Banned Google Region: RU
+e2f67e206893a9fb2a24c5641dd23deb03159808aac1fc51d679f188678431ef  # Banned Google Region: RU
+nl9.soshelper.space  # Banned Google Region: RU
+a761b79a98d4fed0e22eb061cf92f533ab5fd3262c9d81620e72de21d5d72092  # Banned Google Region: RU
+144.31.172.152  # Banned Google Region: RU
+e4da163130b1abb90ae15b6cd2e15f494baa0d8c4c78eb630fd2779e4a993970  # Banned Google Region: RU
+172.66.40.229  # Banned Google Region: IR
+c3e41567679dfef4973bb5b78b53efe3d1eb4ca5f44b7322f43d7045ae199dc0  # Banned Google Region: IR
+84.75.64.239  # Banned Google Region: RU
+8343163e996b226348ca19231e1eb0e8da6d685580be77ae6a0ca6e39cea40f2  # Banned Google Region: RU
+hk-01.xinghang.org  # Banned Region: HK
+f196189a9b42c1aeb85f215ddaf19305a89c57a3e70ad559cc4543d44127e6a8  # Banned Region: HK
+104.17.70.206  # Banned Google Region: IR
+8d071f4394b827d5b2070fbfbbc0eec9bd915966e3858b264b825fbd9074efab  # Banned Google Region: IR
+151.248.116.172  # Banned Google Region: RU
+1f18adfe2477bbee361d5cd431bc24d543d5467a3385de9e25cd4f3ccfb8b965  # Banned Google Region: RU
+de2.fusetea.ir  # Banned Google Region: RU
+add85025741fec6b1d83cd7581209fd36da568ad0690cf23ba075150f3491eba  # Banned Google Region: RU
+de3newswallet.velnux.ir  # Banned Google Region: IR
+ab6798867e6227dbb7aae9feefb4bab80a9b09155d4ef02804d76cfb3f61a6a6  # Banned Google Region: IR
+jp-telegram-khp25-viber-09773510813.premiumx.giize.com  # IPv6 Exit IP: 2600:3c18::2000:69ff:fef0:bda3
+39c6d99779336bfcc8c9aae074878e47918f0265fcfc69b87c9646b1afb3c7c1  # IPv6 Exit IP: 2600:3c18::2000:69ff:fef0:bda3
+195.123.221.36  # IPv6 Exit IP: 2a02:27ab:8000::1c09
+ec6c9a52fb5d38c67c444e4213bcfe823da1ceaefe15dcba25f69098e3f7927c  # IPv6 Exit IP: 2a02:27ab:8000::1c09
+13.140.68.94  # IPv6 Exit IP: 2407:3640:2383:2872::1
+78b74cb21bfc4c5669c58142aac6a3b0b7628702ac46baa0ae949dcd096f0ee6  # IPv6 Exit IP: 2407:3640:2383:2872::1
+194.113.106.211  # IPv6 Exit IP: 2a14:c380:65e:6170::1
+145419f56ba7cf60e74f3b5fb073d7821cc2b83151d6be7375fcd3987c530df9  # IPv6 Exit IP: 2a14:c380:65e:6170::1
+155.212.145.107  # IPv6 Exit IP: 2a10:1fc0:d::a7f0:fc24
+40cb35170d5ac3a4fa7446e173b2cb52519aa24dac890fb1791c391a78033737  # IPv6 Exit IP: 2a10:1fc0:d::a7f0:fc24
+188.114.96.193  # Rotating Exit IP: 172.212.228.232 -> 172.172.87.204
+f9901bb61d56dcbfce745bce7b0cda79bc18a68d44f77ed22315f511701f565a  # Rotating Exit IP: 172.212.228.232 -> 172.172.87.204
+8.6.112.71  # Rotating Exit IP: 172.212.228.232 -> 172.172.87.204
+ee608cd442a7be45749481b98f9c2743ed8c853ecbbed73b8dbff8c08bf47773  # Rotating Exit IP: 172.212.228.232 -> 172.172.87.204
+188.114.97.30  # Rotating Exit IP: 172.182.224.174 -> 172.172.87.204
+7b953b4152820691d88932f2b27d01c1467beaf287b1bc2f41b5106f403bd1cc  # Rotating Exit IP: 172.182.224.174 -> 172.172.87.204
+8.6.112.248  # Rotating Exit IP: 20.169.99.195 -> 172.172.87.204
+65d822810f748b3ef2456c56534b3cfa2b3e27748b57c657194ce38be505370c  # Rotating Exit IP: 20.169.99.195 -> 172.172.87.204
+8.34.70.36  # Rotating Exit IP: 20.109.38.250 -> 172.172.87.204
+40626ee35344a9081e3bbed72e3d02effab9644f1fed5b9519de2a9c3914ef3a  # Rotating Exit IP: 20.109.38.250 -> 172.172.87.204
+188.114.97.73  # Rotating Exit IP: 40.116.93.56 -> 172.172.87.204
+32f6b6e67bca90cc96f1700e435bfc2d53a4f3adbfe2e6b93e409d897d6747e1  # Rotating Exit IP: 40.116.93.56 -> 172.172.87.204
+8.6.112.31  # Rotating Exit IP: 172.212.228.232 -> 172.172.87.204
+71292cd9b0bd21e1575f4db002146896e26dbd1ce5861f3af368e29e5deb1837  # Rotating Exit IP: 172.212.228.232 -> 172.172.87.204
+104.21.76.177  # Rotating Exit IP: 104.28.218.38 -> 2a09:bac5:4e36:2705::3e3:16
+9b6036a20586c8d37231259b4974a609c4ac10b2cc4f13e1afa30de60264fcf2  # Rotating Exit IP: 104.28.218.38 -> 2a09:bac5:4e36:2705::3e3:16
+leviko-gb5714.shopingggg.ir  # GreyNoise: Internet Scanning Noise (unknown)
+dce9baa176ada940bb65e4ce0669c8287b9bfd0535b7e24429e6d69998921ab2  # GreyNoise: Internet Scanning Noise (unknown)
+leviko-nl1811.shopingggg.ir  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+a3e74dd80a30967e4e5806fec3e26ef7af1c7b9b7b97a3143aaecbbc9339da3a  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+104.19.12.94  # GreyNoise: Malicious Activity
+23e7893f9cfaa68dc17f452d902197958e0b9ef4ed3612a94c24754b4fcf22b0  # GreyNoise: Malicious Activity
+185.229.9.177  # GreyNoise: Internet Scanning Noise (unknown)
+8a016fd7c172849f4adb7cbb2cdcdf465015cfa597b95f473a134544602d1b74  # GreyNoise: Internet Scanning Noise (unknown)
+8.6.112.119  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+c3d029eea6628a14aec50a2695b2c8a8a6bc458ce2fdbc48bcb8032d9308cded  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+107.172.3.234  # GreyNoise: Internet Scanning Noise (unknown)
+b940dbde53b2e45583b3590f747bc86ebdd18ed67a154302477c3194e2c963f0  # GreyNoise: Internet Scanning Noise (unknown)
+165.231.104.218  # GreyNoise: Internet Scanning Noise (unknown)
+053f060c5d696049997405771951510844836af58f825f96be40bea2b79754e4  # GreyNoise: Internet Scanning Noise (unknown)
+jp-04.xinghang.org  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+bcc3eec4b7304269c676ff56ea198a6cb019e1e68bd120b95c5cd45f41b12726  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+jp-03.xinghang.org  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+88321358edb6650bad257726618ee18acce1253fc92198145b4892748c61f340  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+154.9.247.40  # GreyNoise: Internet Scanning Noise (unknown)
+494a3ef6d59281d9e8dff1d8d8b23724d4d27d1f16d217925262588bb55a8708  # GreyNoise: Internet Scanning Noise (unknown)
+sg-02.xinghang.org  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+3200d8728210e0203c79c6f0d9594122e7e99eafc4b94a99b686a0d98aadc41c  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc  # GreyNoise: Internet Scanning Noise (suspicious)
+890e22667b76256a8478bcc3a1353813ba80938c9ceaad13e4639c37d72a846b  # GreyNoise: Internet Scanning Noise (suspicious)
+79.182.70.220 # hygiene: blocked_exit_provider:global connectivity solutions
+37.9.4.238 # hygiene: entry_blocked_country:RU
