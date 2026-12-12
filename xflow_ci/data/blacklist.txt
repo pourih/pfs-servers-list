@@ -24,6 +24,8 @@ clash.zehh.de5.net
 b2f3fet.tr2.safetunn.shop
 104.21.28.121
 31.76.103.217
+ch2.skskks.top
+fr-gra-ovh-01.cccpbot.fuck-rkn.xyz
 
 169.40.42.168  # Banned Google Region: IR
 95619a1636baa3b149c6866dc64e9d29dbcf803b6561c721a0c54a0af176d085  # Banned Google Region: IR
