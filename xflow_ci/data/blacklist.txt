@@ -6749,3 +6749,106 @@ be54bct.nl12.hopnode.icu # hygiene: entry_blocked_country:RU
 germany.avara.fit # hygiene: entry_blocked_country:RU
 5.45.83.79 # hygiene: entry_blocked_country:RU
 43.135.22.157 # hygiene: blocked_exit_provider:tencent
+nordway.superbuba.top  # Banned Google Region: RU
+760f8e412ef2efecfa102cbf05c6916581f646b3ef61f9c929463c7d4b378641  # Banned Google Region: RU
+109.122.196.156  # Banned Google Region: RU
+01618f963010e4bb15b86d188f2e7c29cffa12493d22b4063dd0e2d7806b9473  # Banned Google Region: RU
+dge18rgqbpg.country-39.de-nfast.com  # Banned Google Region: RU
+39f699b6bfe4d45dbc6fa2e24e1574b6d41debc5b9c5bd2f3f685b8e6790a699  # Banned Google Region: RU
+196.198.111.213  # Banned Google Region: RU
+fd675c627c1f62417d023c6b2779046729aebe5644e2d4fc0bd163c15a0dc645  # Banned Google Region: RU
+nl4.nfnpx.online  # Banned Google Region: RU
+53b0b538aae4e5ab21d04d218fc568417f17a35a4f29e06ce2ea6737e37f51dc  # Banned Google Region: RU
+kl20.x5specially.online  # Banned Google Region: RU
+02a65fd50c802536d0929043bbaa13ef0877dca4fecbbdde1c7b1b97660442da  # Banned Google Region: RU
+45.198.0.190  # Banned Google Region: RU
+ff6d9cecb618e049860fd5f3f9a9b299990bb984085cf6435cf6d486d0f35aac  # Banned Google Region: RU
+45.151.30.250  # Banned Region: RU
+8df25aaa7cab49b6193806fff28d8e7c2a236a2543e5468a465011105a3f527a  # Banned Region: RU
+196.240.5.28  # Banned Google Region: RU
+5bc841601c78d46b0a7ea935abaaa20f784912ff2000419572af89ad80b39c40  # Banned Google Region: RU
+78.159.240.11  # Banned Region: RU
+0e9c6ce554269ab8d760c39861627cd2a11db676df52a661508b9a404f7084e6  # Banned Region: RU
+176.109.108.223  # Banned Region: RU
+cafe232ecf737d6d4e21232789914395be874d2a12b64910b9a7c9290b748c96  # Banned Region: RU
+95.85.241.0  # Banned Google Region: RU
+27811f0adf057de68d8c3fac54ace932b638d2264df15d08728a350539fb61ab  # Banned Google Region: RU
+us2.x8lab.org  # Banned Google Region: RU
+7845a9d0b7b2e399f68107f8390f230c5906cf91057e1abbac9d566372c678cb  # Banned Google Region: RU
+de132.tcpnet.fun  # Banned Google Region: RU
+e602ad232d0889ed23443a5fc4eacaf04135be6e77a496717c2ad005f2982fa8  # Banned Google Region: RU
+104.171.137.183  # Banned Google Region: RU
+108cbb43780c7eb1018691a110c37d54fe80ab659a9e2af6128329aa6f8cba89  # Banned Google Region: RU
+136.234.179.121  # Banned Google Region: RU
+ef2ff489f70697047b9bfb180f2a5ff0b11d4800d980de2bffa9c2035ddb8119  # Banned Google Region: RU
+thunder.676767676767.ru  # Banned Google Region: RU
+a8c32c7c1179b23faa7c8a1a38a36404503668080b7fe5d5b7fda600a62ae582  # Banned Google Region: RU
+188.225.62.76  # Banned Google Region: RU
+69299a1efb1b4bea7273138b75efa2a65f4f8b46c6348ea3b94c4d09d1d29d32  # Banned Google Region: RU
+195.58.55.229  # Banned Google Region: RU
+b6f6cc530fc1a4a868067ec09705dd0cf8ba1f41ed7d50caacbd8138af52faad  # Banned Google Region: RU
+162.35.101.177  # Banned Google Region: RU
+d611ec0da1e15d0c07a49ce544c6bdfbfff07efa25a052f903aa079df3df161f  # Banned Google Region: RU
+kudame.hagrid-connected.com  # Banned Google Region: RU
+fb1005b488221aa05649c2793b3f3c038a3dae69ca1d24f29ad520a8375cd2d1  # Banned Google Region: RU
+ir2.raexa.ir  # Banned Google Region: IR
+fd5218e86e75e9d12d6e6eab95ea8a3683fe2a0544fbe01664f51c4a28f0ed31  # Banned Google Region: IR
+136.148.86.170  # Banned Google Region: RU
+b399f54d52f2d537fa3accc23e37e898f1720c666dcb2dbd01a339a93e63e4f1  # Banned Google Region: RU
+khavarivpn.ahbpanel.ir  # IPv6 Exit IP: 2a14:7581:9f00:3a0::1
+7976353583de4b37c5bb76bb7292d24c76d534f4e33db45ea4dd46840db497e7  # IPv6 Exit IP: 2a14:7581:9f00:3a0::1
+sabzipolo.jafarghasemivip.ir  # IPv6 Exit IP: 2a01:4f8:1c1b:172c::1
+b5d4437f1fed710772f0a08b03b83a03f400f814f3f6ec2b9650cec5e1ba7865  # IPv6 Exit IP: 2a01:4f8:1c1b:172c::1
+162.159.195.68  # Rotating Exit IP: 172.203.245.131 -> 3.41.210.69
+ffaa32ecd304bab9e16ccc6a37a514870d2c45c8d9ded5b93effe0542d11f345  # Rotating Exit IP: 172.203.245.131 -> 3.41.210.69
+188.114.97.110  # Rotating Exit IP: 20.65.253.196 -> 3.41.210.69
+1e9fdbc7dbb5722692c5940bae5d36f2b27308bdeb5f56062af27dfd9b7f84f2  # Rotating Exit IP: 20.65.253.196 -> 3.41.210.69
+8.34.70.78  # Rotating Exit IP: 172.208.100.121 -> 3.41.210.69
+0820f3b64b063dece5f86cf7d3e3cd9503c89fa095dbef745579a951051ee42c  # Rotating Exit IP: 172.208.100.121 -> 3.41.210.69
+8.6.112.34  # Rotating Exit IP: 172.182.224.174 -> 3.41.210.69
+f9b93444ddc8d568886ce00024179ba18f51ff12dcaff289150f630d823c49b5  # Rotating Exit IP: 172.182.224.174 -> 3.41.210.69
+8.6.112.123  # Rotating Exit IP: 134.33.84.110 -> 3.41.210.69
+8db65e84727a3ea0d4c0fdfd9d1fd76d2d01a6ff78e6444117e2f55889b08123  # Rotating Exit IP: 134.33.84.110 -> 3.41.210.69
+188.114.96.166  # Rotating Exit IP: 20.65.253.196 -> 3.41.210.69
+60f8877cbc093286a5697990c457a6c26cfad8793545740063ae4e5a2856a00b  # Rotating Exit IP: 20.65.253.196 -> 3.41.210.69
+162.159.195.39  # Rotating Exit IP: 40.116.93.56 -> 3.41.210.69
+61631035cc18070f084cab750253df374b2be98ed6144efeaaf1c59be6346ee0  # Rotating Exit IP: 40.116.93.56 -> 3.41.210.69
+188.114.97.239  # Rotating Exit IP: 172.212.228.232 -> 3.41.210.69
+678e82baa0e8e1e65fd59f1be1d655bae880e18d73b45d1cce5f254d274e5b96  # Rotating Exit IP: 172.212.228.232 -> 3.41.210.69
+188.114.96.83  # Rotating Exit IP: 172.208.100.121 -> 3.41.210.69
+2a40a0e3e0e355440cbaefb329ab4ba712ba5712600e3c03736a6e6b4425c4fc  # Rotating Exit IP: 172.208.100.121 -> 3.41.210.69
+8.6.112.237  # Rotating Exit IP: 52.173.182.166 -> 3.41.210.69
+35716c95f7ccdf325dc31e8349b4c9eaf64eeb99bff7d88de8ad34e81fb22f32  # Rotating Exit IP: 52.173.182.166 -> 3.41.210.69
+188.114.97.100  # Rotating Exit IP: 172.182.224.174 -> 3.41.210.69
+25bdcaeecb89649d6fe6697d26946f86ea33b8f52603983194b1dc30c5e55cd0  # Rotating Exit IP: 172.182.224.174 -> 3.41.210.69
+188.114.96.146  # Rotating Exit IP: 20.65.253.196 -> 3.41.210.69
+c5777016d21ffa318d6bb5a0f77ae2fe728b1b905845163a53a22f7e7d8a1270  # Rotating Exit IP: 20.65.253.196 -> 3.41.210.69
+tajomk.co.uk  # Rotating Exit IP: 64.49.15.180 -> 143.246.136.22
+bc70580e8733f8bac4bb16f98a5fffd49bd1cb7802dd40faeda8d633de465653  # Rotating Exit IP: 64.49.15.180 -> 143.246.136.22
+104.16.117.43  # IPv6 Exit IP: 2a01:4f8:c010:24b7::1
+c318345e881ffc16448ebb2d0ff210e824767207da1c0ebe210850fe9b063368  # IPv6 Exit IP: 2a01:4f8:c010:24b7::1
+172.67.118.45  # IPv6 Exit IP: 2a01:4f8:c010:24b7::1
+dfac1557bc0a8c8da3cc28db6c7d665c322fbd20e29c69c804d5aa51fb6eb61e  # IPv6 Exit IP: 2a01:4f8:c010:24b7::1
+leviko-ch3479.shopingggg.ir  # GreyNoise: Internet Scanning Noise (suspicious)
+00cee70d4a1d9d67c7529bcd67919962ce2dd66a8704ddc3a04c885d26c9ea4c  # GreyNoise: Internet Scanning Noise (suspicious)
+8.34.70.30  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+781c93340f279c72c5f30dc2c8858b3893eb00fa7fb8733057be6bfe64ae1b4d  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+46.4.48.43  # GreyNoise: Internet Scanning Noise (unknown)
+b746b4ea25dfd3cbde5a4320bed56f45b9fd1ca4945bf9b6817d74cbc41d1da0  # GreyNoise: Internet Scanning Noise (unknown)
+leviko-us1465.shopingggg.ir  # GreyNoise: Malicious Activity
+72625930ebc745a6d95a32fd35fbbffbe4e3909998e737530c25316ddb030271  # GreyNoise: Malicious Activity
+logical-kodiak.otter826.click  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+6cc9aff72c6b0d27bede6ec7308a2444441eca537076de337724f84ea582b92f  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+inviting-serval.otter826.click  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+64e8117608d8a8d82a9e58a3f2d1c66dc62f5d734a5b9210a2d5d0e0dca9ec9f  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+glad-mallard.otter826.click  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+ff4b6f3202dc8f5199e53cb2cc564c0963013e5353970b8a445b7a3ec94c9a73  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+ntl.vmagnum.win  # GreyNoise: Internet Scanning Noise (unknown)
+564d0638b425eab8d3bba6dc4bd161bbd91671d6505a67905a80995da6f723c9  # GreyNoise: Internet Scanning Noise (unknown)
+172.67.217.240  # GreyNoise: Malicious Activity
+ce4e558af65d212adc502e3e15a64845f179081b563e9f4c76e8ec9b826a23a6  # GreyNoise: Malicious Activity
+45.88.163.24 # hygiene: blocked_exit_provider:aeza
+83.147.19.242 # hygiene: protocol:vmess
+ridge79.nookandladle.xyz # hygiene: ws_transport
+dr.lezzatflow.ir # hygiene: denylisted_tld:.ir
+46.254.19.39 # hygiene: entry_blocked_asn:AS210079
