@@ -6855,3 +6855,37 @@ ce4e558af65d212adc502e3e15a64845f179081b563e9f4c76e8ec9b826a23a6  # GreyNoise: M
 ridge79.nookandladle.xyz # hygiene: ws_transport
 dr.lezzatflow.ir # hygiene: denylisted_tld:.ir
 46.254.19.39 # hygiene: entry_blocked_asn:AS210079
+82.24.142.18  # Banned Google Region: IR
+ce7b504bd1f35e11e081c184036e0fcc289e8439103ff0b8a3c91025f16520e6  # Banned Google Region: IR
+153.56.230.6  # Banned Google Region: RU
+e16c6593ee39b73e71b380eb388c4e6740bbaf185dd179587db6cb04b5a4b469  # Banned Google Region: RU
+217.69.174.175  # Banned Google Region: RU
+af36b28179c63928bbd8fbf4bacc9efacdd359961a5529dea619a601a70ebedc  # Banned Google Region: RU
+196.240.181.22  # Banned Google Region: RU
+708397cebad9c53f62a4e845fe5d5c467122fadd9e295231d7117816f1235867  # Banned Google Region: RU
+95.85.241.141  # Banned Google Region: RU
+0f5bec2d7831ba148ad0f2e67037ae07f5d1a34eeb28ffee3637ea99e9313bcf  # Banned Google Region: RU
+8.6.112.107  # Rotating Exit IP: 134.33.84.110 -> 20.64.175.27
+a0321992198676db6b6470cf28e3575eb79c820b899ee2e43fa876d68a43c927  # Rotating Exit IP: 134.33.84.110 -> 20.64.175.27
+8.34.70.156  # Rotating Exit IP: 3.41.210.69 -> 20.64.175.27
+5a9bbd5abc1aa6f1771a92218755a35bb69beab3df2de789fdc34691484434c8  # Rotating Exit IP: 3.41.210.69 -> 20.64.175.27
+8.34.70.127  # Rotating Exit IP: 3.41.210.69 -> 20.64.175.27
+a160a369431147ed2188fcb6b527bd2337fcfd90328576ca3891e6cdeb51a458  # Rotating Exit IP: 3.41.210.69 -> 20.64.175.27
+8.6.112.166  # Rotating Exit IP: 134.138.60.228 -> 20.64.175.27
+d694ccb8257ae5a1e6947199759eaf4a3aa84333760a0ded8e638767f2d97d6a  # Rotating Exit IP: 134.138.60.228 -> 20.64.175.27
+188.114.97.97  # Rotating Exit IP: 20.65.253.196 -> 20.64.175.27
+bb753982079d24316d702116554d0d0ce27b79cc94581163cbec6e5412d517ac  # Rotating Exit IP: 20.65.253.196 -> 20.64.175.27
+8.34.70.177  # Rotating Exit IP: 20.65.253.196 -> 20.64.175.27
+5f1489ecb52e8296a75aac4771bf058acd01f86dc844f6423e3a2dd22f7a2e89  # Rotating Exit IP: 20.65.253.196 -> 20.64.175.27
+188.114.97.84  # Rotating Exit IP: 20.65.253.196 -> 20.64.175.27
+495632d1419a15df487770f79e4eaf79fe101ba357d0794b6e7d828462af2a6e  # Rotating Exit IP: 20.65.253.196 -> 20.64.175.27
+8.6.112.197  # Rotating Exit IP: 40.116.93.56 -> 20.64.175.27
+e4823997adc11d7af76bdd0aa591ec09833f907a8f03a61ab37646dfa7d2258e  # Rotating Exit IP: 40.116.93.56 -> 20.64.175.27
+162.159.195.213  # Rotating Exit IP: 134.138.60.228 -> 20.64.175.27
+a9db04ddedf0d5c25251b9cbc237aca5c1fdc213f10f7ea47bce9decb1556c89  # Rotating Exit IP: 134.138.60.228 -> 20.64.175.27
+104.27.46.35  # GreyNoise: Malicious Activity
+348167694e73148318f54dcbc25d210d1819500ac59e296129e8a994da21e66a  # GreyNoise: Malicious Activity
+188.114.97.78  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+57650d034e8fab664ffe18cf52a667f277ef5b591ff37a67e1f1c96da34797cc  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+92.243.66.100 # hygiene: unknown_exit
+2xhggtut.edgecdn.pro # hygiene: unknown_exit
