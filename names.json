@@ -80,7 +80,7 @@
   "name": "Echo-Romeo-M10-D18"
  },
  "103.115.109.49|443": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Echo-Lima-M10-D30"
  },
  "103.115.17.123|8388": {
@@ -146,6 +146,10 @@
  "103.172.116.201|443": {
   "last_seen": "2026-11-13",
   "name": "Charlie-Zulu-M11-D12"
+ },
+ "103.18.230.167|42000": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Tango-M12-D12"
  },
  "103.184.113.190|62000": {
   "last_seen": "2026-12-07",
@@ -220,7 +224,7 @@
   "name": "Foxtrot-M12-D10"
  },
  "104.16.0.1|2052": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Kilo-M11-D03"
  },
  "104.16.0.1|2083": {
@@ -811,6 +815,10 @@
   "last_seen": "2026-11-15",
   "name": "Bravo-Lima-M11-D11"
  },
+ "104.223.109.230|35001": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Zulu-M12-D12"
+ },
  "104.238.140.45|11051": {
   "last_seen": "2026-11-26",
   "name": "Bravo-Papa-M11-D16"
@@ -846,6 +854,10 @@
  "104.24.68.75|2053": {
   "last_seen": "2026-11-13",
   "name": "Victor-M11-D12"
+ },
+ "104.24.9.103|2083": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Oscar-M12-D12"
  },
  "104.25.0.1|2052": {
   "last_seen": "2026-12-12",
@@ -1008,12 +1020,16 @@
   "name": "Alpha-Lima-M11-D19"
  },
  "107.172.18.132|52080": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Bravo-M12-D10"
  },
  "107.172.219.230|2096": {
   "last_seen": "2026-11-15",
   "name": "Delta-Oscar-M11-D07"
+ },
+ "107.172.3.234|8443": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Echo-M12-D12"
  },
  "107.181.112.130|18443": {
   "last_seen": "2026-11-13",
@@ -1080,7 +1096,7 @@
   "name": "Juliett-Golf-M11-D30"
  },
  "108.181.124.226|443": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Victor-M12-D02"
  },
  "108.181.133.138|443": {
@@ -1098,6 +1114,10 @@
  "108.181.88.2|443": {
   "last_seen": "2026-12-06",
   "name": "Alpha-Zulu-M11-D29"
+ },
+ "108.181.9.202|443": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Xray-M12-D12"
  },
  "108.61.119.63|18580": {
   "last_seen": "2026-11-12",
@@ -1227,6 +1247,10 @@
   "last_seen": "2026-11-22",
   "name": "Alpha-November-M11-D22"
  },
+ "116.206.93.33|443": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Golf-M12-D12"
+ },
  "119.46.51.45|37515": {
   "last_seen": "2026-11-30",
   "name": "Delta-Zulu-M11-D03"
@@ -1268,7 +1292,7 @@
   "name": "Alpha-M10-D22"
  },
  "128.1.186.132|8080": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Delta-Quebec-M11-D29"
  },
  "128.1.186.73|8080": {
@@ -1304,7 +1328,7 @@
   "name": "Bravo-Charlie-M12-D05"
  },
  "128.254.186.222|13337": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Golf-M12-D02"
  },
  "128.254.186.38|13337": {
@@ -1611,6 +1635,10 @@
   "last_seen": "2026-11-26",
   "name": "Alpha-Zulu-M11-D25"
  },
+ "13.227.65.33|80": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Alpha-M12-D12"
+ },
  "13.227.65.57|80": {
   "last_seen": "2026-12-12",
   "name": "Oscar-M12-D12"
@@ -1708,7 +1736,7 @@
   "name": "Alpha-November-M11-D12"
  },
  "132.145.80.230|80": {
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-12",
   "name": "November-M10-D19"
  },
  "132.226.226.189|50160": {
@@ -1964,7 +1992,7 @@
   "name": "Charlie-Mike-M10-D30"
  },
  "138.197.141.58|8080": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Echo-Yankee-M10-D30"
  },
  "138.197.89.234|28960": {
@@ -2056,7 +2084,7 @@
   "name": "Echo-Bravo-M10-D30"
  },
  "140.238.213.114|50160": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "India-Victor-M10-D30"
  },
  "140.238.55.215|46935": {
@@ -2156,7 +2184,7 @@
   "name": "Echo-Xray-M10-D31"
  },
  "142.202.48.87|1270": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Golf-Foxtrot-M11-D07"
  },
  "142.202.51.22|19999": {
@@ -2164,7 +2192,7 @@
   "name": "Delta-Alpha-M11-D06"
  },
  "142.202.51.42|1270": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Delta-Romeo-M11-D29"
  },
  "142.249.63.51|443": {
@@ -2190,6 +2218,10 @@
  "143.246.195.46|443": {
   "last_seen": "2026-11-18",
   "name": "Alpha-Sierra-M11-D18"
+ },
+ "143.246.202.102|8010": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Quebec-M12-D12"
  },
  "143.246.41.199|443": {
   "last_seen": "2026-11-20",
@@ -2235,6 +2267,10 @@
   "last_seen": "2026-11-30",
   "name": "Bravo-Mike-M11-D30"
  },
+ "144.225.47.8|42000": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Romeo-M12-D12"
+ },
  "144.24.224.112|61312": {
   "last_seen": "2026-11-20",
   "name": "Charlie-India-M11-D20"
@@ -2274,6 +2310,10 @@
  "144.31.130.96|443": {
   "last_seen": "2026-12-11",
   "name": "Alpha-Charlie-M12-D08"
+ },
+ "144.31.131.14|443": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Romeo-M12-D12"
  },
  "144.31.140.125|8443": {
   "last_seen": "2026-11-15",
@@ -2464,7 +2504,7 @@
   "name": "Kilo-Charlie-M10-D30"
  },
  "146.70.46.199|8080": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Oscar-M11-D30"
  },
  "146.70.46.214|8080": {
@@ -2476,7 +2516,7 @@
   "name": "Charlie-Whiskey-M11-D29"
  },
  "146.70.61.37|8080": {
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-12",
   "name": "Foxtrot-Alpha-M10-D30"
  },
  "146.70.82.42|995": {
@@ -2724,7 +2764,7 @@
   "name": "Foxtrot-Echo-M10-D30"
  },
  "149.88.23.207|18000": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Sierra-M10-D25"
  },
  "15.156.199.163|80": {
@@ -2740,7 +2780,7 @@
   "name": "Foxtrot-Bravo-M10-D20"
  },
  "15.204.246.107|8888": {
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Romeo-M11-D29"
  },
  "15.204.246.108|8881": {
@@ -2764,7 +2804,7 @@
   "name": "Echo-Zulu-M10-D20"
  },
  "15.204.247.244|443": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Foxtrot-M10-D26"
  },
  "15.204.247.244|4444": {
@@ -2948,7 +2988,7 @@
   "name": "Bravo-Sierra-M10-D21"
  },
  "151.115.101.137|443": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Uniform-M12-D09"
  },
  "151.241.173.112|443": {
@@ -3008,7 +3048,7 @@
   "name": "Alpha-Kilo-M10-D19"
  },
  "152.228.162.19|80": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Zulu-M10-D24"
  },
  "152.234.239.170|9467": {
@@ -3032,7 +3072,7 @@
   "name": "Bravo-Uniform-M11-D21"
  },
  "152.53.182.222|8443": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Juliett-Uniform-M11-D30"
  },
  "152.67.200.82|50160": {
@@ -3074,6 +3114,10 @@
  "152.70.58.201|443": {
   "last_seen": "2026-12-12",
   "name": "Delta-Golf-M10-D30"
+ },
+ "153.52.85.142|8443": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Oscar-M12-D12"
  },
  "153.52.85.198|443": {
   "last_seen": "2026-12-09",
@@ -3184,7 +3228,7 @@
   "name": "Golf-Alpha-M11-D07"
  },
  "154.9.249.77|20244": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Echo-M12-D10"
  },
  "154.9.30.73|5999": {
@@ -3612,7 +3656,7 @@
   "name": "Bravo-November-M11-D12"
  },
  "162.251.60.97|1270": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Foxtrot-Yankee-M11-D07"
  },
  "162.251.61.46|1270": {
@@ -3628,7 +3672,7 @@
   "name": "Charlie-Victor-M11-D06"
  },
  "162.251.62.35|1270": {
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-12-12",
   "name": "Foxtrot-Xray-M11-D07"
  },
  "162.251.62.42|1270": {
@@ -3660,7 +3704,7 @@
   "name": "November-M12-D07"
  },
  "163.128.98.245|443": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Bravo-M12-D09"
  },
  "163.172.117.163|36699": {
@@ -3672,7 +3716,7 @@
   "name": "November-Papa-M10-D30"
  },
  "163.172.214.188|80": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Juliett-M10-D28"
  },
  "163.192.14.135|50160": {
@@ -4227,6 +4271,10 @@
   "last_seen": "2026-11-12",
   "name": "Bravo-Golf-M10-D29"
  },
+ "171.22.183.158|42848": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Zulu-M12-D12"
+ },
  "171.22.183.167|443": {
   "last_seen": "2026-11-29",
   "name": "Charlie-Kilo-M11-D28"
@@ -4276,7 +4324,7 @@
   "name": "Kilo-Alpha-M11-D30"
  },
  "172.111.36.253|1270": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Foxtrot-Quebec-M11-D07"
  },
  "172.111.38.246|1270": {
@@ -4350,6 +4398,10 @@
  "172.236.252.162|443": {
   "last_seen": "2026-12-09",
   "name": "Alpha-M12-D09"
+ },
+ "172.237.73.233|1081": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Juliett-M12-D12"
  },
  "172.237.88.103|443": {
   "last_seen": "2026-11-12",
@@ -4804,7 +4856,7 @@
   "name": "Bravo-Alpha-M11-D13"
  },
  "172.87.24.53|8443": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Golf-M11-D30"
  },
  "172.93.122.11|8443": {
@@ -5327,6 +5379,10 @@
   "last_seen": "2026-12-12",
   "name": "Alpha-Yankee-M12-D04"
  },
+ "185.135.86.175|9017": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Delta-M12-D12"
+ },
  "185.135.86.175|9033": {
   "last_seen": "2026-12-10",
   "name": "Victor-M12-D10"
@@ -5344,15 +5400,15 @@
   "name": "Delta-Oscar-M11-D30"
  },
  "185.135.86.175|9082": {
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-12",
   "name": "Echo-Bravo-M11-D29"
  },
  "185.135.86.175|9086": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Echo-Hotel-M11-D29"
  },
  "185.135.86.175|9094": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "name": "Delta-Bravo-M11-D30"
  },
  "185.137.233.57|443": {
@@ -5416,7 +5472,7 @@
   "name": "Bravo-Kilo-M12-D07"
  },
  "185.176.204.18|19999": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Alpha-M10-D20"
  },
  "185.176.206.9|19999": {
@@ -5823,6 +5879,10 @@
   "last_seen": "2026-11-12",
   "name": "Alpha-Papa-M11-D10"
  },
+ "188.132.174.106|443": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Mike-M12-D12"
+ },
  "188.132.174.237|44309": {
   "last_seen": "2026-12-07",
   "name": "Mike-M12-D05"
@@ -6011,6 +6071,10 @@
   "last_seen": "2026-12-10",
   "name": "Alpha-Foxtrot-M11-D18"
  },
+ "193.106.222.179|1080": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Yankee-M12-D12"
+ },
  "193.108.116.98|19999": {
   "last_seen": "2026-12-10",
   "name": "Bravo-Uniform-M11-D06"
@@ -6104,7 +6168,7 @@
   "name": "Charlie-Charlie-M10-D20"
  },
  "193.151.163.18|19999": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Charlie-India-M10-D20"
  },
  "193.163.203.170|443": {
@@ -6148,7 +6212,7 @@
   "name": "Bravo-Delta-M11-D16"
  },
  "193.29.139.132|8080": {
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-12",
   "name": "Whiskey-M10-D19"
  },
  "193.29.139.147|8080": {
@@ -6323,6 +6387,10 @@
   "last_seen": "2026-12-09",
   "name": "Whiskey-M12-D07"
  },
+ "194.87.23.13|8388": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Papa-M12-D12"
+ },
  "194.87.233.93|46190": {
   "last_seen": "2026-11-27",
   "name": "Echo-Oscar-M11-D08"
@@ -6460,7 +6528,7 @@
   "name": "Charlie-M11-D22"
  },
  "195.211.98.43|443": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Foxtrot-Whiskey-M10-D23"
  },
  "195.216.168.101|9543": {
@@ -6484,11 +6552,11 @@
   "name": "Charlie-Quebec-M11-D29"
  },
  "195.238.126.20|9008": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Yankee-M11-D29"
  },
  "195.238.126.20|9011": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Kilo-M11-D29"
  },
  "195.238.126.20|9012": {
@@ -6500,11 +6568,11 @@
   "name": "Bravo-Golf-M11-D30"
  },
  "195.238.126.20|9068": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Delta-M11-D30"
  },
  "195.238.126.20|9078": {
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Victor-M11-D30"
  },
  "195.238.126.20|9086": {
@@ -6602,6 +6670,10 @@
  "196.199.122.2|443": {
   "last_seen": "2026-11-30",
   "name": "Charlie-Alpha-M11-D12"
+ },
+ "196.240.181.22|443": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Yankee-M12-D12"
  },
  "196.240.5.22|443": {
   "last_seen": "2026-12-06",
@@ -6702,6 +6774,10 @@
  "198.244.202.215|19999": {
   "last_seen": "2026-12-12",
   "name": "Delta-Oscar-M11-D03"
+ },
+ "198.247.124.187|23456": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Golf-M12-D12"
  },
  "198.247.127.131|443": {
   "last_seen": "2026-11-20",
@@ -6878,6 +6954,10 @@
  "2.31.216.133|2083": {
   "last_seen": "2026-12-12",
   "name": "Charlie-M12-D11"
+ },
+ "2.31.216.133|8080": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Sierra-M12-D12"
  },
  "2.56.125.209|80": {
   "last_seen": "2026-11-23",
@@ -7152,7 +7232,7 @@
   "name": "Echo-Juliett-M10-D30"
  },
  "202.155.99.212|62000": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Oscar-M12-D05"
  },
  "202.155.99.222|62000": {
@@ -7528,7 +7608,7 @@
   "name": "Bravo-Papa-M11-D29"
  },
  "213.183.63.60|9066": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Delta-Oscar-M11-D29"
  },
  "213.183.63.60|9085": {
@@ -7668,7 +7748,7 @@
   "name": "Charlie-M12-D09"
  },
  "216.172.144.199|40643": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Delta-Echo-M11-D12"
  },
  "216.219.92.98|443": {
@@ -7676,7 +7756,7 @@
   "name": "Bravo-M12-D03"
  },
  "216.227.161.95|7443": {
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Charlie-M11-D12"
  },
  "216.238.104.154|443": {
@@ -7716,7 +7796,7 @@
   "name": "Quebec-M11-D30"
  },
  "217.30.10.44|9041": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Delta-Oscar-M12-D05"
  },
  "217.30.10.44|9042": {
@@ -7728,7 +7808,7 @@
   "name": "Charlie-Whiskey-M11-D30"
  },
  "217.30.10.44|9062": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "name": "Delta-Yankee-M11-D29"
  },
  "217.30.10.44|9063": {
@@ -7740,7 +7820,7 @@
   "name": "Bravo-Uniform-M11-D30"
  },
  "217.30.10.44|9076": {
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-12",
   "name": "Hotel-Quebec-M11-D30"
  },
  "217.30.10.44|9095": {
@@ -7827,6 +7907,10 @@
   "last_seen": "2026-12-12",
   "name": "Delta-M12-D11"
  },
+ "23.175.24.78|443": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Hotel-M12-D12"
+ },
  "23.175.24.80|443": {
   "last_seen": "2026-12-11",
   "name": "Alpha-Tango-M12-D09"
@@ -7864,7 +7948,7 @@
   "name": "India-M11-D10"
  },
  "23.251.121.242|8080": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Echo-Xray-M10-D30"
  },
  "23.27.11.86|443": {
@@ -8071,6 +8155,10 @@
   "last_seen": "2026-11-12",
   "name": "Echo-Quebec-M11-D11"
  },
+ "3.252.125.160|443": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Quebec-M12-D12"
+ },
  "3.252.166.204|443": {
   "last_seen": "2026-12-07",
   "name": "Charlie-Mike-M12-D06"
@@ -8150,6 +8238,10 @@
  "3.8.236.216|443": {
   "last_seen": "2026-11-19",
   "name": "Alpha-Bravo-M11-D19"
+ },
+ "3.9.165.54|443": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-India-M12-D12"
  },
  "3.96.205.233|80": {
   "last_seen": "2026-11-12",
@@ -8391,6 +8483,10 @@
   "last_seen": "2026-12-04",
   "name": "Alpha-Charlie-M12-D04"
  },
+ "34.240.190.51|443": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Charlie-M12-D12"
+ },
  "34.240.234.237|443": {
   "last_seen": "2026-12-06",
   "name": "Alpha-Echo-M12-D06"
@@ -8596,7 +8692,7 @@
   "name": "Alpha-Bravo-M12-D05"
  },
  "38.121.43.108|52014": {
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-12",
   "name": "Alpha-M12-D04"
  },
  "38.121.43.18|19999": {
@@ -8612,7 +8708,7 @@
   "name": "Charlie-Golf-M11-D06"
  },
  "38.125.120.177|443": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-M12-D07"
  },
  "38.128.66.212|1270": {
@@ -8632,7 +8728,7 @@
   "name": "Delta-Bravo-M11-D06"
  },
  "38.128.66.32|52014": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-M12-D01"
  },
  "38.143.66.142|1270": {
@@ -8672,7 +8768,7 @@
   "name": "Juliett-Tango-M11-D30"
  },
  "38.22.17.214|19999": {
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-12",
   "name": "Delta-Uniform-M11-D06"
  },
  "38.22.17.219|19999": {
@@ -8684,7 +8780,7 @@
   "name": "Charlie-India-M11-D08"
  },
  "38.22.17.64|1270": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Hotel-M11-D08"
  },
  "38.22.17.89|1270": {
@@ -8724,7 +8820,7 @@
   "name": "Zulu-M12-D02"
  },
  "38.64.138.135|1270": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Echo-M12-D05"
  },
  "38.64.138.135|19999": {
@@ -8756,7 +8852,7 @@
   "name": "Charlie-Foxtrot-M11-D08"
  },
  "38.91.100.39|19999": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Zulu-M11-D06"
  },
  "38.91.100.69|1270": {
@@ -8764,7 +8860,7 @@
   "name": "Charlie-Echo-M11-D08"
  },
  "38.91.101.135|52014": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "name": "Victor-M12-D05"
  },
  "38.91.101.196|52014": {
@@ -9099,6 +9195,10 @@
   "last_seen": "2026-11-22",
   "name": "Yankee-M11-D20"
  },
+ "45.137.203.227|443": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Bravo-M12-D12"
+ },
  "45.138.100.248|10443": {
   "last_seen": "2026-12-08",
   "name": "India-Echo-M10-D18"
@@ -9174,6 +9274,10 @@
  "45.15.162.220|443": {
   "last_seen": "2026-12-07",
   "name": "Charlie-Foxtrot-M12-D07"
+ },
+ "45.15.165.61|443": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Foxtrot-M12-D12"
  },
  "45.15.179.54|443": {
   "last_seen": "2026-12-10",
@@ -9400,7 +9504,7 @@
   "name": "Golf-India-M10-D27"
  },
  "45.90.59.15|443": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Golf-Oscar-M10-D23"
  },
  "45.90.99.86|443": {
@@ -9628,7 +9732,7 @@
   "name": "Bravo-Victor-M11-D15"
  },
  "47.245.32.129|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Golf-M12-D09"
  },
  "47.245.40.193|5555": {
@@ -9636,7 +9740,7 @@
   "name": "Bravo-Hotel-M11-D27"
  },
  "47.245.42.226|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Charlie-M11-D27"
  },
  "47.245.54.15|5555": {
@@ -9664,7 +9768,7 @@
   "name": "Charlie-M12-D08"
  },
  "47.251.108.158|443": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "India-India-M10-D30"
  },
  "47.251.166.203|1080": {
@@ -9736,7 +9840,7 @@
   "name": "Victor-M12-D03"
  },
  "47.74.0.207|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Bravo-M11-D27"
  },
  "47.74.17.125|5555": {
@@ -9756,7 +9860,7 @@
   "name": "Hotel-M12-D10"
  },
  "47.74.40.243|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Charlie-M11-D29"
  },
  "47.74.40.77|5555": {
@@ -9768,7 +9872,7 @@
   "name": "Echo-Xray-M11-D30"
  },
  "47.74.49.154|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Lima-M11-D29"
  },
  "47.74.9.21|5555": {
@@ -9836,7 +9940,7 @@
   "name": "Delta-Echo-M11-D10"
  },
  "47.91.15.111|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Tango-M12-D04"
  },
  "47.91.15.175|5555": {
@@ -10088,7 +10192,7 @@
   "name": "Delta-Foxtrot-M11-D30"
  },
  "5.188.181.201|9003": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Juliett-M11-D30"
  },
  "5.188.181.201|9005": {
@@ -10096,7 +10200,7 @@
   "name": "Juliett-Mike-M11-D30"
  },
  "5.188.181.201|9011": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Delta-Mike-M11-D29"
  },
  "5.188.181.201|9014": {
@@ -10112,7 +10216,7 @@
   "name": "Juliett-Oscar-M11-D30"
  },
  "5.188.181.201|9025": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Foxtrot-Whiskey-M11-D30"
  },
  "5.188.181.201|9027": {
@@ -10128,15 +10232,15 @@
   "name": "Echo-Charlie-M11-D29"
  },
  "5.188.181.201|9037": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Lima-M12-D05"
  },
  "5.188.181.201|9040": {
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-12",
   "name": "India-Alpha-M11-D30"
  },
  "5.188.181.201|9041": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Delta-Golf-M11-D30"
  },
  "5.188.181.201|9042": {
@@ -10144,7 +10248,7 @@
   "name": "Charlie-Tango-M11-D29"
  },
  "5.188.181.201|9054": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Oscar-M11-D30"
  },
  "5.222.50.86|443": {
@@ -10262,6 +10366,10 @@
  "5.78.51.123|1080": {
   "last_seen": "2026-11-19",
   "name": "Echo-M11-D18"
+ },
+ "5.8.34.93|8444": {
+  "last_seen": "2026-12-12",
+  "name": "Charlie-Alpha-M12-D12"
  },
  "5.83.129.236|443": {
   "last_seen": "2026-11-18",
@@ -10692,7 +10800,7 @@
   "name": "Golf-November-M10-D24"
  },
  "57.129.41.216|80": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "name": "Echo-M11-D04"
  },
  "57.129.52.47|52014": {
@@ -10712,11 +10820,11 @@
   "name": "Hotel-Golf-M10-D23"
  },
  "57.131.27.21|8388": {
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-12",
   "name": "Romeo-M11-D18"
  },
  "57.131.38.163|2053": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Oscar-M10-D24"
  },
  "57.131.4.13|8080": {
@@ -10796,7 +10904,7 @@
   "name": "Echo-Sierra-M11-D11"
  },
  "62.210.70.194|37783": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Delta-M10-D30"
  },
  "62.210.91.10|23576": {
@@ -10844,7 +10952,7 @@
   "name": "Hotel-M12-D04"
  },
  "62.93.166.184|1270": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Alpha-M11-D08"
  },
  "62.93.179.117|19999": {
@@ -10862,6 +10970,10 @@
  "6318d09c-tmm5c0-tv7zgh-1ijh5.sg7.hyhuawei.com|443": {
   "last_seen": "2026-12-03",
   "name": "Alpha-Zulu-M12-D03"
+ },
+ "64.118.134.42|443": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-India-M12-D12"
  },
  "64.176.163.182|443": {
   "last_seen": "2026-11-12",
@@ -10898,6 +11010,10 @@
  "64.188.97.87|443": {
   "last_seen": "2026-12-07",
   "name": "Bravo-Zulu-M12-D07"
+ },
+ "64.188.98.2|8444": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Foxtrot-M12-D12"
  },
  "64.226.66.122|443": {
   "last_seen": "2026-11-30",
@@ -10946,6 +11062,10 @@
  "65.108.240.210|39018": {
   "last_seen": "2026-11-25",
   "name": "Alpha-November-M11-D05"
+ },
+ "65.109.182.74|8585": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Whiskey-M12-D12"
  },
  "65.109.190.211|26839": {
   "last_seen": "2026-11-14",
@@ -11079,8 +11199,12 @@
   "last_seen": "2026-12-02",
   "name": "Delta-Tango-M11-D06"
  },
+ "66.163.125.149|1270": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Tango-M12-D12"
+ },
  "66.163.125.51|1270": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Oscar-M11-D06"
  },
  "66.163.127.107|443": {
@@ -11120,7 +11244,7 @@
   "name": "Charlie-Quebec-M11-D30"
  },
  "66.70.179.198|2053": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Mike-Uniform-M10-D18"
  },
  "66.80.2.252|62000": {
@@ -11132,7 +11256,7 @@
   "name": "Echo-Uniform-M11-D07"
  },
  "66.90.116.78|443": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Zulu-M12-D09"
  },
  "66.94.113.190|443": {
@@ -11168,7 +11292,7 @@
   "name": "Alpha-Lima-M12-D05"
  },
  "67.220.73.178|19999": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Bravo-M11-D06"
  },
  "67.220.73.204|16016": {
@@ -11204,7 +11328,7 @@
   "name": "Papa-Hotel-M10-D18"
  },
  "67.220.95.49|1270": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Uniform-M11-D08"
  },
  "68.183.136.184|443": {
@@ -11216,11 +11340,11 @@
   "name": "Delta-Oscar-M11-D21"
  },
  "68.183.227.236|8080": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Foxtrot-Mike-M10-D30"
  },
  "68.183.227.45|8080": {
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-12",
   "name": "Juliett-Whiskey-M11-D30"
  },
  "68.183.227.4|8080": {
@@ -11232,7 +11356,7 @@
   "name": "Golf-India-M10-D30"
  },
  "68.183.235.240|8080": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Hotel-Yankee-M10-D30"
  },
  "68.183.30.178|443": {
@@ -11284,7 +11408,7 @@
   "name": "Alpha-Alpha-M11-D29"
  },
  "6eceedt.tr2.safetunn.shop|443": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Delta-M12-D09"
  },
  "70.34.211.236|40118": {
@@ -11332,7 +11456,7 @@
   "name": "Delta-Victor-M12-D05"
  },
  "72.57.228.87|62000": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Alpha-M11-D30"
  },
  "72.57.78.170|443": {
@@ -11356,7 +11480,7 @@
   "name": "Delta-Delta-M11-D30"
  },
  "76574ct.nl8.h1clayd.click|443": {
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Mike-M11-D29"
  },
  "76833452bd788403.5l6.ir|8123": {
@@ -11382,6 +11506,10 @@
  "77.221.132.206|24759": {
   "last_seen": "2026-12-04",
   "name": "Delta-Juliett-M11-D04"
+ },
+ "77.221.137.39|443": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-November-M12-D12"
  },
  "77.221.155.75|12576": {
   "last_seen": "2026-12-08",
@@ -11500,7 +11628,7 @@
   "name": "Delta-Hotel-M11-D06"
  },
  "79.127.184.75|19999": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Golf-M12-D03"
  },
  "79.137.198.44|5334": {
@@ -11612,7 +11740,7 @@
   "name": "Charlie-Yankee-M11-D27"
  },
  "8.209.199.75|5555": {
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Delta-M11-D27"
  },
  "8.209.221.183|5555": {
@@ -11636,7 +11764,7 @@
   "name": "Oscar-M12-D02"
  },
  "8.209.245.25|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Sierra-M11-D26"
  },
  "8.209.247.109|443": {
@@ -11644,7 +11772,7 @@
   "name": "Hotel-Victor-M10-D30"
  },
  "8.209.249.190|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Hotel-M11-D28"
  },
  "8.209.249.205|5555": {
@@ -11652,7 +11780,7 @@
   "name": "Charlie-Papa-M11-D28"
  },
  "8.209.253.213|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Romeo-M12-D09"
  },
  "8.209.72.224|443": {
@@ -11676,7 +11804,7 @@
   "name": "Yankee-M11-D29"
  },
  "8.211.130.59|5555": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Hotel-M11-D27"
  },
  "8.211.131.30|5555": {
@@ -11684,7 +11812,7 @@
   "name": "Alpha-Victor-M11-D28"
  },
  "8.211.132.94|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Sierra-M11-D28"
  },
  "8.211.14.247|443": {
@@ -11696,7 +11824,7 @@
   "name": "Alpha-Xray-M11-D28"
  },
  "8.211.174.60|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Mike-M12-D01"
  },
  "8.211.175.236|8443": {
@@ -11756,7 +11884,7 @@
   "name": "Alpha-Yankee-M11-D29"
  },
  "8.216.10.204|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Tango-M11-D28"
  },
  "8.216.11.25|5555": {
@@ -11764,15 +11892,15 @@
   "name": "Tango-M11-D28"
  },
  "8.216.14.14|5555": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Delta-Delta-M12-D05"
  },
  "8.216.14.94|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Xray-M12-D05"
  },
  "8.216.15.30|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Echo-M11-D26"
  },
  "8.216.15.46|5555": {
@@ -11784,7 +11912,7 @@
   "name": "Oscar-M11-D28"
  },
  "8.216.16.102|5555": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Delta-M12-D02"
  },
  "8.216.16.98|5555": {
@@ -11792,7 +11920,7 @@
   "name": "Alpha-Victor-M11-D29"
  },
  "8.216.17.189|5555": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Uniform-M11-D26"
  },
  "8.216.17.19|5555": {
@@ -11816,7 +11944,7 @@
   "name": "Bravo-Alpha-M11-D26"
  },
  "8.216.18.170|5555": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Echo-M12-D01"
  },
  "8.216.18.173|5555": {
@@ -11828,11 +11956,11 @@
   "name": "Alpha-Zulu-M11-D26"
  },
  "8.216.19.169|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-November-M11-D27"
  },
  "8.216.3.160|5555": {
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Sierra-M11-D28"
  },
  "8.216.4.146|5555": {
@@ -11856,7 +11984,7 @@
   "name": "Delta-Alpha-M11-D27"
  },
  "8.216.6.223|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Uniform-M11-D29"
  },
  "8.216.7.10|6666": {
@@ -11868,7 +11996,7 @@
   "name": "Tango-M11-D29"
  },
  "8.216.7.48|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Echo-M11-D27"
  },
  "8.216.8.135|5555": {
@@ -11892,11 +12020,11 @@
   "name": "Bravo-Bravo-M11-D26"
  },
  "8.216.9.151|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Lima-M12-D10"
  },
  "8.216.9.154|5555": {
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Victor-M11-D26"
  },
  "8.216.9.15|5555": {
@@ -11904,19 +12032,19 @@
   "name": "Alpha-Golf-M11-D27"
  },
  "8.216.9.190|5555": {
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-12",
   "name": "Echo-Oscar-M11-D30"
  },
  "8.216.9.217|5555": {
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Whiskey-M11-D28"
  },
  "8.216.9.41|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Uniform-M11-D28"
  },
  "8.216.9.42|5555": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Tango-M12-D07"
  },
  "8.217.1.203|8443": {
@@ -11996,7 +12124,7 @@
   "name": "Hotel-Alpha-M10-D19"
  },
  "80.253.251.2|1080": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Quebec-M12-D06"
  },
  "80.47.10.106|443": {
@@ -12112,11 +12240,11 @@
   "name": "Golf-Sierra-M10-D23"
  },
  "82.118.16.189|443": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Golf-November-M10-D23"
  },
  "82.118.19.153|443": {
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-12",
   "name": "Golf-Yankee-M10-D23"
  },
  "82.118.22.161|443": {
@@ -12523,6 +12651,10 @@
   "last_seen": "2026-11-16",
   "name": "Xray-Alpha-M10-D18"
  },
+ "83.147.19.242|8448": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Uniform-M12-D12"
+ },
  "83.147.232.69|10459": {
   "last_seen": "2026-11-12",
   "name": "Hotel-Romeo-M10-D30"
@@ -12584,7 +12716,7 @@
   "name": "Delta-Whiskey-M10-D19"
  },
  "84.247.155.196|80": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-November-M10-D23"
  },
  "84.32.185.50|443": {
@@ -12960,7 +13092,7 @@
   "name": "Foxtrot-M12-D11"
  },
  "8d3887t.nl25.h1clayd.shop|443": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Uniform-M12-D07"
  },
  "9.163.235.73|2083": {
@@ -13088,7 +13220,7 @@
   "name": "Alpha-Xray-M12-D06"
  },
  "91.201.65.122|9065": {
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "name": "Delta-November-M11-D30"
  },
  "91.201.65.122|9070": {
@@ -13096,7 +13228,7 @@
   "name": "India-Juliett-M11-D30"
  },
  "91.201.65.122|9074": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Bravo-Xray-M11-D29"
  },
  "91.201.65.122|9092": {
@@ -13104,7 +13236,7 @@
   "name": "Alpha-Hotel-M12-D06"
  },
  "91.201.65.122|9097": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Victor-M11-D30"
  },
  "91.206.92.158|18443": {
@@ -13419,6 +13551,10 @@
   "last_seen": "2026-12-06",
   "name": "Alpha-Quebec-M12-D06"
  },
+ "99.86.77.60|80": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Hotel-M12-D12"
+ },
  "a.hector.a2pnc.ir|35913": {
   "last_seen": "2026-11-15",
   "name": "Bravo-Lima-M11-D15"
@@ -13436,7 +13572,7 @@
   "name": "Alpha-Golf-M11-D24"
  },
  "a54ge.df6h451rh.xin|443": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Oscar-M11-D23"
  },
  "a7e81e5868ff0049.5z6.ir|8133": {
@@ -13666,6 +13802,10 @@
  "bbomb.okamii1.ir|1008": {
   "last_seen": "2026-11-17",
   "name": "Charlie-Quebec-M11-D17"
+ },
+ "bd09cbr.nl10.hopnode.icu|25360": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Lima-M12-D12"
  },
  "bdc5a0t.lt3.h1clayd.click|443": {
   "last_seen": "2026-12-06",
@@ -14267,6 +14407,10 @@
   "last_seen": "2026-11-21",
   "name": "Bravo-Golf-M11-D21"
  },
+ "dr.lezzatflow.ir|8080": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Whiskey-M12-D12"
+ },
  "dry-snow-82af.xncncnxnnsnz.workers.dev|8443": {
   "last_seen": "2026-12-11",
   "name": "Sierra-M12-D11"
@@ -14356,8 +14500,12 @@
   "name": "Foxtrot-Echo-M11-D10"
  },
  "ee-tcp.h1.vpnprime.ru|443": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Victor-M12-D07"
+ },
+ "ee.chick-chirik.com|443": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Uniform-M12-D12"
  },
  "ee.subv.ru|443": {
   "last_seen": "2026-11-13",
@@ -14448,7 +14596,7 @@
   "name": "Alpha-Lima-M11-D14"
  },
  "fc82dfx.nl8.h1clayd.click|443": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Oscar-M12-D11"
  },
  "fctwi.xiaoyan.io|16648": {
@@ -14824,7 +14972,7 @@
   "name": "Bravo-Mike-M11-D10"
  },
  "in.smrtai.top|443": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Charlie-Alpha-M10-D22"
  },
  "in002.zestapp778.com|42733": {
@@ -15091,6 +15239,14 @@
   "last_seen": "2026-12-10",
   "name": "Bravo-Sierra-M12-D09"
  },
+ "leviko-at5939.shopingggg.ir|1270": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Victor-M12-D12"
+ },
+ "leviko-at8730.shopingggg.ir|19999": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Xray-M12-D12"
+ },
  "leviko-bg7273.shopingggg.ir|443": {
   "last_seen": "2026-12-09",
   "name": "Sierra-M12-D09"
@@ -15102,6 +15258,10 @@
  "leviko-ca8416.shopingggg.ir|8080": {
   "last_seen": "2026-11-18",
   "name": "Alpha-Hotel-M11-D18"
+ },
+ "leviko-ch0305.shopingggg.ir|19999": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Juliett-M12-D12"
  },
  "leviko-ch0322.shopingggg.ir|19999": {
   "last_seen": "2026-11-30",
@@ -15118,6 +15278,10 @@
  "leviko-ch5965.shopingggg.ir|19999": {
   "last_seen": "2026-11-30",
   "name": "Charlie-Foxtrot-M11-D28"
+ },
+ "leviko-ch6289.shopingggg.ir|443": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Kilo-M12-D12"
  },
  "leviko-ch7340.shopingggg.ir|19999": {
   "last_seen": "2026-11-30",
@@ -15159,6 +15323,10 @@
   "last_seen": "2026-11-18",
   "name": "Charlie-Tango-M11-D18"
  },
+ "leviko-es0761.shopingggg.ir|443": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Sierra-M12-D12"
+ },
  "leviko-fi8334.shopingggg.ir|25565": {
   "last_seen": "2026-11-23",
   "name": "Alpha-Sierra-M11-D23"
@@ -15186,6 +15354,10 @@
  "leviko-gb2271.shopingggg.ir|443": {
   "last_seen": "2026-11-20",
   "name": "Alpha-Mike-M11-D20"
+ },
+ "leviko-gb2311.shopingggg.ir|19999": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Papa-M12-D12"
  },
  "leviko-ie6364.shopingggg.ir|59236": {
   "last_seen": "2026-11-28",
@@ -15279,6 +15451,14 @@
   "last_seen": "2026-11-22",
   "name": "Charlie-Papa-M11-D22"
  },
+ "leviko-us1465.shopingggg.ir|18000": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Mike-M12-D12"
+ },
+ "leviko-us1843.shopingggg.ir|19999": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Victor-M12-D12"
+ },
  "leviko-us2010.shopingggg.ir|7307": {
   "last_seen": "2026-12-06",
   "name": "Hotel-M12-D06"
@@ -15344,7 +15524,7 @@
   "name": "Alpha-Bravo-M12-D09"
  },
  "london1.herfeishoo20.com|443": {
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "name": "Alpha-Quebec-M12-D09"
  },
  "lt.3apes.pro|443": {
@@ -16004,7 +16184,7 @@
   "name": "Bravo-Foxtrot-M12-D07"
  },
  "rrrrr.260920-006.ccwu.cc|443": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Golf-M11-D30"
  },
  "rrrrr.r0-4.cc.cd|443": {
@@ -16082,6 +16262,10 @@
  "saas.sin.fan|443": {
   "last_seen": "2026-12-09",
   "name": "Hotel-Juliett-M10-D30"
+ },
+ "sabzipolo.jafarghasemivip.ir|8080": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Lima-M12-D12"
  },
  "sajed.kdns.fr|443": {
   "last_seen": "2026-11-25",
@@ -16190,6 +16374,10 @@
  "sg.fasti.win|443": {
   "last_seen": "2026-11-19",
   "name": "Alpha-Mike-M11-D15"
+ },
+ "sg.sth-outline.giize.com|1081": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-Kilo-M12-D12"
  },
  "sg1.ssobfs.site|8388": {
   "last_seen": "2026-12-05",
@@ -16487,6 +16675,10 @@
   "last_seen": "2026-11-23",
   "name": "Bravo-Kilo-M11-D21"
  },
+ "swe4.mlbaz.ir|8880": {
+  "last_seen": "2026-12-12",
+  "name": "Bravo-Echo-M12-D12"
+ },
  "sweed1.thugiping.com|443": {
   "last_seen": "2026-11-23",
   "name": "Alpha-November-M11-D23"
@@ -16692,7 +16884,7 @@
   "name": "Papa-M11-D27"
  },
  "uk-tube-01.stre4m.net|13337": {
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-12",
   "name": "Delta-Tango-M11-D29"
  },
  "uk.fusetea.ir|154": {
@@ -16735,8 +16927,12 @@
   "last_seen": "2026-11-12",
   "name": "Delta-Yankee-M10-D30"
  },
+ "us010.fjolskylduoryggisverndar.com|443": {
+  "last_seen": "2026-12-12",
+  "name": "Alpha-November-M12-D12"
+ },
  "us014.fjolskylduoryggisverndar.com|443": {
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "name": "Quebec-M12-D10"
  },
  "us02.dedione.mirrorspeed.com|443": {
@@ -16892,7 +17088,7 @@
   "name": "Echo-Foxtrot-M10-D30"
  },
  "vpn-hk-004.fastervpn.world|443": {
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-12",
   "name": "Delta-Tango-M11-D30"
  },
  "vpn-sg-001.fastervpn.world|443": {
