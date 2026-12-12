@@ -6584,3 +6584,168 @@ nltrj2.cryposikel.ru # hygiene: protocol:trojan
 196.242.3.52 # hygiene: blocked_exit_provider:orion network
 2.26.54.230 # hygiene: entry_spamhaus_asndrop:AS215439
 s3.selvoro.casa # hygiene: unknown_exit
+leviko-us1843.shopingggg.ir  # Banned Google Region: IR
+792f1dc81f3912f3aaf9e1516353f12290bd6e4e55a07cfd2d9d60ff5bcc914b  # Banned Google Region: IR
+leviko-ch6289.shopingggg.ir  # Banned Google Region: IR
+9790bb1ee71c0dcb46ba3b9fd89bc188ce89e1e3094c42ae01fbe2f864dbd3c0  # Banned Google Region: IR
+fi2c.voxicheck.com  # Banned Google Region: RU
+4a9d7549bc38496392554c8db96411846b975ce7d556637c90ea7c790ca374e5  # Banned Google Region: RU
+leviko-fr4843.shopingggg.ir  # Banned Google Region: IR
+170ab11b1997a53123b7d31fe8119378a43f822308bb6067ed5eabe3ac925a3c  # Banned Google Region: IR
+leviko-us6964.shopingggg.ir  # Banned Google Region: IR
+c3a08fcc5445ebad3f4d7f6bf96c486ff6788b73809f89484fbf2deeda013382  # Banned Google Region: IR
+leviko-ch0305.shopingggg.ir  # Banned Google Region: IR
+489a0d78ecb6430ed1ba1f33749f39f6b971259ec64cf3e6ab40bf1673882664  # Banned Google Region: IR
+leviko-gb2311.shopingggg.ir  # Banned Google Region: IR
+cfdd58a0872f04681614a48695c949b7ebc53bded70acaa5ce19e75ed94eddbf  # Banned Google Region: IR
+193.202.10.105  # Banned Google Region: RU
+c863ca0c8ff4e137c0f0820d9f1761f3d9b1f5b62240f2c29814d3907bbe50a9  # Banned Google Region: RU
+leviko-bg1070.shopingggg.ir  # Banned Google Region: RU
+b5a2aa49f93dbd98a1117860c458a21c37f084f1e5f78b6440f6bec240c66ade  # Banned Google Region: RU
+leviko-sg9385.shopingggg.ir  # Banned Google Region: IR
+f9190b0d6095249b7fe1412a37ded963b562e67c251077678109f978bc923ee5  # Banned Google Region: IR
+gg.hurricanew.com  # Banned Google Region: RU
+fd0a202eddf9ec282eefcf93376114380d2fe4f6487df7f260b24cacf52bfa9f  # Banned Google Region: RU
+31.59.158.83  # Banned Google Region: RU
+b8bfefe3852e2e42aaa2b7760800f9701f5523f2d68ad88564813f9b98022c8c  # Banned Google Region: RU
+212.192.12.120  # Banned Region: HK
+6a6294b0fc6c958d01b31be17f54759c495463f5de783de3ad8d3ef20aee215e  # Banned Region: HK
+leviko-at8730.shopingggg.ir  # Banned Google Region: IR
+ffc1756be78a204edfb8ca335806ff635be0baf0d570338675afdad493656ec1  # Banned Google Region: IR
+leviko-at5939.shopingggg.ir  # Banned Google Region: IR
+693d2111a20b684f6d7bab22b1a4182218b71b565fb3415a0fe43875d989f166  # Banned Google Region: IR
+leviko-sg9462.shopingggg.ir  # Banned Google Region: IR
+6b58c89939dd463c20d1e718422453837f790910b26f538ed5558ec1cc1f66c8  # Banned Google Region: IR
+222.167.237.177  # Banned Google Region: RU
+de8995702cd5c9a0f3d53c72a3f136319ddcaabd5e1513381f15ca5c27fe3690  # Banned Google Region: RU
+al3-gi6kb.vpvr4ib84nuv6hdkt.ru  # Banned Google Region: RU
+9b22cc899c4930eaaea71cb3f31ea7237a15e9276719b3c3dc3fd5340f333480  # Banned Google Region: RU
+ssnddns.aether-runet.top  # Banned Google Region: RU
+2cb8e3a01d1435f3305bfd5e470b311a4416e75a87dcdd09817a4a422a6407ab  # Banned Google Region: RU
+copperleaf.gerqix.online  # Banned Google Region: RU
+9e32a494c1a95df1493cc2d0686950517155bb4dda4ef8fd1d66902dd50f1fd2  # Banned Google Region: RU
+leviko-it5253.shopingggg.ir  # Banned Google Region: IR
+a0b2ba4ab876d5286a2ed4e7c0b23023476a8dbdaccfd0232bf1094fadd920cc  # Banned Google Region: IR
+support.sber.work  # Banned Google Region: RU
+6da870c8192e8325ac6ed96eda6112d1ef83c9d96752f21b33a5fc62d1e55535  # Banned Google Region: RU
+43.159.7.40  # Banned Region: HK
+ea28f010f11f51580e4518a22658ea8b4a19fb449ce780d8e474f41711abeca2  # Banned Region: HK
+157.22.240.54  # Banned Region: RU
+c19602377c9567a29573c3039376d8d674f2f9a84184ec09c67f423b913dd919  # Banned Region: RU
+vk.cutemedia.lol  # Banned Google Region: RU
+b0653ba5865e7bbe08066d5a887f2d7d6af8dc3622a16bfbab0b39373f7a79f1  # Banned Google Region: RU
+taiwinlanizter.rullerofthework.tattoo  # Banned Google Region: RU
+8a5d21a2644dd4c3f25e0d24693ed92b182b62a02749edaa049981a2875fa42e  # Banned Google Region: RU
+196.240.4.28  # Banned Google Region: RU
+0337df97452196fa1fd53a252d9aadff7cbe82e428e5b72b527e17cb0a994f22  # Banned Google Region: RU
+103.200.28.8  # Banned Google Region: RU
+e01918be13fba6bcefb65e64f9fb850b9ff5d2bed2d6a5c40b532e004bbf47d3  # Banned Google Region: RU
+ru2.shasys.io  # Banned Google Region: RU
+16d9b309ddb78ed29f570a42aa339f0d7d38d0a214bb47dbaa6cf52514eb5af5  # Banned Google Region: RU
+static.assets.dash.gearmonster.org  # Banned Google Region: RU
+af39fdef8c3252af7c6318143faccfc7e00e53eaa12169fa10948ae694039f4b  # Banned Google Region: RU
+85.192.30.179  # Banned Region: RU
+6be6ac9c698a25d636d9ab7c90e097b6d8136ba11bd2a317a61862320cac289b  # Banned Region: RU
+45.144.177.79  # Banned Google Region: RU
+5e33fa6e556a74b0218157412c445a32732c5e80e4692aa6d11fd69aa053c868  # Banned Google Region: RU
+ne1101d.kubservice.icu  # Banned Google Region: RU
+03c3c885f23aa15805f6c4f0d5baa016208eec93bd99a5a249850c7582ee1c04  # Banned Google Region: RU
+leviko-gb7769.shopingggg.ir  # Banned Google Region: IR
+c26155d025d71e118f46b96d6429fc65279f773d7966d3b75c0014fbd7f0e3f6  # Banned Google Region: IR
+153.52.85.142  # Banned Google Region: RU
+832567f7ed703db0e58cb7b50418238bf9b4c0be691918bd1a0328fa92ac3759  # Banned Google Region: RU
+31.58.191.187  # Banned Google Region: RU
+5b7c7271247172e367249bc4cfad12257b5fdfda0e629ce1ff9bc43b2bce5701  # Banned Google Region: RU
+ntwvci.travelblogday.com  # Banned Google Region: RU
+75fb6b7face17709ceb6b5fa775fee4ce05741e021f31f0af6cd088afa738144  # Banned Google Region: RU
+179.253.160.253  # Banned Google Region: RU
+47f08f67081de8e2bb51a4d42c8d8a7bb9569bafdc4fa3ad29a02ad35bc55b72  # Banned Google Region: RU
+falcon.676767676767.ru  # Banned Google Region: RU
+446c921763b4309bf03aa52bd3a24c5ec3ae9e77e75802cacf81aa6c3bdd5148  # Banned Google Region: RU
+h618109231.nichost.ru  # Banned Google Region: RU
+58b15ab83bb11bd128569102e630a08e4b4a651a8c4ae84707be6a2c72c81fc3  # Banned Google Region: RU
+5.59.204.21  # Banned Google Region: RU
+8adb5fc966d0452f4fe8f458fcbb9a86df2756f5e07042dfb51f30adbcd8eb48  # Banned Google Region: RU
+ru.cutemedia.lol  # Banned Google Region: RU
+671e4dbcc331dbe0bd160b9ab9c8e59fe7472f991497b71d0a0d88f6157bfb11  # Banned Google Region: RU
+155.103.70.195  # Banned Google Region: IR
+6f303d919ce85a823c0492df76179cb53a21c4c090abf4bcf6e397b0b8e47e5f  # Banned Google Region: IR
+77.221.137.39  # Banned Google Region: RU
+0675ad4304446b65715538057def14642deb9ffc0b5ee65d1a58957ff9148b8e  # Banned Google Region: RU
+194.238.57.185  # Banned Google Region: RU
+af818afc8edf40c7e980d4d3be239cb7588c3f57ec11a9abff6319b20000746b  # Banned Google Region: RU
+45.132.178.173  # Banned Google Region: RU
+f5b2360e885e9dea15c395a9da327b08b7b19ce8748a017485d2e18fe9bf1901  # Banned Google Region: RU
+ug6luxsp.edgecdn.pro  # Banned Google Region: RU
+4230a62cda7ef5d9a67787673d2a9888872b9a2107cfe7401e3cbee073f4822d  # Banned Google Region: RU
+91.107.254.175  # IPv6 Exit IP: 2a01:4f8:1c1b:172c::1
+dd00bb97836c041a8349f5088fb8c4e232daa815e087fbd1a0e398762c2b707c  # IPv6 Exit IP: 2a01:4f8:1c1b:172c::1
+103.229.31.1  # IPv6 Exit IP: 2a0b:4140:4127::2
+88d77f28d99abeac58a348f59d06d89ba5ed7a7ca0bc28e3acf0aa987e7840f3  # IPv6 Exit IP: 2a0b:4140:4127::2
+de-110-sah8.new-wave-split.site  # IPv6 Exit IP: 2a0b:4140:4127::2
+d6ede50bd848714e9264471f9dd66c980436cc22eb3d7ebb583dc5523ebc051b  # IPv6 Exit IP: 2a0b:4140:4127::2
+f838c46cec989dde911008308c45a9c2f122bf4ca25a2f3b3eae3ec3585161bb  # IPv6 Exit IP: 2a0b:4140:4127::2
+ultrade9.scalenot.com  # IPv6 Exit IP: 2a0f:e7c7:14e:34::1
+bbc4214daaf1be892c2f2d12dd544b1de4e962910649e85ae4f7b00abe3d7924  # IPv6 Exit IP: 2a0f:e7c7:14e:34::1
+91.196.163.185  # IPv6 Exit IP: 2001:41d0:801:2000::508a
+3db2fbd7deae46d26284e972ebc419b3523d79198d7f0d987cb7c31fcd8cf241  # IPv6 Exit IP: 2001:41d0:801:2000::508a
+162.159.195.131  # Rotating Exit IP: 172.172.87.204 -> 20.65.253.196
+a62986d36ea932844e3c2954a67f3f0fae3fdb2e2a423c389820fc8dec76fdd3  # Rotating Exit IP: 172.172.87.204 -> 20.65.253.196
+8.6.112.137  # Rotating Exit IP: 134.138.60.228 -> 20.65.253.196
+7bf4afeef8dd0cacf4227b90c5c46f85a2c88f37fe57354a3ca10722fd20f48b  # Rotating Exit IP: 134.138.60.228 -> 20.65.253.196
+188.114.97.192  # Rotating Exit IP: 52.156.141.243 -> 20.65.253.196
+b12fae6d3d767e076e431a66b40e8b906c8f85bfbca47a75bceee64fe78ad9e7  # Rotating Exit IP: 52.156.141.243 -> 20.65.253.196
+8.6.112.120  # Rotating Exit IP: 172.172.87.204 -> 20.65.253.196
+6bef2a646b18247138ba1cc817f0bd7e80dd128dbd575702cf75556980ab8122  # Rotating Exit IP: 172.172.87.204 -> 20.65.253.196
+8.34.70.209  # Rotating Exit IP: 40.116.93.56 -> 20.65.253.196
+2d145d97a7d26431c9b5421c8a656afb6353cd68539d37feb30b44f4fd07183a  # Rotating Exit IP: 40.116.93.56 -> 20.65.253.196
+188.114.97.76  # Rotating Exit IP: 172.172.87.204 -> 20.65.253.196
+2c1b46353c8f6e3764cd00c36afc63348c605441b848257ffd1230f58305415f  # Rotating Exit IP: 172.172.87.204 -> 20.65.253.196
+8.6.112.11  # Rotating Exit IP: 172.208.100.121 -> 20.65.253.196
+7170475a3e27d58607ab251afe2a8648846dc22bb6be507053cc7ba95d2bdb0f  # Rotating Exit IP: 172.208.100.121 -> 20.65.253.196
+188.114.97.246  # Rotating Exit IP: 172.203.245.131 -> 20.65.253.196
+23932161f46fb5e9f375a1b919d6ef2042c7cdbd4c3a9bfe27692112c11d74ff  # Rotating Exit IP: 172.203.245.131 -> 20.65.253.196
+104.244.210.244  # Rotating Exit IP: 172.208.100.121 -> 20.65.253.196
+1cb90958cdbccf43e6182db423ea619a989612ffdd9f83681d8ec377c18042ff  # Rotating Exit IP: 172.208.100.121 -> 20.65.253.196
+162.159.195.243  # Rotating Exit IP: 172.182.224.174 -> 20.65.253.196
+840d805a8597c6cc4e4af08ce87a6444cedbc8f2d24e50bbc216725539f40224  # Rotating Exit IP: 172.182.224.174 -> 20.65.253.196
+103.116.7.10  # Rotating Exit IP: 104.28.152.222 -> 104.28.152.219
+9a4e6272807bb71bb8196a7a3ce7e22eab68d276099e2fe91c454c48079f49af  # Rotating Exit IP: 104.28.152.222 -> 104.28.152.219
+ultrapl16.scalenot.com  # IPv6 Exit IP: 2a12:dec0:414::19
+9c940f5bb0d73f2a6aedf12a1c93e203a78f41af7bcfcf070e7f00bd7d68dc1a  # IPv6 Exit IP: 2a12:dec0:414::19
+leviko-us0525.shopingggg.ir  # GreyNoise: Internet Scanning Noise (suspicious)
+0e883a738245330439400f688a175aa2b1dc04eeddf19e42193ab36a87cf89e8  # GreyNoise: Internet Scanning Noise (suspicious)
+104.19.48.107  # GreyNoise: Malicious Activity
+97dbd3e0ad96fc7aaaf343b0e266a63ba21321b652fd956a147eccf4028af69e  # GreyNoise: Malicious Activity
+leviko-ch2300.shopingggg.ir  # GreyNoise: Internet Scanning Noise (suspicious)
+96d6ac971c1a3486ca4853d037ea85a83f453e81a2a42ba362d2e797740c1c9d  # GreyNoise: Internet Scanning Noise (suspicious)
+leviko-es0761.shopingggg.ir  # GreyNoise: Malicious Activity
+eba3e7d878525124ea985c08af90c55c5b1e47f46a2982ece53d9462662532db  # GreyNoise: Malicious Activity
+leviko-us9606.shopingggg.ir  # GreyNoise: Malicious Activity
+636f2842f9ac191918ba689a078eef79495c375fadc033a8d036e643ca99c5f3  # GreyNoise: Malicious Activity
+leviko-de5977.shopingggg.ir  # GreyNoise: Internet Scanning Noise (suspicious)
+5e3c04cad9a050aebe4e25d84264f2e0bb69da91687e3c36fb063ef58b8c63e8  # GreyNoise: Internet Scanning Noise (suspicious)
+162.159.192.11  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+8e3de841e3d460383e2835b453b7f9416709711fa4eefde1ca38f10fb064e2a6  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+ultrafi2.scalenot.com  # GreyNoise: Internet Scanning Noise (unknown)
+99cbdfcc3e75443fc95b7739173c1bb906ccd743287ac01bd76344a738fc38ab  # GreyNoise: Internet Scanning Noise (unknown)
+31.76.107.12  # GreyNoise: Internet Scanning Noise (unknown)
+f9076aa528b7fc8a59e1780332863dbbdaee8a47c209b462113a2ababb594468  # GreyNoise: Internet Scanning Noise (unknown)
+leviko-se7304.shopingggg.ir  # GreyNoise: Internet Scanning Noise (suspicious)
+66f4a4426c84afe61c7319eb4f027ce176e80e1216fdf31042178ee9214f3208  # GreyNoise: Internet Scanning Noise (suspicious)
+superb-perch.otter826.click  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+a6479550e8c848ebb781f1bc671ed4c790a2164e0abf649bc3b22433228ca0b2  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+172.64.147.135  # GreyNoise: Internet Scanning Noise (suspicious)
+195a6b76dd3c75e70778e4db6858e7f9a5e36ed68dad49343184cea47986b096  # GreyNoise: Internet Scanning Noise (suspicious)
+199.127.152.69 # hygiene: protocol:ss
+217.217.222.230 # hygiene: protocol:trojan
+194.87.23.13 # hygiene: protocol:ss
+103.115.18.178 # hygiene: protocol:ss
+de01.node.qixi.best # hygiene: protocol:trojan
+be54bct.nl12.hopnode.icu # hygiene: entry_blocked_country:RU
+185.42.24.36 # hygiene: entry_blocked_country:RU
+194.87.41.84 # hygiene: protocol:ss
+170.114.45.6 # hygiene: ws_transport
+germany.avara.fit # hygiene: entry_blocked_country:RU
+5.45.83.79 # hygiene: entry_blocked_country:RU
+43.135.22.157 # hygiene: blocked_exit_provider:tencent
