@@ -7629,3 +7629,91 @@ y0.00000063.kdns.fr # hygiene: denylisted_domain:kdns.fr
 37.139.40.128 # hygiene: ws_transport
 net.ivoryglen.org # hygiene: entry_blocked_country:RU
 87.228.32.87 # hygiene: entry_blocked_country:RU
+45.91.8.183  # Banned Google Region: RU
+a90e262b0bfc2042d487c7a5fc2b96b65b9a93d315309b5a9cc653c2e2464125  # Banned Google Region: RU
+144.31.172.201  # Banned Google Region: RU
+be34a898513a23555049b3aba49f40dee31ebf513679055cd438d43f9f34d57c  # Banned Google Region: RU
+48.102.246.82  # Banned Google Region: RU
+1b435c34c88236cc17cd968174b10244f80726bd7bb6be08432150d497546db9  # Banned Google Region: RU
+mev2.pixel-static.com  # Banned Google Region: RU
+991dffb2945baa9016320fdb1bb639ca325e86d4f68f74a87ee140a00d5c6662  # Banned Google Region: RU
+shopstars4.5gvpn.pw  # Banned Google Region: RU
+0b3f5902c196eaa3c1b1283201c4e1ca2bfdf1485a753545c1be03b4dd456a8c  # Banned Google Region: RU
+pl1.foxxxylife.world  # Banned Google Region: RU
+8de68d379f8f3434f8da9ff57f4c7c8e7c69f76cf34c650c3e366f4ee776f59a  # Banned Google Region: RU
+45.80.111.7  # Banned Google Region: IR
+0ab9a3d4f1e4ee427f01341de4747c3df7f356204e2e793223c2bb657a531348  # Banned Google Region: IR
+wifi-se.pinkworld.online  # Banned Region: RU
+7bc00ea788a064478862efc9299595d61b1b44ce0b80064c768c5bd3bf947fcc  # Banned Region: RU
+dddddd.044444444.xyz  # Banned Google Region: RU
+98a920810c3b4c7212c5cad459838581ee5ca055cf296ab381cf19dd934a36e1  # Banned Google Region: RU
+wwwwwwww.000000500.xyz  # Banned Google Region: RU
+3400b41034bb21659608354d70658be3045cbf25ed1d9135022cccdbafe5f9b5  # Banned Google Region: RU
+eeeeeeee.oooo-2.ccwu.cc  # Banned Google Region: RU
+dfb1e09857c88a08ea8a58bc21eeb93c404c0575b7f6acf90582bb0bdffc6541  # Banned Google Region: RU
+86.54.42.241  # Banned Region: IR
+6a66fa9caa34c89d228c3175f32fa8cbbf92a10ce4d10bd586d61cb73f2ceffc  # Banned Region: IR
+7c0838t.de18.safetunn.shop  # Banned Google Region: RU
+d2f3614afa7f0d9620c8a6b168e4009a2fe2ec1eed871bf8973da00bd469b8af  # Banned Google Region: RU
+fffffff.02o.ccwu.cc  # Banned Google Region: RU
+a8b6491d01ebc72c95e543f62e13e1a589c27fb52761d47d7bf8133df8eb78e4  # Banned Google Region: RU
+xxxx.bb9.ccwu.cc  # Banned Google Region: RU
+ce3bbb932e8915ca82eb00f5837d171f50d37823a0438a4bf450192d3f2e5db9  # Banned Google Region: RU
+road.balding-lenin.org  # Banned Google Region: RU
+3975e376c5d8b990b0e4656b38b68ec25c6f5ca6f9a14cc2dbd721dc47ce7cee  # Banned Google Region: RU
+3.16.49.81  # IPv6 Exit IP: 2600:1f16:1380:fc00:855a:fc6a:90ed:7999
+74773beaa757cba1623c6b12499672a30af3a9983483abb5cb5848cc1adef5d8  # IPv6 Exit IP: 2600:1f16:1380:fc00:855a:fc6a:90ed:7999
+139.162.173.173  # IPv6 Exit IP: 2a09:bac5:27b9:2464::3a0:4a
+9130e914292ae6dfdb58d1fea1c3c24e6f13d08b34043f21f514165ecefee410  # IPv6 Exit IP: 2a09:bac5:27b9:2464::3a0:4a
+138.124.53.218  # IPv6 Exit IP: 2a0b:4140:4c30::2
+01865dd5c3655668c18b9679a2761676546d28691f98d5d2244d23db8193e7d4  # IPv6 Exit IP: 2a0b:4140:4c30::2
+188.114.97.244  # Rotating Exit IP: 3.41.210.69 -> 48.216.220.164
+335b9d2b0575e7a89dc964b6eb84638ed5f00f78215ff96458e6992dd1a17243  # Rotating Exit IP: 3.41.210.69 -> 48.216.220.164
+188.114.96.66  # Rotating Exit IP: 3.41.210.69 -> 48.216.220.164
+d4f92c4d533056cccf4397ff7ff93ef42a370a80958da14b3e7eac5262fce169  # Rotating Exit IP: 3.41.210.69 -> 48.216.220.164
+188.114.97.126  # Rotating Exit IP: 40.81.7.231 -> 48.216.220.164
+e693d8f2320edf50b069ac5cce2f301ab7d1826ea74337924d136b5fb0220ad7  # Rotating Exit IP: 40.81.7.231 -> 48.216.220.164
+8.6.112.213  # Rotating Exit IP: 172.208.100.121 -> 48.216.220.164
+c644aebf958bb0eed3723564b95dfcd0567c89aa3926dc53500e282e531d7ccd  # Rotating Exit IP: 172.208.100.121 -> 48.216.220.164
+8.6.112.126  # Rotating Exit IP: 145.132.103.32 -> 48.216.220.164
+55e97fe9a231e538f93dbc121473d55b1463cd0a7520564d3ac779118ffd8354  # Rotating Exit IP: 145.132.103.32 -> 48.216.220.164
+162.159.195.11  # Rotating Exit IP: 3.41.210.69 -> 48.216.220.164
+3ef29c1b140fde9e7ecb33eb94bdaf7668566395107a5e2fdef8cbf947c84706  # Rotating Exit IP: 3.41.210.69 -> 48.216.220.164
+188.114.96.24  # Rotating Exit IP: 48.217.92.166 -> 48.216.220.164
+cc6956cc4befde60d6c86a62bb5b47002c40672ce64aeae1313a526b3d975136  # Rotating Exit IP: 48.217.92.166 -> 48.216.220.164
+188.114.97.166  # Rotating Exit IP: 3.41.210.138 -> 48.216.220.164
+1131562e3f9d65983f5d8bd76fe454fabb30ab55d0c61e119ee04ab311930a70  # Rotating Exit IP: 3.41.210.138 -> 48.216.220.164
+188.114.96.145  # Rotating Exit IP: 3.41.210.138 -> 48.216.220.164
+d0ab9d312ab8751eeeeea4f80323a13cbccdeeb41d48379b62f43d2ab9b05aeb  # Rotating Exit IP: 3.41.210.138 -> 48.216.220.164
+188.114.97.106  # Rotating Exit IP: 172.182.224.174 -> 48.216.220.164
+19d4305b7cb554f2b807268e2ff47fe5fbee7cff67a321c93b12ba39a9b167fe  # Rotating Exit IP: 172.182.224.174 -> 48.216.220.164
+8.6.112.86  # Rotating Exit IP: 48.217.92.166 -> 48.216.220.164
+0c49c0e485447361695acd1c4097b9593cda500ba20a4850ed49ca2c9acd89b7  # Rotating Exit IP: 48.217.92.166 -> 48.216.220.164
+188.114.96.252  # Rotating Exit IP: 48.217.92.166 -> 48.216.220.164
+59c11e6feedfbebf53cd417871964e758af3d877e8e3949ad786beac8ff8253a  # Rotating Exit IP: 48.217.92.166 -> 48.216.220.164
+188.114.97.82  # Rotating Exit IP: 48.217.92.166 -> 48.216.220.164
+6205eccf9ea788991183a8a7b01daf124b5425478760b8eb81f2e9b5e8436d50  # Rotating Exit IP: 48.217.92.166 -> 48.216.220.164
+aaaaaaa.333333331.xyz  # GreyNoise: Internet Scanning Noise (unknown)
+8ca86ff670bb22e6e75f90d65f5adfa27ee713fb74668a4f594620221ae823bf  # GreyNoise: Internet Scanning Noise (unknown)
+154.31.114.162  # GreyNoise: Malicious Activity
+a692898f6a811b5d1ceb0ccb5bde4861a121008b694170ab56a1cb1b0ae6b714  # GreyNoise: Malicious Activity
+n9.20260926-0x.ccwu.cc  # GreyNoise: Internet Scanning Noise (suspicious)
+6a85ffba77671ce4f03d11be0cac7a0e4c9af7d5284e426cc54290b779d6329e  # GreyNoise: Internet Scanning Noise (suspicious)
+188.114.97.241  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+4ab499f83af533d3242667ee358b6846b3e39aa6cc0f677dc482e73a8934154f  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+aaaaaaaa.55-p1.kdns.fr  # GreyNoise: Internet Scanning Noise (unknown)
+a681b7bdcc7b07d608a883fa2989ad9b2ad408f0123c1d824f177a0fcf19baaf  # GreyNoise: Internet Scanning Noise (unknown)
+fl.tsukicloud.com  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+cb94d3fe6db992265fc6b5b9fd6cf7965c7bbe1e4308533d1c64f94c48edfde3  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+mev3.pixel-static.com  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+308d8c28955ffd426c1897b4f88c16f626a382556e0527f4b5fe072237db3095  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+201.34.151.2 # hygiene: entry_blocked_country:RU
+u3.000000801.kdns.fr # hygiene: denylisted_domain:kdns.fr
+frame47.northcreek.top # hygiene: ws_transport
+t4.x99999999x-o.kdns.fr # hygiene: denylisted_domain:kdns.fr
+rrr.260920-006.ccwu.cc # hygiene: denylisted_domain:ccwu.cc
+sub-edge-15-1g.whitenw.net # hygiene: entry_blocked_country:RU
+185.86.145.55 # hygiene: entry_blocked_country:RU
+u1.0k0.ccwu.cc # hygiene: denylisted_domain:ccwu.cc
+151.241.19.41 # hygiene: protocol:vmess
+cedar74.tidecanvas.top # hygiene: ws_transport
