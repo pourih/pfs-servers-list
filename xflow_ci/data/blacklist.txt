@@ -7277,3 +7277,115 @@ pol.vernavpn.ru # hygiene: denylisted_tld:.ru
 72.56.8.47 # hygiene: ws_transport
 87.121.82.38 # hygiene: unknown_exit
 leviko-jp2054.shopingggg.ir # hygiene: protocol:ss
+196.240.7.3  # Banned Google Region: RU
+02b0f3843fe7656f5f7782d0ede78e976d9da652dc9d141f9992f2e5f7a8c7b6  # Banned Google Region: RU
+178.17.53.51  # Banned Google Region: RU
+1bfebbcae9f47aeabeb177fc108248c0b3f3163061f73d2a13886847ee4d9b24  # Banned Google Region: RU
+vellum.filnex.baby  # Banned Google Region: RU
+9c1f14375f0a5759b9c9c1edd7206e7ff9ff50f3f13608358396de8fc073c437  # Banned Google Region: RU
+riality-germany4-cc.gamelip.ir  # Banned Google Region: IR
+29684462441f215bf3838ccd4074988955356d5e93ba488b395192834e8d7014  # Banned Google Region: IR
+84.32.52.10  # Banned Google Region: RU
+7bb4804b963b21a0ccd49fbe0ea045ef37a7e533d7b9c0140abf2f21be5eb6a3  # Banned Google Region: RU
+84.75.64.154  # Banned Google Region: RU
+f0133b39b59b7656c87db85c46e46b32a6cf80a7399713f9f43b460a76e53d60  # Banned Google Region: RU
+95.129.236.121  # Banned Google Region: RU
+b7f5ee6d3cc5c9eb01c141d6be4e5187fa0a0ab705c174916905fa4e39eb49ab  # Banned Google Region: RU
+leviko-fi8835.shopingggg.ir  # Banned Google Region: IR
+af6b6e915b1ffd712ec41aa4e96c908716801f528ed95faa99f8448b77a8a71f  # Banned Google Region: IR
+cgrjo2.travelblogday.com  # Banned Google Region: RU
+adfb6197d7db47d3b8a080417dbcd645bdfa8ecd0a04c46b1bc4b4c6ad5232bb  # Banned Google Region: RU
+3642abt.pl4.hopnode.icu  # Banned Google Region: RU
+ca94d8d425e3e6ba24f0f7b5798e082b338b784a097c69f21200cb496591fa3e  # Banned Google Region: RU
+104.168.249.36  # Banned Google Region: RU
+419b9804155548101c3eab1fa2b6fb1db3968164a318c68f97b4e5942d6e0efb  # Banned Google Region: RU
+sos.v4.rnpteam.com  # Banned Google Region: IR
+acacb9b45074723959324dd61698a496b05eb34be96ca23dcdf25ea0509559d1  # Banned Google Region: IR
+130.49.189.27  # Banned Region: RU
+817774cdd2083a3a1010e85b04f5e50b7c97cde129fccc7a7a479edf27ac8587  # Banned Region: RU
+vl.029.node-for-bigairport.com  # Banned Region: HK
+46de7c67dc49e12215d7e49cad10e9e84304c4c90532f3ab1f281d745fa4f3cd  # Banned Region: HK
+vl.004.node-for-bigairport.com  # Banned Google Region: HK
+3116f71a3dc74c3842662c4e9bf472b8491b334823def8fe96441f7981f2c353  # Banned Google Region: HK
+static.191.66.222.5.clients.your-server.de  # IPv6 Exit IP: 2a01:4f9:c018:3e16::1
+c147f1cd4dd845a1d279488d426ac09f137dd77e36873efd60acf59f9c232bcf  # IPv6 Exit IP: 2a01:4f9:c018:3e16::1
+52.84.222.33  # IPv6 Exit IP: 2a01:4ff:f0:86d0::1
+d59f7c751fc52b3452d751f331243aadba79cfb0715865ab15561e9ca04f201c  # IPv6 Exit IP: 2a01:4ff:f0:86d0::1
+104.17.116.71  # IPv6 Exit IP: 2a02:6ea0:c501:3568::19
+9d8f878da284e8f7c9a609b684dab1fdd041a1d122af61c1972a68e89d8c07be  # IPv6 Exit IP: 2a02:6ea0:c501:3568::19
+fa9ce0f98d99193c2acf02ab82ac9730a9ee7d923468216d544b74597ef915a4  # IPv6 Exit IP: 2a02:6ea0:c501:3568::19
+188.114.96.204  # Rotating Exit IP: 52.156.141.243 -> 48.217.92.166
+19a9862276a9c23b3a9f76705c9f06fcf9e1e61c5ca59329baabb898f1a35c19  # Rotating Exit IP: 52.156.141.243 -> 48.217.92.166
+8.6.112.153  # Rotating Exit IP: 52.156.141.243 -> 48.217.92.166
+5a3b69de7a2a9129c9c0bf17db849665eae569c98981016076ee771651ea4451  # Rotating Exit IP: 52.156.141.243 -> 48.217.92.166
+8.6.112.104  # Rotating Exit IP: 20.65.253.196 -> 48.217.92.166
+3f4c19ba00ca8bd0a9ffab09554fa9d714effd47372fa3733eb86b73d8d693b0  # Rotating Exit IP: 20.65.253.196 -> 48.217.92.166
+162.159.195.181  # Rotating Exit IP: 20.115.213.2 -> 48.217.92.166
+78ff0f3671b9333536c3bded08b0d096ee400bcfa7aa138e0b2b999876c39dc9  # Rotating Exit IP: 20.115.213.2 -> 48.217.92.166
+188.114.96.94  # Rotating Exit IP: 20.115.213.2 -> 48.217.92.166
+e359dadbc85cb798824a6831d4860e02e85d9e3b73f27592e21dfc61ca9153de  # Rotating Exit IP: 20.115.213.2 -> 48.217.92.166
+8.34.70.101  # Rotating Exit IP: 3.42.157.112 -> 48.217.92.166
+37b1ddc160da154ff058c676d69361c4d4fcd4afde371e1be026f363d3d9ae46  # Rotating Exit IP: 3.42.157.112 -> 48.217.92.166
+188.114.97.212  # Rotating Exit IP: 40.81.7.231 -> 48.217.92.166
+48c1d1aa17405c0a0b00efa285f17625bf364391626da862067af62e220da438  # Rotating Exit IP: 40.81.7.231 -> 48.217.92.166
+188.114.96.78  # Rotating Exit IP: 40.81.7.231 -> 48.217.92.166
+ce8c36bc788506d99d93cf352378c2b79e38cbde9614ded07f38b3fce8da960a  # Rotating Exit IP: 40.81.7.231 -> 48.217.92.166
+162.159.195.9  # Rotating Exit IP: 20.169.95.138 -> 48.217.92.166
+03b2b91aaecdf9c2814a8ae0fc0a4fb79ebf008888f3e63bfd359e90a3c25cf4  # Rotating Exit IP: 20.169.95.138 -> 48.217.92.166
+162.159.195.178  # Rotating Exit IP: 145.132.103.32 -> 48.217.92.166
+729f96bf41d3e815f8d6f57d7c2198ce19731450214a3c402bc07b07d31c56c6  # Rotating Exit IP: 145.132.103.32 -> 48.217.92.166
+8.6.112.55  # Rotating Exit IP: 172.212.228.232 -> 48.217.92.166
+4e120149ad0e59eeb48dca7fa97631471db74680c8144072666cdeab52521e0c  # Rotating Exit IP: 172.212.228.232 -> 48.217.92.166
+188.114.96.147  # Rotating Exit IP: 68.154.116.79 -> 48.217.92.166
+9234ca2b90cd944436d6c772fe687e13685a8cd4db7f8e12bced6fd42f29459d  # Rotating Exit IP: 68.154.116.79 -> 48.217.92.166
+188.114.96.174  # Rotating Exit IP: 20.64.175.27 -> 48.217.92.166
+b5fd4e352a4f46641f0e8c88765aefc4cd402ff522fc368e18262168b94cb9d4  # Rotating Exit IP: 20.64.175.27 -> 48.217.92.166
+188.114.97.205  # Rotating Exit IP: 3.42.157.112 -> 48.217.92.166
+a4e1f99e4d88d3472c7868f53517b6da2ec3727d577312edabaaa22abb6cb3be  # Rotating Exit IP: 3.42.157.112 -> 48.217.92.166
+8.6.112.231  # Rotating Exit IP: 3.42.157.112 -> 48.217.92.166
+d0f418b5a12280e6cd63f8cdd965cc02622cd4b6d16bfbb2dbea85bddd134200  # Rotating Exit IP: 3.42.157.112 -> 48.217.92.166
+8.6.112.78  # Rotating Exit IP: 172.203.214.183 -> 48.217.92.166
+4ad0b092e27c5cf6b750076acb12a8bbe97daa72fb79b6f4d9fb28674f49cb2f  # Rotating Exit IP: 172.203.214.183 -> 48.217.92.166
+168.110.21.56  # IPv6 Exit IP: 2603:c021:8025:911:0:e183:6a21:6536
+325f3f5d466acd8948e5397b4f5a0d20810f54a09ed399e25bf928f1fa92b99e  # IPv6 Exit IP: 2603:c021:8025:911:0:e183:6a21:6536
+104.17.169.13  # GreyNoise: Malicious Activity
+ba14d6d8bcd31aa1e585f8d19ff1ab711fa3b869d65b2d03bae2b11687c29f23  # GreyNoise: Malicious Activity
+b2.c0-8.ccwu.cc  # GreyNoise: Internet Scanning Noise (suspicious)
+3ff2ed0baf35d476db0f31b0360ecc6fc474ef0e3ae2388c760288e93aec3fc0  # GreyNoise: Internet Scanning Noise (suspicious)
+162.159.195.172  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+57de420e476cb4ca6b52412407814e39932299ed85d63e3f8b1d989a5f2feae8  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+188.164.248.143  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+67333322410c5b8933e38002b40ac1252be366fe85dc30ef32a7fc975d3d1684  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+leviko-br4224.shopingggg.ir  # GreyNoise: Internet Scanning Noise (suspicious)
+a6249f7f031e01b4bec6c43b0b79cf12059054b165a20c0840952f4756f5947e  # GreyNoise: Internet Scanning Noise (suspicious)
+static.231.249.109.65.clients.your-server.de  # GreyNoise: Internet Scanning Noise (suspicious)
+d97c253b3f66c26f52eb9f010fb9c74823fdc804f374efc16b3ef1ae394f834d  # GreyNoise: Internet Scanning Noise (suspicious)
+vl.001.node-for-bigairport.com  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+10640fc457ea1f099921a379fa860ca8c2a77fa931e35c3d5bf345b415ff1a78  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+40.123.248.115  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+ce4d07db1a4ae0dee49add5c6df3fc516f1773542aa34b71fe094f3354876ca3  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+79.182.72.239  # GreyNoise: Internet Scanning Noise (unknown)
+3ff8835b8eb93fb532c3166fe0da0b2f5e14fd06bf8c5a970c56783dd6445980  # GreyNoise: Internet Scanning Noise (unknown)
+163.128.98.104  # GreyNoise: Internet Scanning Noise (suspicious)
+476669e53df18cfca0ad639f63c7e4e7b91f58580ccc5aaa696bc97155b8c161  # GreyNoise: Internet Scanning Noise (suspicious)
+66.90.116.78  # GreyNoise: Internet Scanning Noise (unknown)
+3c4d3c1927bf9f60851030e8ec23631d27b077149945427881da6064c3ebf280  # GreyNoise: Internet Scanning Noise (unknown)
+vl.028.node-for-bigairport.com  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+dc4f0b9a0fae46124dcf33aff5f48889e733e484b7893640244e8fcb0cc3a933  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+vl.027.node-for-bigairport.com  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+6f689cf1ac54559f5ec165c668fda48efdb8c1a7ee0dc1717175d9499156b240  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+vl.030.node-for-bigairport.com  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+04f6ce4cf83e7da0f270e3962253e978e0cd825ce27d62ec2e9c21ce86ef285c  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+nl.tlsov.pro  # GreyNoise: Internet Scanning Noise (unknown)
+c6362a810130518b0cb1e1551596ee28bf0dbd90fbfebdb7c155dbb3d8d18ac9  # GreyNoise: Internet Scanning Noise (unknown)
+vl.026.node-for-bigairport.com  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+fb0964da5c8f3a3a33eeb0cdba4a2c57b100f77e34dbced649c74c90e78d8a09  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+vl.005.node-for-bigairport.com  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+685c28ee3b4eafeb73a1292a3fef6d9d5d6c2bfa1f2a55c5d0002d38b60ed75b  # GreyNoise: Suspicious Hosting (Business Trust Level 3)
+109.71.245.128  # GreyNoise: Internet Scanning Noise (unknown)
+30acfcb14382cd518c771c81ca45e1dfb12fa5927d79250d4aaca7483000a0c8  # GreyNoise: Internet Scanning Noise (unknown)
+2.27.202.110 # hygiene: entry_spamhaus_asndrop:AS219337
+pl3.omgcloud.ru # hygiene: denylisted_tld:.ru
+201.58.189.223 # hygiene: entry_spamhaus_asndrop:AS219337
+ridge79.harborlinepress.org # hygiene: ws_transport
+146.185.242.74 # hygiene: ws_transport
