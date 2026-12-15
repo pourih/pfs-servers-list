@@ -29,6 +29,10 @@ fr-gra-ovh-01.cccpbot.fuck-rkn.xyz
 178.105.254.165
 38.76.150.25
 assets.lvregina.top
+38.121.43.108
+82.148.230.250
+82.148.230.249
+31.58.212.10
 
 169.40.42.168  # Banned Google Region: IR
 95619a1636baa3b149c6866dc64e9d29dbcf803b6561c721a0c54a0af176d085  # Banned Google Region: IR
