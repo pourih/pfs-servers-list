@@ -1051,3 +1051,95 @@ d5.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc # hygiene: unknown_exit
 164.37.224.51 # hygiene: blocked_exit_provider:global connectivity solutions
 172.67.217.240 # hygiene: ws_transport
 82.38.31.199 # hygiene: protocol:ss
+38.145.220.193  # Banned Google Region: IR
+2ec177a299fb89626bada584805ec8a7d0a308ed1eb59afe3db1d1b54e34e57a  # Banned Google Region: IR
+193.29.139.147  # Banned Google Region: IR
+3b62173d379bfc40565466101de54d1f76f30c572e87b6d4e0f41ddeb2ab0ce6  # Banned Google Region: IR
+172.64.80.1  # Banned Google Region: RU
+53dd22233dba58a8f3f3e0a6e331df845ca856e2d01434346960eec671c0979c  # Banned Google Region: RU
+82.38.31.194  # Banned Google Region: IR
+8c91d5b923620cf844c226f08ae20a8500ce20c05daedaa786106b8ff73cf067  # Banned Google Region: IR
+141.98.101.178  # Banned Google Region: IR
+12bf626aea0d0455d52592b7e932808d43c74332b2146a92a819030099dbcee8  # Banned Google Region: IR
+82.38.31.192  # Banned Google Region: IR
+eaafe59dce206f5b48cd18985dcb519d125ee66cfcfa06349b88d28ca78e6716  # Banned Google Region: IR
+184.174.69.147  # Banned Google Region: IR
+de38bcb9958e0ca36c35c0594e9fc391478df1ee23ea63aae41641a4f1fda970  # Banned Google Region: IR
+172.111.146.64  # Banned Google Region: IR
+e1cc7155c36275c0b211bdda954df53260aa816a7a2716da2bc1490aecfb8fea  # Banned Google Region: IR
+cz-next.mediastvor.cc  # Banned Google Region: RU
+f6cde7d2573e6f03bba32dca4ceb2786099d8ca8560d9e7c6580f2ff2c906349  # Banned Google Region: RU
+91.107.191.188  # Banned Google Region: IR
+3e94973ae4617de3efc6d300a76c20b8008b3599859967b148d7fbd1f8058ee6  # Banned Google Region: IR
+195.123.221.36  # Banned Google Region: RU
+ec6c9a52fb5d38c67c444e4213bcfe823da1ceaefe15dcba25f69098e3f7927c  # Banned Google Region: RU
+leviko-de6323.shopingggg.ir  # Banned Google Region: RU
+32aea349536dedc6ff3bd812bd58f65d1bb6f1d726b9c349d641ea581aad1ac8  # Banned Google Region: RU
+uk01a.anyco.vip  # Banned Google Region: RU
+70646aa8ccd7359508ed19ac63bc64c289a4f6adf4c69326887e12a629a8a05c  # Banned Google Region: RU
+82.38.31.195  # Banned Google Region: IR
+6fb3a0034e2e83c7a44f5e60acfd56748056b06eb9b335ca50d76d257d2aa248  # Banned Google Region: IR
+fi1.detectivegame.world  # Banned Google Region: IR
+8ee0d4476c4d6bb90fa37949f082217a5afa89d62295083ad857b2c7f2cd0f56  # Banned Google Region: IR
+177.3.216.57  # Banned Google Region: IR
+4fc3650744cec6c0d7d1a3d22caf6fa443cf0c1068430921947f25a6370cac42  # Banned Google Region: IR
+road.balding-lenin.org  # Banned Region: RU
+16cd8a488e92c83757d61ee8f8dde56fa22d58a7041eb58896d3cf980c20b437  # Banned Region: RU
+31.76.30.224  # Banned Google Region: IR
+de6935b0f5b8eac3c6b0f4d0aadff4fadbee1e8fe11d105b27fe82e69e5d8cd3  # Banned Google Region: IR
+185.53.143.115  # Banned Google Region: IR
+ba4067b87259f847847d71df3deef6c2b890d707f9b0245296bb58e4bf73946a  # Banned Google Region: IR
+leviko-cz5462.shopingggg.ir  # Banned Google Region: RU
+4783cc2583285706e82f37522d05d69423cb682d35aed342876e561fa4142ead  # Banned Google Region: RU
+72c566x.pl9.pellwick.top  # Banned Google Region: RU
+9ddf30fc5b67835eaaa1bc0fa94ac44231dbe6b0b8db643f27f515df9a9d7fd4  # Banned Google Region: RU
+82.118.16.187  # Banned Google Region: RU
+e7d67245e6960982412654c3efd84c837cfffabd1f8980a499dfaf8cdee06f59  # Banned Google Region: RU
+172.67.118.45  # Banned Google Region: RU
+dfac1557bc0a8c8da3cc28db6c7d665c322fbd20e29c69c804d5aa51fb6eb61e  # Banned Google Region: RU
+213.156.159.89  # Banned Google Region: RU
+07749c2b6dd8201aab37ecdc60e943cd317b91432a2508758ef736ce78bc2823  # Banned Google Region: RU
+209.97.150.167  # IPv6 Exit IP: 2604:a880:800:c1::17c:9001
+c0cdedc91c21ee6bd741d74011978fc460e8328f09366e3e6a0e22e6aaab618f  # IPv6 Exit IP: 2604:a880:800:c1::17c:9001
+152.53.239.182  # IPv6 Exit IP: 2a0a:4cc0:c0:638f:44c5:f8ff:fee0:b1a
+5e61aa419ade10f26d25a6ddfeccc6839fb6aece4c59836e342f1999f893e710  # IPv6 Exit IP: 2a0a:4cc0:c0:638f:44c5:f8ff:fee0:b1a
+5.222.78.79  # IPv6 Exit IP: 2a01:4f9:c018:acb4::1
+14c97d289f8f668cd601c530afa1d7921b155ec0c64ce92dbce7c28d03e0a6cc  # IPv6 Exit IP: 2a01:4f9:c018:acb4::1
+188.114.97.4  # Rotating Exit IP: 68.154.4.148 -> 20.83.206.117
+4e6f3c442bea74b0cb1fbd5cd1dba8596106a56e0652e3b20f268c8edc840f5d  # Rotating Exit IP: 68.154.4.148 -> 20.83.206.117
+8.6.112.170  # Rotating Exit IP: 20.55.145.151 -> 20.83.206.117
+b74b1f4469715d6fb0c23188ce657fa55672808058ea4cea457a2690e46b730c  # Rotating Exit IP: 20.55.145.151 -> 20.83.206.117
+188.114.96.57  # Rotating Exit IP: 135.232.232.43 -> 20.83.206.117
+838581da4da4f997af07f871e57c8d4635ffcbe7847d080619527126f3cf405e  # Rotating Exit IP: 135.232.232.43 -> 20.83.206.117
+162.159.195.139  # Rotating Exit IP: 20.55.145.151 -> 20.83.206.117
+6c7687a6211a4677aa449445836f3d73d0a51df558a796f2974280169d9a7fa2  # Rotating Exit IP: 20.55.145.151 -> 20.83.206.117
+162.159.192.11  # Rotating Exit IP: 135.232.232.43 -> 20.83.206.117
+87e1f508c23d3f83e40eea329641160c3f29bd4821640894f8f5aa671d9d6860  # Rotating Exit IP: 135.232.232.43 -> 20.83.206.117
+95.215.201.18  # Rotating Exit IP: 95.215.201.143 -> 95.215.201.142
+9997bce347d91397b5a38bf580c1d0673a934602b484079685c03e242305b46c  # Rotating Exit IP: 95.215.201.143 -> 95.215.201.142
+178.93.212.233  # Rotating Exit IP: 198.1.233.235 -> 198.1.233.231
+b27741312ccf8857f63473f95f4196f334ee0d682806c6560588087992b4173c  # Rotating Exit IP: 198.1.233.235 -> 198.1.233.231
+178.83.114.53  # Rotating Exit IP: 178.93.171.53 -> 178.93.171.51
+20b7b586683d529cdd3e18d25e540585710f307558d4b09461928483a8083f83  # Rotating Exit IP: 178.93.171.53 -> 178.93.171.51
+137.184.89.151 # hygiene: protocol:ss
+8.34.70.77 # hygiene: protocol:wireguard
+172.111.36.123 # hygiene: protocol:ss
+38.22.17.139 # hygiene: protocol:ss
+38.22.17.214 # hygiene: protocol:ss
+149.88.107.51 # hygiene: protocol:vmess
+67.220.85.46 # hygiene: protocol:vmess
+57.128.249.250 # hygiene: protocol:socks
+169.58.236.100 # hygiene: ws_transport
+82.38.31.185 # hygiene: protocol:ss
+169.197.142.22 # hygiene: protocol:vmess
+194.238.79.86 # hygiene: blocked_exit_provider:global connectivity solutions
+104.26.0.1 # hygiene: protocol:vmess
+u9.0k0.ccwu.cc # hygiene: denylisted_domain:ccwu.cc
+a67a39g.us12.safetunn.shop # hygiene: cross_continent_mismatch:EE->US
+38.110.1.246 # hygiene: protocol:vmess
+08027.sdwan.digitaldashcloud.com # hygiene: unknown_exit
+news.bushyjenz.cyou # hygiene: protocol:ss
+162.159.128.113 # hygiene: ws_transport
+cloud-de04.dynv6.net # hygiene: denylisted_domain:dynv6.net
+150.251.113.34 # hygiene: entry_spamhaus_asndrop:AS215311
+158.178.239.36 # hygiene: protocol:vmess
