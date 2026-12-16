@@ -1,1 +1,605 @@
 
+199.195.254.136  # Banned Google Region: IR
+3b8be0b2c933a5ca9e2a908dafac77984dfaf8aa45b784c71dc9a51484cb8d94  # Banned Google Region: IR
+200.102.179.179  # Banned Google Region: IR
+3bcbb302fb576d6922dfe95babde587df55984a858faac2d0732442f2c3cec63  # Banned Google Region: IR
+107.172.18.132  # Banned Google Region: IR
+2a1374a91354985854f6bdc74d9ff8600722cf2c94da4d6b94491c257251e57a  # Banned Google Region: IR
+148.135.86.162  # Banned Google Region: IR
+78ff9717aa3cbb880bb1363100297a72b877048f7a85b7d0b242b166cd77145f  # Banned Google Region: IR
+154.9.249.77  # Banned Google Region: IR
+923601a8bfecf5cf7d898084ef5b8c6d8f7b14af0ba9e5f8cffe56723fdef2fc  # Banned Google Region: IR
+151.101.1.242  # Banned Google Region: IR
+371f4b6b2d1543919e1e07293a8c5c7de89f87acf757e4836318df71d4133f66  # Banned Google Region: IR
+5.161.29.23  # Banned Google Region: RU
+f9e2c594c5942bff8bb83d99804698034bf6faf7efaec6065400fdd24f12bf3a  # Banned Google Region: RU
+109.104.152.88  # Banned Google Region: IR
+61aa426a0e830eb85ad870a15998fdff3d31ee46619e526f8932c26f927d67aa  # Banned Google Region: IR
+149.40.57.135  # Banned Google Region: IR
+ea8e1f1cf42b6b09cccf363c716ec3f525d028ac3ed4c2fa6c9171060cfda4fb  # Banned Google Region: IR
+67.159.56.5  # Banned Google Region: IR
+0a1675e17e5bc46ab7f879dea66ed35793b78c01e520a2adc6b539ddaf60306c  # Banned Google Region: IR
+198.244.201.129  # Banned Google Region: IR
+2b43eab3db0fad04aafcc523b509d3803bd457dfb0c6803d2381d83687da394f  # Banned Google Region: IR
+82.38.31.66  # Banned Google Region: IR
+0261759055f63c269ae408ccd7b242815e24fc3df66a22c419a49e06ae41d6f0  # Banned Google Region: IR
+23.162.152.245  # Banned Google Region: IR
+8b0ebbbd9faccf91f1a497f5f5408de9efe13a70ef31f9e800498bea5d3004d4  # Banned Google Region: IR
+141.98.101.179  # Banned Google Region: IR
+7fa0ce8e7fce8a7b3ad0b1b8df594dddc348ea5a76237370057bed8c78ae0e69  # Banned Google Region: IR
+141.98.101.181  # Banned Google Region: IR
+fa4d454fab8b784be87ad6acad6c92806b06e5789b26970e209785af93ea9779  # Banned Google Region: IR
+193.29.139.235  # Banned Google Region: IR
+00c26738f858c44650c473bd93766a4e7066e9185eb2df2bbb475cf0e3d360c6  # Banned Google Region: IR
+82.38.31.48  # Banned Google Region: IR
+7c449849a23214dc44a30e63fa53d628f87a8c630f59b832027ab43110ae8da8  # Banned Google Region: IR
+82.38.31.212  # Banned Google Region: IR
+8e4a88b219294583c9c5bbc63142e15ef6c235f110bed676289e949294c5ae3a  # Banned Google Region: IR
+23.166.88.127  # Banned Google Region: IR
+d5b7eef2f2ff84530c2f973aee28d8f2c9a64d8aa8307959a78745868826557f  # Banned Google Region: IR
+82.38.31.193  # Banned Google Region: IR
+8b51c651601802e4ba7607fe35f4c2ced55ba118ac79cecf179e18670dfe3f0a  # Banned Google Region: IR
+198.244.202.215  # Banned Google Region: IR
+7fbce76f77a1eb41e2fcd0277ddd0f520b7bec34cda9e651ebb9eacf40cbd44f  # Banned Google Region: IR
+167.17.64.27  # Banned Google Region: IR
+5812fff5a5e4698720cdffc23bc1b9eeb80435e6752d3101348a3b493ea04b41  # Banned Google Region: IR
+82.38.31.35  # Banned Google Region: IR
+4dc1d716ae263d4b98daa994df4c141886cecbde1d23464fbaaa3d8b3b5c26a7  # Banned Google Region: IR
+79.137.99.183  # Banned Google Region: IR
+4b0011c5f659deb9253a668fbc2c66c7f4496baedc1d0b460149cd72c9065878  # Banned Google Region: IR
+82.38.31.189  # Banned Google Region: IR
+f0cccd6e0b3f4e3d0af272c2c7d2d2742f92e6264680268aeecb444b9c03252f  # Banned Google Region: IR
+45.159.13.9  # Banned Google Region: IR
+9fe7816571c98a823aaefe602aff8db9b22f5bc15c3b620907df4d21c9c036ff  # Banned Google Region: IR
+82.38.31.49  # Banned Google Region: IR
+51642d53b3af2f5ca1a350bbeeafc0d7acba02802358ef235294e90cdca92096  # Banned Google Region: IR
+185.164.175.81  # Banned Google Region: IR
+9276fc0e9827570a25e5d7a9c3c98c07de99efc0bb70d8c02b3d53f9fc9c1daa  # Banned Google Region: IR
+82.38.31.203  # Banned Google Region: IR
+54867f38a32d7078920c091e7b83403b8b4589c611bca754c4dfb90041bc858e  # Banned Google Region: IR
+141.98.101.182  # Banned Google Region: IR
+1e648ac870d7471b6d266b4cc08bf8501fe26bfb7e055eb6c3450f7af1c9e2b4  # Banned Google Region: IR
+82.38.31.157  # Banned Google Region: IR
+3723ec8f58f3add56e8734664ed29d70756006f8926b902a689579b0b7ec208e  # Banned Google Region: IR
+172.99.189.142  # Banned Google Region: IR
+2c651dce4989b43ab2f71e1a7d1826a7f0c018044a9a7f20172ffb437316e6d2  # Banned Google Region: IR
+8.216.6.223  # Banned Google Region: IR
+d2d1fb5eeaf147ece79995d93aac441a9de0e15e72ee9b414051a02f9dea1c2f  # Banned Google Region: IR
+82.38.31.213  # Banned Google Region: IR
+0c1e7aaf7c42d3045b62c613c64e306183bafb68cc18ee9f97641513c7759074  # Banned Google Region: IR
+178.83.185.156  # Banned Google Region: IR
+6fe022af446298153a5de381fa3f5f06470eb2aefb1ddbc6e58a3cb084a0fb37  # Banned Google Region: IR
+193.29.139.198  # Banned Google Region: IR
+7832dd39d827c3700d1b38a4d17253ee35e0423d17ea0706eee3cab615b70731  # Banned Google Region: IR
+82.38.31.162  # Banned Google Region: IR
+d76b670a4013d7bc42bc65366343758551e7985b2770d74f4e2ebef5ff1e0fd5  # Banned Google Region: IR
+82.38.31.216  # Banned Google Region: IR
+053623bfb638edc543f678fbece7530e6934a3dd8c27b98a6378273f1f033ead  # Banned Google Region: IR
+152.53.1.57  # Banned Google Region: IR
+6d0328227603c087770e685de43f9fa9238a474ab7e2858be23872e536f60ae6  # Banned Google Region: IR
+82.38.31.201  # Banned Google Region: IR
+259fe3bd2663f9f649b74b04113badfaba66b9a3d725fdad31d73c69dde1b099  # Banned Google Region: IR
+43.154.98.199  # Banned Region: HK
+6f8d91d447c79ed5b2cb7ed18959f8104642b1a8feb4165c8ef1865aa833806e  # Banned Region: HK
+57.131.27.21  # Banned Google Region: RU
+cc2897d9c563102ba578923085220c64f946c5cc3990a909ad46ac9adb12fc58  # Banned Google Region: RU
+9f99d73a10b2ceadf126bbd2c0078a174f9f68008824d61b4c3e9b6322658647  # Banned Google Region: IR
+51.158.206.34  # Banned Google Region: RU
+9f9cd48979b3947897cfb02e51bd3fd1c5d61629b272bc099ab1de0516123d33  # Banned Google Region: RU
+149.88.107.47  # Banned Google Region: IR
+73efd8b3709cff3697e32e87e9095cf4696a77c5b7f57d1adf828de7b8cec7ea  # Banned Google Region: IR
+46.105.222.155  # Banned Google Region: IR
+b25f3159523d6b024de73a7c444c16bb9530ec9e14cbc8623f3c7ef29eb345b2  # Banned Google Region: IR
+82.38.31.178  # Banned Google Region: IR
+fe54d079110a82bf79a6f2cb6a338da45dc20d9512605dd8c77620cd0f6bdcc5  # Banned Google Region: IR
+145.79.177.201  # Banned Google Region: IR
+19e2561fb27d37945923eaade9b5c0aaeec0a2659080cd8a5a6546adba1dfdb4  # Banned Google Region: IR
+82.38.31.184  # Banned Google Region: IR
+c6e5c73b932def954e76543f8f3613027425120db9a84afe717161efe954e580  # Banned Google Region: IR
+151.247.44.9  # Banned Region: HK
+2c1d1de7bc6bc4149813c03305f77b0f4ab2a19c4f499db50d059382d0f28e52  # Banned Region: HK
+45.132.180.236  # Banned Google Region: RU
+deb13b3b4558d2e76de416f6e4ce8c8f2594deddc53a85a74c7db9136a69650e  # Banned Google Region: RU
+79.127.184.75  # Banned Google Region: IR
+2f90c813527b4906dc12b49f57177fef79f6b161fbe28ede5baf54f3426bb549  # Banned Google Region: IR
+45.132.180.94  # Banned Google Region: RU
+b9090605602773c2323f9ef1484749ac2bb9fb41e4e1411662ca16d26f9c7eb8  # Banned Google Region: RU
+129.154.61.196  # Banned Google Region: IR
+252272dd789ad1699cafd2dc39a0d2e0a179b60be7b782016bb75cbea69dc687  # Banned Google Region: IR
+47.242.116.137  # Banned Region: HK
+c678c87c0283e5c9cc06977f541036b500c10b68f935554cea28b128f29360ce  # Banned Region: HK
+82.38.31.207  # Banned Google Region: IR
+b795972cc89267b9f6375b5765257920a9cc937fdfff37d08601b9a32b023cc0  # Banned Google Region: IR
+45.159.13.8  # Banned Google Region: IR
+8c3276a1df7502e0d8497fa2da36ca420ef1cfcba4fc13513b4d9da0abd46930  # Banned Google Region: IR
+189.74.106.200  # Banned Google Region: RU
+3b398460b541496d6085bcc85174826b2d9f872b0f7f375de446c6bc5d56e382  # Banned Google Region: RU
+140.225.208.61  # Banned Google Region: RU
+263a681c86f14675db0a9986b2ca325b4067442aa58bfa319421bf71055b2e84  # Banned Google Region: RU
+57.131.38.163  # Banned Google Region: IR
+68bbd20a2d187aa33e8f03f5451e3aaafe37f8997cb242f43c4436754ec1398b  # Banned Google Region: IR
+31.59.159.24  # Banned Google Region: RU
+5074cf4bec803e911e2558fc6339286aa60a3f00224538db2f2a7a0a7cdd3316  # Banned Google Region: RU
+79.176.255.9  # Banned Google Region: IR
+fc11814263fc36d914b3cc36f77a9fdf0651229dff39f49c1e1db877a3ee7c22  # Banned Google Region: IR
+151.145.192.109  # Banned Google Region: RU
+9e944b0467b763e2c0d2e521c2f6d5a1151f73d79a747a44d01de46a946dfef4  # Banned Google Region: RU
+mail51.hotservice.icu  # Banned Google Region: RU
+b8b43601dfe40c200613d71531a43c6022bd88b00f215e3555b767a8a8eecf44  # Banned Google Region: RU
+185.212.149.7  # Banned Google Region: IR
+ccae6c6b72dde52365c09b11f4dc8cefc50eaceeaada77da00e0b6219ef3b5cb  # Banned Google Region: IR
+85.234.91.98  # Banned Google Region: RU
+693d19d20f9f6912160387b069bfaef1de73f1583a878eb79fe7db2c0ee248ad  # Banned Google Region: RU
+31.59.159.31  # Banned Google Region: RU
+c57162bc5c69efba84a53a208bc7f743a30bf80454d695ddaf1f2c5e4fb25e62  # Banned Google Region: RU
+31.59.159.27  # Banned Google Region: RU
+2d9efb022aa1cec3d33757acda3b74d82e9cb2a424c5070274137a28731089b5  # Banned Google Region: RU
+91.92.155.128  # Banned Google Region: RU
+913e6ff56be6ccf95d790f4bed3290b80eb620ef1262595a17c070450fc76c5c  # Banned Google Region: RU
+43.155.208.90  # Banned Google Region: IR
+1e810a0f43e66ce31ff9df43d72a0bc4bc35172d55cecbf577e4ff2a3f13ab87  # Banned Google Region: IR
+178.95.224.6  # Banned Google Region: IR
+09e8c8009af33812e5da5460bdbec8b511c24f48f31e9b5e41a1c37173b5f475  # Banned Google Region: IR
+31.59.159.28  # Banned Google Region: RU
+298dc4fcbad20734648a4966b3a2c98dafa18f95791d4cb57acb5baf2ed43178  # Banned Google Region: RU
+217.60.132.14  # Banned Google Region: RU
+58e6dc6fe1c64c55de41e8dd372caa09e4081199655f0a8c7812e63d7a153276  # Banned Google Region: RU
+2.59.183.167  # Banned Google Region: RU
+17a5b8872680a8abfdb1291c63ce59f1b5d25d42ff3f990eddab01c611d68b80  # Banned Google Region: RU
+78.47.57.251  # Banned Google Region: RU
+2f872043b1d8f8ae66dc23a31fc474d32ffd5b267c0ea1cfbd6e9b3395d6f087  # Banned Google Region: RU
+nl-pool-rw-04.hpdata.click  # Banned Google Region: RU
+187105a6916dfe5a0dc3da7f912458b849f341ec4cd2f0e9040521d4244294db  # Banned Google Region: RU
+shopstars12.5gvpn.pw  # Banned Google Region: RU
+d543d7225b4aeb6f7d13474191208948137e06af4da120fd5b49a91875ba4e8d  # Banned Google Region: RU
+62.93.166.184  # Banned Google Region: IR
+d405637192643fa4bb29cfe0b9e4e83c798095cfa7b3c49e73fc58be15930191  # Banned Google Region: IR
+212.80.221.206  # Banned Google Region: IR
+a1b31191d4e0e1a46e40f52f9fa20e2875054c1d38a3231e85b5c81a68cdb2e7  # Banned Google Region: IR
+210.0.244.253  # Banned Region: HK
+e11dadfbe4418acfb89736ecacde915859f1556aead037b6bb0ba4abf21e89ec  # Banned Region: HK
+151.247.44.8  # Banned Region: HK
+8a545c00bff3d7c5a3a0ec243c0d9944d257f10922f9d1ba6ec16e021698bedc  # Banned Region: HK
+196.196.203.58  # Banned Google Region: RU
+b40dde1462888e23da3f0aa18417ec7d9bd7df5c15aacda2dd6053ade115a08e  # Banned Google Region: RU
+dashboard57.hotservice.icu  # Banned Google Region: RU
+d98b792b7fce4eb7af81c9f43014e02344a33dfbaeb24b118c7bf8e14fd4153e  # Banned Google Region: RU
+151.247.44.7  # Banned Region: HK
+795e0cdb52085e446be3c21663c1506fa5396224e37fb45ce16892c3870ec2a9  # Banned Region: HK
+151.247.44.6  # Banned Region: HK
+83886f9c9be8780853dc39c26d9598716d0d5f1b9ca9a131bc97a624d565ffc1  # Banned Region: HK
+31.76.249.241  # Banned Google Region: RU
+d7ee2ef87de94647b7bc0fd6f9c70de0736d61c872ddc72f9d1f57ffb4ecaf75  # Banned Google Region: RU
+leviko-de0928.shopingggg.ir  # Banned Google Region: IR
+0080e93cebc2ad65c691cecf2ae77697be42a5725a0eef9b80e95fdb973d4adb  # Banned Google Region: IR
+140.225.209.132  # Banned Google Region: RU
+985436b27f992430f931f8f89a4398d8f7cae6ce04143655d397880404b92f60  # Banned Google Region: RU
+88.218.42.25  # Banned Google Region: IR
+c1045bfd009f0e4087aea8be3322326cb5fa9748d94c61d016008d4460302963  # Banned Google Region: IR
+de1.forestvip.ru  # Banned Google Region: RU
+3d7ecc4dd2e856db4fc60a5c9071213a5c68cc2ce2cf6b8ef6428f196dc98c4b  # Banned Google Region: RU
+45.135.228.80  # Banned Google Region: IR
+d3dd0131629919999e81b1d22f8f65dec302bbb49c49957cc09d6c67d4d17bd5  # Banned Google Region: IR
+48.102.170.30  # Banned Google Region: RU
+f3ffaddbdfd4dd0eddd232464ba2d5c759a0abf1db766ab1db72388c2875a866  # Banned Google Region: RU
+gmb.khinikadze.com  # Banned Google Region: RU
+1caf4484ad0dcacce8dc3f8d8bc326f99b5f3c9b2d83bd18449532ca4bc463c6  # Banned Google Region: RU
+pl2r-a.hpdata.click  # Banned Google Region: RU
+6195d7cef4845da1dda7f3596e92d5e227c90f28e49a46234f50ca978204b54d  # Banned Google Region: RU
+walletcentral.newbuzideas.org  # Banned Google Region: RU
+71408b697b2c37c0158111f046b1e5bdad0c6b5884383bf5f12a94d07b790056  # Banned Google Region: RU
+123.31.38.177  # Banned Google Region: IR
+6d6937907fbe678f1f9619646269ce53341bb99508d412ac7ea4170bc645df72  # Banned Google Region: IR
+66.90.116.78  # Banned Google Region: IR
+3c4d3c1927bf9f60851030e8ec23631d27b077149945427881da6064c3ebf280  # Banned Google Region: IR
+163.128.99.186  # Banned Google Region: IR
+74b8eeaf1ff4b3073368d472f2b544052597af23ab1d64b145fcb3148970634b  # Banned Google Region: IR
+136.234.20.134  # Banned Google Region: RU
+17dbbd8e7417f171bab75a7df24c23bc870ed30841f27e9d7b2cb017c2ba6d27  # Banned Google Region: RU
+182.255.94.9  # Banned Google Region: IR
+1ac6ed1850f7b336e3b6dfc3fa426abb5284e0fbf965a54d986057bf8481c901  # Banned Google Region: IR
+5.180.47.24  # Banned Google Region: RU
+8257f035df7bba8fa03fc975c1cac6e6ec584f7eda074db1775a841d517022eb  # Banned Google Region: RU
+p1real5.greewebservices.ir  # Banned Google Region: IR
+d9b06f8c433433cd6bd7c1e1f91d9beaa1ee0521a7f5aeac2fd86bcc8f44997b  # Banned Google Region: IR
+gm.omgcloud.ru  # Banned Google Region: RU
+67e2fd5a4f595896ec669cd843d73b327788030b10d724475d08cfdba8b0429c  # Banned Google Region: RU
+45.132.176.59  # Banned Google Region: RU
+47ca506292597009c1622fa9da908a9118e2d1eddcd4bde13728f21be76cd22b  # Banned Google Region: RU
+deployraven.videostockmarket.org  # Banned Google Region: RU
+b580e02870bf1ec33a599f0e271725878d6a655f7370c2a8fe406d5516314b30  # Banned Google Region: RU
+213.176.92.148  # Banned Google Region: IR
+00466119c3d911aa5e60759ed626e52007918505e4ea853a05e20ce797ea5e22  # Banned Google Region: IR
+p1real4.greewebservices.ir  # Banned Google Region: IR
+1b0b912f8c53493e0187ce8d644cb420b480f448b61b0c1054b99f3cfb55704c  # Banned Google Region: IR
+0dbe20t.pl9.pellwick.top  # Banned Google Region: RU
+4bc8de3a9b66512abfeb802c096746bccdd602a7e6fb39ade58fb48894649017  # Banned Google Region: RU
+ge.eclipsecore.is  # Banned Google Region: RU
+9f4bd9caeccb5c9a801f30edcbf7f745186ff32b57980c672e914f2b089fb881  # Banned Google Region: RU
+lesson7.schoolpizorbz.xyz  # Banned Google Region: IR
+24f50872415f537505647f74f4b37433de744526353df2dc8a6e9c27203bdf5c  # Banned Google Region: IR
+191.217.217.169  # Banned Google Region: RU
+249051bb98b21a6417aee25f768a06cb6d007762cb61f3498f2a7fb9e96d98e4  # Banned Google Region: RU
+p1real2.greewebservices.ir  # Banned Google Region: IR
+8368c1cd09bd1614932a16702902038fe513075a3faebaf0e62cb43f1dcf1250  # Banned Google Region: IR
+p11real1.greewebservices.ir  # Banned Google Region: IR
+83a5180134f56b1d1dcb3355f456878840655f053c1b612a12d65d8f052b9f0a  # Banned Google Region: IR
+support.sber.work  # Banned Google Region: RU
+05502ad6076369530350993e270503bfe083d6fdd5ca2be131af21254aefdef2  # Banned Google Region: RU
+p11real2.greewebservices.ir  # Banned Google Region: IR
+053efdb5ea2f486a29a1b3709d4bf51c1b196e7810df49d43fc3f9943b27b641  # Banned Google Region: IR
+185.178.208.167  # Banned Google Region: RU
+7aed3466d3d8e45d2f3e1034527a59d350a76aee5a86250d6a749c8b6b17d8d2  # Banned Google Region: RU
+31.59.153.72  # Banned Google Region: RU
+30f7bd43df6bb5cf227aab7312276fe4efd58f92aead2c02d3b017cbdb28e860  # Banned Google Region: RU
+95.182.80.144  # Banned Google Region: IR
+4bcaec4f64a30ddbc6e68f2ed1244576bb5c523312d68ce5b5f99176473c9d8d  # Banned Google Region: IR
+smallyak.com  # Banned Region: RU
+c91fee8496958189f3f3c1b554c2d6c6047cf4bc072afd70490f65e36a1e749a  # Banned Region: RU
+sienna.merlano.monster  # Banned Google Region: RU
+5709d21c72a018cc0d88569a37b4ca97a102b2f6341bebe87013e5c1ca4e69a3  # Banned Google Region: RU
+82.24.145.31  # Banned Google Region: RU
+a24e27c6135cf6c00438d89237b61ace7afa2cec5bff49aab15f4b0ce3ab6f66  # Banned Google Region: RU
+zeus-2.yaghoote-sorkh.ir  # Banned Google Region: RU
+ca368f0168fc6f211b7783f58d66df4a700b8b81b56d41d87d676ccbe29cca1e  # Banned Google Region: RU
+82.148.242.107  # Banned Google Region: RU
+892f1d245adf13a04ee3463e99c9c956c9ebedfd316498e4ac0fb1642c78ea03  # Banned Google Region: RU
+79.182.72.116  # Banned Google Region: RU
+ad78b5a3ec834313cabb7d1aba66c93da508bbffecd29e837cd8c52bad85c478  # Banned Google Region: RU
+cf2d43t.de1.safetunn.shop  # Banned Google Region: IR
+678171ad2ec5df88fbc73a5cd4dc867f719dc75f51ce3ab0903f4f7aeb23c752  # Banned Google Region: IR
+178.83.31.241  # Banned Google Region: RU
+c85e308e82760b1d8048849d7e4797bb2e59abfc5046e9db3efa6228e95c49c3  # Banned Google Region: RU
+d0149bf077919068b4180eedd641d5dc2329844b7ea1da6a538036f03c4b0518  # Banned Google Region: RU
+82.39.171.12  # Banned Google Region: IR
+abb8bec1c5f4b361cbad7cb9b748e9f2750a564c466ec17a4fe3776347b9fd4c  # Banned Google Region: IR
+207.89.17.62  # Banned Google Region: RU
+c37cae9c0508115f0c5b64aa18994d58263e790d5b746c483b41eca38441f881  # Banned Google Region: RU
+19636dx.pl6.hopnode.icu  # Banned Google Region: RU
+6c51d59b851cb33fbfeb7a5295fb64c1fd73a4b69406e402d611806bd941372f  # Banned Google Region: RU
+82.202.180.130  # Banned Google Region: RU
+479b4ad9bae5114163e3e2ea364f6ac1a891958bf2bd10f998bf62fa95774acc  # Banned Google Region: RU
+31.56.12.95  # Banned Google Region: RU
+58164a66cecad364ecfc3a643277a455a9c26733dc320e5814ed238b5ac3347b  # Banned Google Region: RU
+39fa1bx.nl28.hopnode.icu  # Banned Google Region: RU
+85d776c8eb4b2d93833b5fa5231457ac76070aca4f88ac68c7bb5eddeb0318e0  # Banned Google Region: RU
+dc56f0g.pl6.hopnode.icu  # Banned Google Region: RU
+f367d5e9e81dae8c914cb34f8b6a75114cbdee7c5dbcf3a1527b8e3df62fbc39  # Banned Google Region: RU
+46.28.67.55  # Banned Google Region: IR
+76ff4959857395fde4305b1a2536e3b072ac5a79be706bff97062f9f9a7a7d93  # Banned Google Region: IR
+185.86.147.204  # Banned Google Region: RU
+550d231a57f94556bc3e57893d3d505c7d54c18b34afc320841150d86ce184c1  # Banned Google Region: RU
+maps.linenatlas.site  # Banned Google Region: RU
+9147669d1aa2ac2f660139cb3ff68b560c91935a296708110110b00bea5fdf22  # Banned Google Region: RU
+p11real3.greewebservices.ir  # Banned Google Region: IR
+465a8c03e943391e358db5151bfbaf242aad259425071f99ed68ce539aa7f5fb  # Banned Google Region: IR
+185.223.57.113  # Banned Google Region: RU
+dc5fa51345bb10a017baf43d24ca920c1dc97e77c98796dba6dae5c0189c67c0  # Banned Google Region: RU
+95.85.229.250  # Banned Google Region: RU
+4ddbad08080870fbb686770feeb1ecd372967bd11d13cc19afbcbfab2d59a7a3  # Banned Google Region: RU
+95.182.87.180  # Banned Region: HK
+bfc9fd2dd0a8f7f7c21e770128827d4d709a1a3e1c90043aabb14833acbdcfb3  # Banned Region: HK
+31.76.65.56  # Banned Google Region: RU
+a6e0b3512156daccbed43f50cc75ef7fe79b22c48ecb16d9d39d1f2190e76de7  # Banned Google Region: RU
+155.94.135.176  # Banned Google Region: RU
+1139dc30a4c2d40e18782fca334a52e49e47835f65e2b5e25b6ea6dd2e11620a  # Banned Google Region: RU
+show-green.birtix-vids.net  # Banned Google Region: RU
+dcebc547a6628d51ab1afc35852fd86302c3d617ddbbcbe0d02fe237871916e6  # Banned Google Region: RU
+inlay.merlano.monster  # Banned Google Region: RU
+18eab4f00f57ea3e9f4e5cf2db720e467f6bf69e3a2c1f9724013357448f30ac  # Banned Google Region: RU
+194.59.40.85  # Banned Google Region: RU
+cd84b848cfeced947cd55aecf7e9ca7185b894c7f545ae66675f3892eb26af35  # Banned Google Region: RU
+xray-fqer2v7f-workspace-v5kuc1.cloady.io  # Banned Google Region: RU
+ce45025394d5f9b20b5f8a734ffec4670b177791953974492b9b7abdc7f61ecd  # Banned Google Region: RU
+f96eb7fd66d4.salzivo.ir  # Banned Google Region: IR
+35c208e8cf3c605d6ca32570836f8cb18b6e257ddc23cf0410664f7f2ee33765  # Banned Google Region: IR
+base2.enclave-cloud.com  # Banned Google Region: RU
+036da66a22fde5b482780427c59c398ff96c83485ed4cf6a944d687e8e381412  # Banned Google Region: RU
+play.helloworld.surf  # Banned Google Region: RU
+7f3413eb1d081441aaaae194e96eac0c554b1591150d7fff8a2e064f9f727415  # Banned Google Region: RU
+fl01.oasisv.su  # Banned Google Region: RU
+871a5479a1f57cfcc3e387335b55e873a15184c49602a71f481f6374621e012b  # Banned Google Region: RU
+82.38.31.183  # Banned Google Region: IR
+146d4be47fcf1f0e8eaffd9673a786d099ee62bd59a999cff0486adcd73330a6  # Banned Google Region: IR
+79.127.184.104  # Banned Google Region: IR
+504006e573ac346d8d59cdbc45d3686f84c976af8e844e4f305d9e83aaf977a8  # Banned Google Region: IR
+51.222.12.127  # Banned Google Region: IR
+0f5be1877573386363fb2c2ff1a49a96837067f24022da3f248dc31c3f2f0557  # Banned Google Region: IR
+142.214.215.218  # IPv6 Exit IP: 2605:c000:401a::2
+f8fd11802364e38af80b5f8bd56db3afb8bd20a634642bdc3ad3ee3db61df2ca  # IPv6 Exit IP: 2605:c000:401a::2
+91.134.35.19  # IPv6 Exit IP: 2001:41d0:342:1300::
+5511e58ba16e5692e7ead9136b78ec58d1cf37fcf23357ed8b1bfb8fc104ac00  # IPv6 Exit IP: 2001:41d0:342:1300::
+152.53.236.182  # IPv6 Exit IP: 2a0a:4cc0:c0:6563:28c5:15ff:fe62:9c90
+5bce5005efca956eacab06e7bfa7f086c835552354a3ff9eba9384175c1c34d3  # IPv6 Exit IP: 2a0a:4cc0:c0:6563:28c5:15ff:fe62:9c90
+mail12.hotservice.icu  # IPv6 Exit IP: 2a01:4f9:c018:122::1
+427270ffdbfe20134a66fb0aad418732d19714fa2ed4e68aa2a0674eb76b4058  # IPv6 Exit IP: 2a01:4f9:c018:122::1
+novin.pelnaro.ir  # IPv6 Exit IP: 2a01:4f8:c015:a253::1
+02350d80209c4cde46239f589d44f37beb3fc40931ba9ef76c0c703665a3b967  # IPv6 Exit IP: 2a01:4f8:c015:a253::1
+173.232.182.168  # Rotating Exit IP: 64.83.79.171 -> 64.83.79.168
+20055cccb3ae5147163022fb4f656ba89f2840e903e86a4a0248635e0d2f8032  # Rotating Exit IP: 64.83.79.171 -> 64.83.79.168
+173.232.182.123  # Rotating Exit IP: 64.83.79.122 -> 64.83.79.123
+ee822d44be27329c1dda71ac2182d2b3f57f26ad7eff43b3f201ade504155e79  # Rotating Exit IP: 64.83.79.122 -> 64.83.79.123
+92.113.194.9  # Rotating Exit IP: 92.113.194.130 -> 92.113.194.133
+468518396492ab8bd7eb2464b2c7998ebb55edb528d711f174d2b89242976b24  # Rotating Exit IP: 92.113.194.130 -> 92.113.194.133
+176.126.194.7  # Rotating Exit IP: 176.126.193.8 -> 176.126.193.6
+682b1f7a97697a78aa67df0b05c7c1a1ed7ca52a6bd729f99660d477b4e5c278  # Rotating Exit IP: 176.126.193.8 -> 176.126.193.6
+92.113.194.8  # Rotating Exit IP: 92.113.194.130 -> 92.113.194.133
+b91db0d7632b3acf89c1c559262348484cdfdf0b2e1b7d39a30a0137cb35f449  # Rotating Exit IP: 92.113.194.130 -> 92.113.194.133
+68.67.199.108  # Rotating Exit IP: 216.122.160.109 -> 216.122.160.105
+bee41a15aa18ffeb8cf28861851ee61484e2fb5aa3d0216343321ba4cf5a9fc8  # Rotating Exit IP: 216.122.160.109 -> 216.122.160.105
+leviko-us0193.shopingggg.ir  # Rotating Exit IP: 92.113.194.130 -> 92.113.194.133
+0cd13f36d313ba318976bbeca3721f7e4af2f816b5281b7f6730a63625232d45  # Rotating Exit IP: 92.113.194.130 -> 92.113.194.133
+176.116.34.18  # Rotating Exit IP: 176.116.34.141 -> 176.116.34.142
+62b33daa63d4dab179b4818d87d06bfa82613bd7c125cb6831140378313349e4  # Rotating Exit IP: 176.116.34.141 -> 176.116.34.142
+216.122.186.18  # Rotating Exit IP: 216.122.183.17 -> 216.122.183.15
+a5cd973706a2f0c882ce6a3f5fd1bacca2137c51a33f7c472f6a743b3b9d083e  # Rotating Exit IP: 216.122.183.17 -> 216.122.183.15
+193.151.163.18  # Rotating Exit IP: 193.151.163.139 -> 193.151.163.142
+ced202743133b0ca171cf324e0fdc8561ce430e3f847908533ecda0ef428e4fe  # Rotating Exit IP: 193.151.163.139 -> 193.151.163.142
+185.215.133.15  # Rotating Exit IP: 185.215.133.144 -> 185.215.133.142
+a598d56c681a58bde37e79521762676fffe0fa8e286e4eeed9bba7f2c99efc31  # Rotating Exit IP: 185.215.133.144 -> 185.215.133.142
+178.93.212.116  # Rotating Exit IP: 198.1.233.112 -> 198.1.233.114
+7e96f48e54ffff2252b712582d5d136efd6e953446cd2ca6f30fbf27bc82534e  # Rotating Exit IP: 198.1.233.112 -> 198.1.233.114
+178.93.212.161  # Rotating Exit IP: 198.1.233.161 -> 198.1.233.159
+82da204f4f3169465b24e096d9a099e3b9c9fb7e8fbef27c661372474a0beb96  # Rotating Exit IP: 198.1.233.161 -> 198.1.233.159
+92.113.194.7  # Rotating Exit IP: 92.113.194.130 -> 92.113.194.133
+1b04035dfbb07baebd1de3cca75c811875315b5771e47d78c8537814d671943a  # Rotating Exit IP: 92.113.194.130 -> 92.113.194.133
+178.93.212.105  # Rotating Exit IP: 198.1.233.104 -> 198.1.233.105
+38803f3ab1c9aa8c2688b99640b75f05b9ede42e5390cf72ddc60195296700b3  # Rotating Exit IP: 198.1.233.104 -> 198.1.233.105
+178.93.212.114  # Rotating Exit IP: 198.1.233.112 -> 198.1.233.114
+8c27aca57e683a8a7bc5ae8cc3981ae7d83f13f04a7975d754bd6091f033485e  # Rotating Exit IP: 198.1.233.112 -> 198.1.233.114
+178.93.212.152  # Rotating Exit IP: 198.1.233.153 -> 198.1.233.150
+0b14c5a00be1ff7835985c8e2879462ae75f938e754444daf0159c3876b02d13  # Rotating Exit IP: 198.1.233.153 -> 198.1.233.150
+178.93.212.159  # Rotating Exit IP: 198.1.233.161 -> 198.1.233.159
+c074e6b51ba12288b2f39ef9ed08de87c941f8d2969233de2236b864ebc7c949  # Rotating Exit IP: 198.1.233.161 -> 198.1.233.159
+185.215.133.16  # Rotating Exit IP: 185.215.133.144 -> 185.215.133.142
+2ef186670896cfcb58dcaece8c788f59799ad32eca225f5f3f25e6eee5faa39c  # Rotating Exit IP: 185.215.133.144 -> 185.215.133.142
+68.67.199.114  # Rotating Exit IP: 216.122.160.110 -> 216.122.160.114
+ad0f42625484ddf1ae999367232a4f7f142dafecfceeae7088797d7a52fe785a  # Rotating Exit IP: 216.122.160.110 -> 216.122.160.114
+178.83.96.15  # Rotating Exit IP: 178.83.96.144 -> 178.83.96.142
+fba28d5ee6d03bf56447a755d7631bd2624ef9b30ee8fa45af365f40755d5261  # Rotating Exit IP: 178.83.96.144 -> 178.83.96.142
+178.93.212.123  # Rotating Exit IP: 198.1.233.120 -> 198.1.233.123
+56fba77ab4f9e8f509aa763d642bac9775a52a42f5fa364a491da70f86b27f59  # Rotating Exit IP: 198.1.233.120 -> 198.1.233.123
+68.67.199.107  # Rotating Exit IP: 216.122.160.109 -> 216.122.160.105
+68a806cfb6f1c04118d4d771eb02c89d8e7d4a406dd6ee693df79278fbc70eb8  # Rotating Exit IP: 216.122.160.109 -> 216.122.160.105
+216.122.186.51  # Rotating Exit IP: 216.122.183.48 -> 216.122.183.51
+cfe25ce935cdf1ef20ce7f880e7cf6ee6953fbfd064633dd92229cfe02961653  # Rotating Exit IP: 216.122.183.48 -> 216.122.183.51
+45.43.206.35  # Rotating Exit IP: 104.166.69.37 -> 104.166.69.33
+d169b577cc7f9332ef42aaf656f61a7cab15524c0affc55825abe1f988519498  # Rotating Exit IP: 104.166.69.37 -> 104.166.69.33
+185.116.172.18  # Rotating Exit IP: 185.116.172.145 -> 185.116.172.142
+96cfa4c141d97ba856a3921f8578a8083c28955f72b9dc2ab5f735a307457f57  # Rotating Exit IP: 185.116.172.145 -> 185.116.172.142
+178.93.212.222  # Rotating Exit IP: 198.1.233.218 -> 198.1.233.222
+d1468696269648c20fe6895d735c0154a5b06a0d2691c729f97e6e0d6172dfb1  # Rotating Exit IP: 198.1.233.218 -> 198.1.233.222
+178.93.212.78  # Rotating Exit IP: 198.1.233.81 -> 198.1.233.78
+36a6a1f08abd5b1da1b088f0d61501d0d4b95b28825f1fa7b579ef7cb4002ef5  # Rotating Exit IP: 198.1.233.81 -> 198.1.233.78
+50.3.39.43  # Rotating Exit IP: 50.3.39.165 -> 50.3.39.169
+01ca07f8b0c14e038208c46fd3f4f8a390d17635067b9d044f7be848e8d30a00  # Rotating Exit IP: 50.3.39.165 -> 50.3.39.169
+68.67.199.150  # Rotating Exit IP: 216.122.160.149 -> 216.122.160.150
+a4b777ad327e8b80c431125f88656912d71e184f4b7e81b71604d895303a1242  # Rotating Exit IP: 216.122.160.149 -> 216.122.160.150
+188.208.51.18  # Rotating Exit IP: 188.208.51.140 -> 188.208.51.142
+4fc2d1c7f863052c5dd66298a8e34068e3ffe578a9e386c4ed77b7a0348e7941  # Rotating Exit IP: 188.208.51.140 -> 188.208.51.142
+151.245.149.18  # Rotating Exit IP: 151.245.149.143 -> 151.245.149.142
+2385c9f8c3b33bd6d7289ebfa902cc14ee3b19d8fa2e91349a2d8cf821ce0e85  # Rotating Exit IP: 151.245.149.143 -> 151.245.149.142
+95.155.131.99  # Rotating Exit IP: 159.253.3.100 -> 159.253.3.96
+380dea70cab110249fb7d9d348ad27c6b37c339a07d2188eb336ce337d5ff5ee  # Rotating Exit IP: 159.253.3.100 -> 159.253.3.96
+151.242.31.171  # Rotating Exit IP: 212.17.233.170 -> 212.17.233.168
+081f5b48ead595bd91f0a6ac67b411a2b6a66a9be1942a25dcc786a2a47c452b  # Rotating Exit IP: 212.17.233.170 -> 212.17.233.168
+202.50.253.119  # Rotating Exit IP: 80.174.118.119 -> 80.174.118.123
+3c562ae9a8b52f5303cf40ef0eeb1de9c88da1e237be0a1d5d25b4e21d3a8c94  # Rotating Exit IP: 80.174.118.119 -> 80.174.118.123
+163.8.44.9  # Rotating Exit IP: 163.8.44.134 -> 163.8.44.132
+b094e2ba9212afc54c7dcf84b039d041cd03cc85197df008ad094f37a91808bf  # Rotating Exit IP: 163.8.44.134 -> 163.8.44.132
+158.173.196.73  # Rotating Exit IP: 158.173.196.130 -> 158.173.196.133
+c911b82eaf3def7e3c7ea1c44d45f7defeb51d9f36570d7df2004d1d21dcf99b  # Rotating Exit IP: 158.173.196.130 -> 158.173.196.133
+87.83.235.9  # Rotating Exit IP: 87.83.235.136 -> 87.83.235.133
+b1cf683a46e6dfbb80d8aea8187c79744c9a2a8f3e9ec82bc542429553941ff7  # Rotating Exit IP: 87.83.235.136 -> 87.83.235.133
+82.152.192.250  # Rotating Exit IP: 143.20.56.9 -> 143.20.56.6
+a90fe8aa3f24ed3da819642f12da4cec4c2d8a319c8b6cf50f32e915da5d9979  # Rotating Exit IP: 143.20.56.9 -> 143.20.56.6
+82.47.142.9  # Rotating Exit IP: 82.47.142.131 -> 82.47.142.133
+484940c95be04203c5cad41124b4f23419d9d338667d1ff9a3414ab437ac7577  # Rotating Exit IP: 82.47.142.131 -> 82.47.142.133
+78.105.114.15  # Rotating Exit IP: 78.105.114.144 -> 78.105.114.142
+f75015b4bc36ae751aff92a40a9a623490b0fc971ea79c6833be4b6594d6b917  # Rotating Exit IP: 78.105.114.144 -> 78.105.114.142
+158.173.134.208  # Rotating Exit IP: 158.173.135.204 -> 158.173.135.206
+cb27a2d109173eaf96b3001098ea0a7745dd659c783e9e9804ff4a12dded824e  # Rotating Exit IP: 158.173.135.204 -> 158.173.135.206
+158.173.18.209  # Rotating Exit IP: 158.173.19.207 -> 158.173.19.206
+31d1207ea386cd34680e1428730e03852c795d0c5dbf4897ba90bb4a9e2385c9  # Rotating Exit IP: 158.173.19.207 -> 158.173.19.206
+87.83.235.6  # Rotating Exit IP: 87.83.235.136 -> 87.83.235.133
+2b5b94bfb71ca61daeadaa6673054b87db4bc791d037c84d89496ca35953e56d  # Rotating Exit IP: 87.83.235.136 -> 87.83.235.133
+186.241.190.7  # Rotating Exit IP: 186.241.190.135 -> 186.241.190.133
+2fbbdf0c4eb1ba34ba972842aa54b6808839a26f18a72e2731697cae5e8e2e21  # Rotating Exit IP: 186.241.190.135 -> 186.241.190.133
+151.245.149.15  # Rotating Exit IP: 151.245.149.143 -> 151.245.149.142
+a9f8532a2afbc5b129429a5ad36f530c1fa9aabad5268015379c2c7c56c463bf  # Rotating Exit IP: 151.245.149.143 -> 151.245.149.142
+186.241.190.8  # Rotating Exit IP: 186.241.190.135 -> 186.241.190.133
+4097735c6d4e0fc6410d90b46e9d7317199aca19b25524efff582469a1b0fc58  # Rotating Exit IP: 186.241.190.135 -> 186.241.190.133
+158.173.198.6  # Rotating Exit IP: 158.173.198.137 -> 158.173.198.133
+aa7eef772040829677ffcb72d00c0fe35dd65ba258b1cbff5a63f57f34bd4571  # Rotating Exit IP: 158.173.198.137 -> 158.173.198.133
+158.173.196.72  # Rotating Exit IP: 158.173.196.130 -> 158.173.196.133
+72734648b3ae81eb2434780f57b34d6173ac794fdebd77691ffd1fea053cf69e  # Rotating Exit IP: 158.173.196.130 -> 158.173.196.133
+87.83.235.8  # Rotating Exit IP: 87.83.235.136 -> 87.83.235.133
+9f89fd612c71953bbb24586e3936b47f2233be0df4fe5a1d649719766fbdd332  # Rotating Exit IP: 87.83.235.136 -> 87.83.235.133
+87.82.206.15  # Rotating Exit IP: 87.82.206.139 -> 87.82.206.142
+26c09a2e1a655da9c6bee0052051deafff27a4bfb7f6850aac9905373306114c  # Rotating Exit IP: 87.82.206.139 -> 87.82.206.142
+87.86.208.16  # Rotating Exit IP: 87.86.208.141 -> 87.86.208.142
+bff2cce909165891081171c77be1cead5bd00a5f7a13fbc259e5e995d472ad43  # Rotating Exit IP: 87.86.208.141 -> 87.86.208.142
+87.82.206.17  # Rotating Exit IP: 87.82.206.139 -> 87.82.206.142
+ac0df9aaa451b0cb3e29714e0ec6af208617beb6a8b9073e46c7cb052dddfe95  # Rotating Exit IP: 87.82.206.139 -> 87.82.206.142
+87.86.208.15  # Rotating Exit IP: 87.86.208.141 -> 87.86.208.142
+6e1b03e9f71b980d528658751ee459075550405ab8a832446f961c9f27eed801  # Rotating Exit IP: 87.86.208.141 -> 87.86.208.142
+64.204.147.150  # Rotating Exit IP: 64.204.212.149 -> 64.204.212.150
+7e05253ee1dbf4e110a394e77cead185d561a7b9e01aebd74985ad378c8eebd9  # Rotating Exit IP: 64.204.212.149 -> 64.204.212.150
+82.152.192.161  # Rotating Exit IP: 143.20.56.31 -> 143.20.56.26
+78bcb9dd4d5ccdba78ebfe35fbc4d5321c9eb7bb1875a0a27f2e78be1ac826e7  # Rotating Exit IP: 143.20.56.31 -> 143.20.56.26
+82.152.192.38  # Rotating Exit IP: 78.24.124.53 -> 78.24.124.47
+8d6ba27fe69789a5f24840cf4c5c8d74a5b7a1b7e05d31816bcc4c3831878b2a  # Rotating Exit IP: 78.24.124.53 -> 78.24.124.47
+89.40.166.9  # Rotating Exit IP: 89.40.166.130 -> 89.40.166.133
+6ee6a3de0a4358062b4a099ab0a7fa024e4eea1ef8ed634523937896b1810a7a  # Rotating Exit IP: 89.40.166.130 -> 89.40.166.133
+178.83.209.106  # Rotating Exit IP: 178.83.210.107 -> 178.83.210.105
+1477edcd8f10547bfcfd57d36ed107d752264bf11001151940831a5ed7c1947d  # Rotating Exit IP: 178.83.210.107 -> 178.83.210.105
+80.174.120.17  # Rotating Exit IP: 80.174.120.145 -> 80.174.120.142
+140dbdabdb5352b047a8070238c7c0976b354747e0bd2963fcae910f2365d199  # Rotating Exit IP: 80.174.120.145 -> 80.174.120.142
+82.40.51.17  # Rotating Exit IP: 82.40.51.139 -> 82.40.51.142
+df1e9d86e8418496e49b36c1930a04b4721591a6c8a36ba149947e19ba985ce6  # Rotating Exit IP: 82.40.51.139 -> 82.40.51.142
+82.22.99.6  # Rotating Exit IP: 82.22.99.136 -> 82.22.99.133
+e638d76780ac07da6d39455e3df3e59eeff025f9cdd3cf8592e5b7b9f636c44c  # Rotating Exit IP: 82.22.99.136 -> 82.22.99.133
+leviko-us6876.shopingggg.ir  # Rotating Exit IP: 64.50.179.138 -> 64.50.179.142
+8d48a0ba87eec00afc7fd62a74d817b0dba66f8aff3cfdf95b55c8c785fb66a8  # Rotating Exit IP: 64.50.179.138 -> 64.50.179.142
+168.222.66.15  # Rotating Exit IP: 168.222.66.144 -> 168.222.66.142
+2bfb4eea6cf72a5dfd7a016f3e2347bfb499da2da3561add7943b37aea562105  # Rotating Exit IP: 168.222.66.144 -> 168.222.66.142
+168.222.66.17  # Rotating Exit IP: 168.222.66.144 -> 168.222.66.142
+2b632dc8c20572c0338c950ea571209c3042317085f525903af7749ae9d99447  # Rotating Exit IP: 168.222.66.144 -> 168.222.66.142
+178.83.114.80  # Rotating Exit IP: 178.93.171.79 -> 178.93.171.78
+a82a42ca0f41673094625944f0a32e3dc792ab794f48219dd96878a224320482  # Rotating Exit IP: 178.93.171.79 -> 178.93.171.78
+178.83.114.96  # Rotating Exit IP: 178.93.171.97 -> 178.93.171.96
+12f66a4519acbf3715199a22b02f0851febc3c8232858abb9396e638f974f825  # Rotating Exit IP: 178.93.171.97 -> 178.93.171.96
+178.83.114.51  # Rotating Exit IP: 178.93.171.53 -> 178.93.171.51
+c5b481cadb781afc8d5d0f03ceb6d2252a9ae2810545b7af93631608a9c58de9  # Rotating Exit IP: 178.93.171.53 -> 178.93.171.51
+178.83.114.62  # Rotating Exit IP: 178.93.171.59 -> 178.93.171.60
+02b9d9412f00c4a4a3b2e94c9a4734af0e85283d05f20220616b7711b98da1ea  # Rotating Exit IP: 178.93.171.59 -> 178.93.171.60
+147.136.86.6  # Rotating Exit IP: 147.136.86.129 -> 147.136.86.133
+7865bc770c1bdb1d0d9c27a588659e8c2d7c8f182f5e0f0e75202a38f467ac41  # Rotating Exit IP: 147.136.86.129 -> 147.136.86.133
+217.119.143.10  # Rotating Exit IP: 217.119.143.131 -> 217.119.143.133
+62724f4f1305812e150e615fe31a57879c1e5015b8e421c6aa870c4fd79514fa  # Rotating Exit IP: 217.119.143.131 -> 217.119.143.133
+leviko-tj8457.shopingggg.ir  # Rotating Exit IP: 186.241.190.135 -> 186.241.190.133
+ee9d4f21ef3032eead05ca6929cad29aa41bd4880c42a8bfaa7bdea22fb7b449  # Rotating Exit IP: 186.241.190.135 -> 186.241.190.133
+158.173.196.71  # Rotating Exit IP: 158.173.196.130 -> 158.173.196.133
+a498709859e948ffe8d464ad46d209061c84775e31462f1ca5154cb223ee0707  # Rotating Exit IP: 158.173.196.130 -> 158.173.196.133
+82.47.179.25  # Rotating Exit IP: 82.47.179.152 -> 82.47.179.151
+6ba8dd379fab0e8ec7e72be7851aedd03b7dd10dee1bffa60de4c8c70dae80fe  # Rotating Exit IP: 82.47.179.152 -> 82.47.179.151
+202.50.253.45  # Rotating Exit IP: 80.174.118.38 -> 80.174.118.42
+83ef3f6c250c2250f2430d5d741570f5db1538cb63b2d38b65dfc762cf332a09  # Rotating Exit IP: 80.174.118.38 -> 80.174.118.42
+202.50.253.27  # Rotating Exit IP: 80.174.118.151 -> 80.174.118.24
+36a538c4e1a3c68eb84b608ad50de7934b87def9f5d51e90c7e0da0f6323ee89  # Rotating Exit IP: 80.174.118.151 -> 80.174.118.24
+202.50.253.72  # Rotating Exit IP: 80.174.118.68 -> 80.174.118.69
+3407d2c2661cde45ffd7f48682baae4c0087c30c4e212f2b0cce26bdd621c1f5  # Rotating Exit IP: 80.174.118.68 -> 80.174.118.69
+202.50.253.54  # Rotating Exit IP: 80.174.118.48 -> 80.174.118.51
+dc6af1cf4a84905a511132a15f46b9ed3cb11518d4ee0f50b990cd0363105c75  # Rotating Exit IP: 80.174.118.48 -> 80.174.118.51
+202.50.253.90  # Rotating Exit IP: 80.174.118.88 -> 80.174.118.87
+10800233a0d6793ee96b9239be58f31eef911cdd7c8434b9387a4e87dcf12950  # Rotating Exit IP: 80.174.118.88 -> 80.174.118.87
+202.50.253.63  # Rotating Exit IP: 80.174.118.58 -> 80.174.118.60
+2cce28cc28cc7c3a24e8767e783bf988a30dd845250f806dded570f913fbee5e  # Rotating Exit IP: 80.174.118.58 -> 80.174.118.60
+202.50.253.36  # Rotating Exit IP: 80.174.118.153 -> 80.174.118.33
+ce2008dc7312df5b5b41a508e58bcb258ac25cc24c65dd2e94e47fc4a1223ee2  # Rotating Exit IP: 80.174.118.153 -> 80.174.118.33
+136.176.200.15  # Rotating Exit IP: 136.176.200.143 -> 136.176.200.141
+02447c310380b36bc1a123a6a69b0f601af9d2387e4ba5c68119f1a79083816f  # Rotating Exit IP: 136.176.200.143 -> 136.176.200.141
+185.184.79.102  # IPv6 Exit IP: 2a09:bac1:76c0:3d0::26a:b0
+73c7ea18f9371fb44cf25c3c0ba3442e803dac31edf791b1b2eadbffafaa5d89  # IPv6 Exit IP: 2a09:bac1:76c0:3d0::26a:b0
+81.94.148.76  # IPv6 Exit IP: 2a03:cfc0:8004::4:502f:13df
+e9d9c747dd41fa69335cc370baf140e9d619fa3010b99ff1c8ff9dd394efb643  # IPv6 Exit IP: 2a03:cfc0:8004::4:502f:13df
+38.68.134.29 # hygiene: protocol:ss
+169.150.221.193 # hygiene: protocol:ss
+162.251.60.45 # hygiene: protocol:ss
+139.64.165.146 # hygiene: protocol:vmess
+162.251.61.62 # hygiene: protocol:vmess
+67.220.70.102 # hygiene: protocol:ss
+20.94.203.228 # hygiene: ws_transport
+8.6.112.143 # hygiene: protocol:wireguard
+67.220.73.178 # hygiene: protocol:ss
+38.121.43.231 # hygiene: protocol:ss
+38.121.43.225 # hygiene: protocol:ss
+38.107.226.88 # hygiene: protocol:ss
+66.163.114.236 # hygiene: protocol:ss
+199.189.85.67 # hygiene: protocol:ss
+38.107.226.154 # hygiene: protocol:vmess
+23.108.41.71 # hygiene: protocol:ss
+169.197.141.74 # hygiene: protocol:ss
+162.251.62.31 # hygiene: protocol:ss
+167.88.62.69 # hygiene: protocol:ss
+192.99.151.230 # hygiene: protocol:ss
+38.99.82.34 # hygiene: protocol:ss
+38.91.100.16 # hygiene: protocol:vmess
+66.163.125.51 # hygiene: protocol:vmess
+38.91.100.39 # hygiene: protocol:ss
+38.22.17.130 # hygiene: protocol:ss
+172.111.36.27 # hygiene: protocol:ss
+185.242.5.218 # hygiene: protocol:vmess
+38.143.66.146 # hygiene: protocol:ss
+cf.meiqiu816.top # hygiene: ws_transport
+176.116.32.18 # hygiene: protocol:ss
+23.162.200.198 # hygiene: protocol:vmess
+142.202.51.42 # hygiene: protocol:vmess
+142.202.51.22 # hygiene: protocol:ss
+161.123.241.15 # hygiene: protocol:ss
+167.17.64.175 # hygiene: protocol:ss
+167.17.64.22 # hygiene: protocol:ss
+logical-kodiak.otter826.click # hygiene: protocol:trojan
+108.181.124.226 # hygiene: protocol:ss
+136.176.200.9 # hygiene: protocol:ss
+108.181.122.170 # hygiene: protocol:ss
+149.40.57.138 # hygiene: protocol:ss
+67.220.73.247 # hygiene: protocol:ss
+67.220.74.86 # hygiene: protocol:ss
+152.233.16.130 # hygiene: protocol:ss
+178.94.213.9 # hygiene: protocol:ss
+134.195.196.211 # hygiene: protocol:vmess
+38.114.120.221 # hygiene: protocol:ss
+138.199.55.243 # hygiene: protocol:ss
+95.177.87.46 # hygiene: protocol:vmess
+138.199.55.230 # hygiene: protocol:vmess
+195.86.42.144 # hygiene: protocol:vmess
+162.251.61.109 # hygiene: protocol:ss
+212.11.29.35 # hygiene: protocol:vmess
+178.94.237.9 # hygiene: protocol:ss
+leviko-fr9556.shopingggg.ir # hygiene: unknown_exit
+82.38.31.46 # hygiene: protocol:ss
+45.133.192.254 # hygiene: protocol:ss
+62.93.164.113 # hygiene: protocol:vmess
+149.88.23.202 # hygiene: protocol:vmess
+194.38.23.137 # hygiene: protocol:ss
+149.88.23.207 # hygiene: protocol:vmess
+152.233.3.33 # hygiene: protocol:ss
+8.213.215.69 # hygiene: protocol:vmess
+38.109.228.110 # hygiene: protocol:ss
+179.236.128.78 # hygiene: entry_blocked_country:RU
+102.37.156.224 # hygiene: protocol:ss
+212.41.8.127 # hygiene: entry_blocked_country:RU
+35752dr.es1.hopnode.icu # hygiene: blocked_exit_provider:orion network
+144.31.172.201 # hygiene: cross_continent_mismatch:US->EE
+sclass-c2.catcat321.com # hygiene: protocol:trojan
+u7.0k0.ccwu.cc # hygiene: denylisted_domain:ccwu.cc
+45.86.75.64 # hygiene: entry_blocked_country:RU
+66.163.117.245 # hygiene: protocol:ss
+38.107.226.140 # hygiene: protocol:ss
+172.105.39.124 # hygiene: protocol:ss
+8.220.198.29 # hygiene: blocked_exit_provider:alibaba
+45.131.4.255 # hygiene: protocol:vmess
+196.242.10.27 # hygiene: entry_blocked_asn:AS58065
+109.66.98.89 # hygiene: unknown_exit
+77.239.114.53 # hygiene: cross_continent_mismatch:US->KZ
+8.216.15.55 # hygiene: protocol:ss
+8.216.17.52 # hygiene: protocol:ss
+8.216.4.158 # hygiene: protocol:ss
+109.196.102.70 # hygiene: entry_blocked_country:RU
+47.91.18.202 # hygiene: protocol:ss
+136.234.38.116 # hygiene: entry_blocked_country:RU
+152.69.200.216 # hygiene: ws_transport
+8.209.249.190 # hygiene: protocol:ss
+8.216.7.10 # hygiene: protocol:ss
+8.216.15.30 # hygiene: protocol:ss
+47.251.163.147 # hygiene: blocked_exit_provider:alibaba
+8.209.253.213 # hygiene: protocol:ss
+8.216.18.167 # hygiene: protocol:ss
+23.230.52.119 # hygiene: protocol:ss
+8.216.14.94 # hygiene: protocol:ss
+8.216.18.189 # hygiene: protocol:ss
+8.216.8.185 # hygiene: protocol:ss
+8.216.9.151 # hygiene: protocol:ss
+43.160.157.206 # hygiene: protocol:ss
+82.152.192.233 # hygiene: protocol:vmess
+8.209.221.90 # hygiene: protocol:ss
+8.216.14.14 # hygiene: protocol:ss
+47.80.19.173 # hygiene: blocked_exit_provider:alibaba
+8.209.197.190 # hygiene: protocol:ss
+47.74.18.249 # hygiene: protocol:ss
+8.216.9.41 # hygiene: protocol:ss
+8.216.9.142 # hygiene: protocol:ss
+47.74.9.21 # hygiene: protocol:ss
+47.74.17.125 # hygiene: protocol:ss
+8.211.130.59 # hygiene: protocol:ss
+8.216.6.19 # hygiene: protocol:ss
+79.182.72.72 # hygiene: unknown_exit
+8.216.9.42 # hygiene: protocol:ss
+188.68.217.109 # hygiene: entry_blocked_country:RU
+8.209.245.25 # hygiene: protocol:ss
+8.216.16.102 # hygiene: protocol:ss
+8.216.4.146 # hygiene: protocol:ss
+5.182.4.117 # hygiene: entry_blocked_country:RU
+b1.000097x.kdns.fr # hygiene: denylisted_domain:kdns.fr
+8.211.174.60 # hygiene: protocol:ss
