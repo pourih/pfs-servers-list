@@ -751,3 +751,196 @@ nl03.oasisv.su # hygiene: blocked_exit_provider:global connectivity solutions
 47.245.54.15 # hygiene: protocol:ss
 8.216.9.217 # hygiene: protocol:ss
 8.216.18.170 # hygiene: protocol:ss
+82.38.31.190  # Banned Google Region: IR
+727929437c10e1c15f32cda2540f383480d460da3dec2a7399cadfa4e91082e7  # Banned Google Region: IR
+159.89.87.21  # Banned Google Region: IR
+b2e103694c981f5e22e6197950de2fa8a646f0e6025b7dfc88dff86ace4d1197  # Banned Google Region: IR
+84.32.129.236  # Banned Google Region: RU
+80a843fbe3ef51f0e3c575a26f7bf5107b464e2db652a6c751e0c8f05f50ef8a  # Banned Google Region: RU
+4729bfcfcba952668f69f724a0210fb4c64fb4c57bc35657dd575ca0abfc6575  # Banned Google Region: RU
+82.38.31.214  # Banned Google Region: IR
+e90634b57cf5fa0183f36bd1752766a457458d1cc64e048cf0a87e1c330b8687  # Banned Google Region: IR
+158.173.140.209  # Banned Google Region: IR
+eb5567a62b02dc6306d61994bd222591ba537af276fb54a743d068f090223bbe  # Banned Google Region: IR
+82.38.31.219  # Banned Google Region: IR
+bc2179b6128f16c537f4697be7fd697bc4d6e664faf774c7830590eb78d527b1  # Banned Google Region: IR
+109.236.88.95  # Banned Google Region: RU
+47485aabcbea8548e87a096061a930961156288583ca9d162b1f9d51a3a91a0a  # Banned Google Region: RU
+89.248.172.136  # Banned Google Region: RU
+dd340babfef6f52b70c45d51280f674543fb8ecfc11051855e292a20eea53f5a  # Banned Google Region: RU
+d7f46f2df335d74bd17103a59566fb1a43f75c6aa1192e928bca483ec960a2d1  # Banned Google Region: RU
+4bebc7c7cee48cd3aa13787a35118a6249430b59fdc9e4c43512b8919833e186  # Banned Google Region: RU
+176.97.210.186  # Banned Google Region: RU
+dabb1992632dea6e893e88412ed8bb42cf30d534c96e83038e68671fb9076711  # Banned Google Region: RU
+179.253.160.51  # Banned Google Region: RU
+8d56fcbd5915c71b5631e3312493130a6ffc7b6bcb3528b380a0ccbc249ce808  # Banned Google Region: RU
+rail-data.top  # Banned Google Region: RU
+7343fc6711d0a221047fcf9d0e2618ebf5904f989cac336b97cbc78713549c89  # Banned Google Region: RU
+193.23.215.52  # Banned Google Region: RU
+41b00e71e0143717815348f0a16d623505e0062673e50cea41dfc8e0f7aa009e  # Banned Google Region: RU
+80662933627f8fae1744eecc33d23f275695260921b4377b979a23e7c3c448b9  # Banned Google Region: RU
+45.131.65.250  # Banned Google Region: RU
+5c147fcf79367d7ab204ab34b362f96952edbf848162e70311225c52d090a1db  # Banned Google Region: RU
+193.23.215.41  # Banned Google Region: RU
+ade555a83ac981c241816b15af32632c358e655964ac289d589cde2312105e27  # Banned Google Region: RU
+31.56.209.130  # Banned Google Region: RU
+a559783497cea5ae5464c70431c3a9c22197a75617cf92901fedec4399ff3241  # Banned Google Region: RU
+152.234.249.227  # Banned Google Region: RU
+c69b7286599bdcd2e48332e729a0178920568196dee0e259ec211407c13b5869  # Banned Google Region: RU
+82.38.31.220  # Banned Google Region: IR
+60edc219fa28905a242d5c29589260d0520d8f7071c5fa1569b7b5a28c6c7500  # Banned Google Region: IR
+82.25.63.64  # Banned Google Region: RU
+4b4afa1c61733a3d184d97a362f2ea7b25dab84a587f74359d22e9835d8d0ca5  # Banned Google Region: RU
+193.23.215.75  # Banned Google Region: RU
+d40613ec74f6a44ff5893452c82640a0f30a0de5962e765dd0f584c9358d9bac  # Banned Google Region: RU
+e183383e0b9ccf3c1b0b1d7216de27e71bd96f2ca17d93a33bb030d8b712be88  # Banned Google Region: RU
+dobzhe.online  # Banned Google Region: RU
+da332f1a8a434d624ab4497106c96de10cb7b0f9faeaa22f0ef26a2a12d9bccb  # Banned Google Region: RU
+48.102.254.241  # Banned Region: RU
+6d05768b295cfde474e6e1d43d0b75fa38a6f87f582f765a02f3d88b2344b9f8  # Banned Region: RU
+pl3.nnmm.me  # Banned Google Region: RU
+265c0404e5c807da2c874c85caf72c0387ef8cad90815ff8bc34f1c12e16fe05  # Banned Google Region: RU
+48.102.254.243  # Banned Region: RU
+ceea836b0a40008d77e6d03f61b291be0a437a830c2ec1df87875e0809eff58d  # Banned Region: RU
+84.32.209.47  # Banned Google Region: RU
+2e23ab392d07653da17aea769c3a6de4f9027c1fe1bcb2be84f4cf96f2537154  # Banned Google Region: RU
+185.125.50.123  # Banned Google Region: RU
+4f93b02cd0c3a29bf229fa7057a99fe9919236176761b10e4df9fd7f57da430c  # Banned Google Region: RU
+eae290ed1605b0417b0922e83d0159a247ac3c79bab7669d1a011ac6e2f52fbf  # Banned Google Region: RU
+w.fugui.us  # Banned Google Region: IR
+83d0e0548b347e873ad70982e7676baa3ebaed71f39000c360a9c370f75795db  # Banned Google Region: IR
+pl11.msqsub.org  # Banned Google Region: RU
+b459e15f279e0cc2f95bdcbbc08165519ab7e4fd0aaccedfef86fe914424cbbe  # Banned Google Region: RU
+193.23.215.79  # Banned Google Region: RU
+476e0f58c964425c0e60ed8cf9dff1bc82e92bad8c07640162bef848c1e5db26  # Banned Google Region: RU
+lm.appstop.link  # Banned Google Region: RU
+72878e9bac4cac34152a30d104f8990532784f73e5dc9638764963de756e7523  # Banned Google Region: RU
+ff763ca9612752bf43f41c7a156ff9269e6ab72895cb1276708b5d31385e99d9  # Banned Google Region: RU
+48.102.246.129  # Banned Google Region: RU
+a00dc2a352d18fdd6d69cb68237617860d77d445c1ce64fde17774d231b016c8  # Banned Google Region: RU
+201.34.142.108  # Banned Google Region: RU
+154165e3b03b841e76bd9faa8db1c1f45cbe4a1f5d7530646dedb7cb920e9566  # Banned Google Region: RU
+79.182.72.185  # Banned Google Region: IR
+fdf4e4af5e0196352d732164fc406930f286677153ce4cf1691512d2497fe957  # Banned Google Region: IR
+170.168.18.31  # Banned Google Region: RU
+1fd2227ec03d54a9e1bdc555bfc0020ced1bae6646a9c220f078d3b73693fdcc  # Banned Google Region: RU
+138.16.205.89  # Banned Google Region: RU
+3640a7f6e2dc84e58e902cabdbbf3f8f26d987d98f176737b7d03d14a40e1ae6  # Banned Google Region: RU
+fi.extra-solutions.ru  # Banned Google Region: RU
+220f03abab1ae65d4a12d7201643d9b18c2f0c4cde8fafa9e3b9a6b2ba7ff671  # Banned Google Region: RU
+194.77.69.109  # Banned Google Region: IR
+85f468162bc405a22afe9b4569f02acce4776216778cc816b8967ff9b6d6b17b  # Banned Google Region: IR
+gm5.omgcloud.ru  # Banned Google Region: RU
+468af02955789d230409687b538905d0eeaeb69716b7f312a795276ea2fc95f1  # Banned Google Region: RU
+188.68.217.140  # Banned Google Region: RU
+ac1b2c2eb7122626f8532a08354503c17207e5fb5fb1c8276b350f8fac405524  # Banned Google Region: RU
+de002.yandexdisc.xyz  # Banned Google Region: RU
+9e8f85f1209b360440b7c820ea8f119f6aa3a691de303eedb1baa1bca96a8083  # Banned Google Region: RU
+31.76.102.62  # Banned Google Region: RU
+c47fd54d92a6472b4f482d2215bfd6a4d1697952b2feffaea7c17a81cea89831  # Banned Google Region: RU
+84.38.187.15  # Banned Google Region: RU
+d1d439709c89677fb34e27744c62d6158d6852e05ed4bcb0000cc2be704ff6f8  # Banned Google Region: RU
+161.104.106.131  # Banned Google Region: RU
+fcb79ef9c6098fbe32bf6599eba68c604aab2cc4ac19faede6d18de3e5cc238f  # Banned Google Region: RU
+de.srv.hiddenmedia.pw  # Banned Google Region: RU
+fb383647a1d2c15b95772dc7b646094d9a277139a5464fcdf1c707decdc1bd44  # Banned Google Region: RU
+138.124.250.114  # Banned Google Region: RU
+6248d30da73fd65dcf6a98d493099423796a299a911ca0178c6acded7627bf97  # Banned Google Region: RU
+lists.damnsanket.link  # Banned Google Region: IR
+6e83ebcc416acaaae4ba40d44dd7857e1c239a24f7d3e9855be83f5963f1ff42  # Banned Google Region: IR
+kz.aether-runet.top  # Banned Google Region: RU
+70404343dce13a8ec76cb09468cbc42f55631359c916e8a03ac05bd97062cf19  # Banned Google Region: RU
+31.56.209.79  # Banned Google Region: RU
+07c88a9635a0e38935118159ae5201e21cf2cb80312fd996d486468fbebd3ae1  # Banned Google Region: RU
+edge-ingest.cyou  # Banned Google Region: RU
+e40f271b3ca6b793f5f6ea781d53ebeec6bc0e0ef72193938eeb3940e0ac997c  # Banned Google Region: RU
+109.236.88.115  # Banned Google Region: RU
+146232509d998e3e2a11fc17fb8447c480cee88c3c8a019a4ee7d8236cfca46e  # Banned Google Region: RU
+64fcdag.nl28.hopnode.icu  # Banned Google Region: RU
+be02910867079abd112742dc04bd22d47fb491d510cdb9a06d166cfbd151f2f8  # Banned Google Region: RU
+130.49.189.27  # Banned Region: RU
+817774cdd2083a3a1010e85b04f5e50b7c97cde129fccc7a7a479edf27ac8587  # Banned Region: RU
+se01.oasisv.su  # Banned Google Region: RU
+60bce9310db4f842f6a942dc217289a956fa7319dc07be276e071994b9fb0c36  # Banned Google Region: RU
+hub.victoriamet.net  # Banned Google Region: RU
+c191fac365e3a94058223b8dbd590390eb577258d66328c0a8e14fe42279be7d  # Banned Google Region: RU
+217.150.197.63  # Banned Google Region: RU
+01546dca2d57c8505144e9d3c3cdf5d99ba3a3af29528b6aabb0685f878631b7  # Banned Google Region: RU
+zibanabz.jonsonvip.ir  # Banned Google Region: IR
+e23590fc6f360415bde7b400c40d5780b11b601f0cad1555ae115524d3c87514  # Banned Google Region: IR
+cloud-nine.whitenw.net  # Banned Google Region: RU
+813355e7ad9b770b015efdb2205f130d087744bfc31c1a350d7cfe25967bcbb9  # Banned Google Region: RU
+6ccde8x.de18.safetunn.shop  # Banned Google Region: RU
+eb6d4f72d1c394ced358478af8564193ba3e695e0ad34384a8f6da9b49bbcf33  # Banned Google Region: RU
+guangzhou.ednovas.life  # Banned Region: CN
+82c4e0cad40f4547c0d20fe69571a174c625ad233d2a98700274374c2e720a29  # Banned Region: CN
+pl.voskvpn.ru  # IPv6 Exit IP: 2a01:e5c0:31ab::2
+522c25697d2778a500745bf84411bfbd8077bd98402ba44d07cdc8759ee0d020  # IPv6 Exit IP: 2a01:e5c0:31ab::2
+139.59.1.14  # IPv6 Exit IP: 2400:6180:100:d0::40c:2001
+694f9f35e30f0a8650684211cc6c6ba6d69214e62ade26e73c602a05697616f3  # IPv6 Exit IP: 2400:6180:100:d0::40c:2001
+46.28.71.247  # IPv6 Exit IP: 2a12:6fc4:8000::5c1
+ab604f7fb6513953b20337042254b7d7cba069825dfd1910edf0cb3dd614b1f5  # IPv6 Exit IP: 2a12:6fc4:8000::5c1
+8.6.112.2  # Rotating Exit IP: 68.154.4.148 -> 135.232.232.43
+6b0d0fd7a4f3c917cb06f9ddec25e7fca50d1ee04853a6d0c39980a7c845442e  # Rotating Exit IP: 68.154.4.148 -> 135.232.232.43
+162.159.192.12  # Rotating Exit IP: 68.154.4.148 -> 135.232.232.43
+72f7e88ea9b409fc427a61a41a346d5280ce4d0c6fc0382279461872df8a12e5  # Rotating Exit IP: 68.154.4.148 -> 135.232.232.43
+188.114.97.56  # Rotating Exit IP: 52.161.178.106 -> 135.232.232.43
+e593e09788efff12aac7b1a78e6089c770663eb5bdeb22c95e2be3e6460f1e86  # Rotating Exit IP: 52.161.178.106 -> 135.232.232.43
+62.169.132.209  # Rotating Exit IP: 146.19.7.207 -> 146.19.7.206
+2a2cd011050a6fe317ab5ccc0b06bb18a00060b1a5afd987a9b884f6b54f994a  # Rotating Exit IP: 146.19.7.207 -> 146.19.7.206
+93.177.115.9  # Rotating Exit IP: 193.178.115.10 -> 193.178.115.6
+a759801424e10befcb5f60419dff91daed93b83075eb591c8cc524d58c10602b  # Rotating Exit IP: 193.178.115.10 -> 193.178.115.6
+82.153.233.45  # Rotating Exit IP: 178.94.209.46 -> 178.94.209.42
+da1d33c5e5225f4c080340bd36fc5f98fe01543ac01cc0d25c553e8e99527107  # Rotating Exit IP: 178.94.209.46 -> 178.94.209.42
+95.155.131.114  # Rotating Exit IP: 159.253.3.111 -> 159.253.3.114
+2dde7059ff1aa9c022a7cec845f568ec6b537c003cd8857f2cef347145a0d156  # Rotating Exit IP: 159.253.3.111 -> 159.253.3.114
+82.47.142.7  # Rotating Exit IP: 82.47.142.131 -> 82.47.142.133
+190595d32cb197c9a41b708894e368a36961cda8d4159bf78f7dd27176e04cac  # Rotating Exit IP: 82.47.142.131 -> 82.47.142.133
+87.229.48.6  # Rotating Exit IP: 87.229.48.134 -> 87.229.48.133
+54356713dc709862ff671773382506cab412551d39ab3f49a5b9df4bb4a86d23  # Rotating Exit IP: 87.229.48.134 -> 87.229.48.133
+178.83.114.33  # Rotating Exit IP: 178.93.171.29 -> 178.93.171.33
+c05742ecd57686113edea3339ea3f3de66288b74c6cb67c83861b2fb7d33bdf5  # Rotating Exit IP: 178.93.171.29 -> 178.93.171.33
+67.220.71.29 # hygiene: protocol:ss
+67.220.95.49 # hygiene: protocol:vmess
+67.220.71.124 # hygiene: protocol:ss
+162.251.61.239 # hygiene: protocol:ss
+198.147.22.227 # hygiene: protocol:wireguard
+38.68.134.94 # hygiene: protocol:ss
+172.111.36.151 # hygiene: protocol:ss
+38.121.43.181 # hygiene: protocol:ss
+38.121.43.119 # hygiene: protocol:ss
+149.22.94.213 # hygiene: protocol:ss
+66.163.125.149 # hygiene: protocol:vmess
+152.233.17.98 # hygiene: protocol:ss
+172.111.36.189 # hygiene: protocol:ss
+31.56.209.149 # hygiene: entry_spamhaus_asndrop:AS209373
+38.114.120.191 # hygiene: protocol:ss
+23.166.88.65 # hygiene: protocol:ss
+84.17.41.2 # hygiene: protocol:vmess
+186.190.215.207 # hygiene: protocol:ss
+169.197.141.57 # hygiene: protocol:ss
+152.233.17.88 # hygiene: protocol:ss
+38.110.1.135 # hygiene: protocol:ss
+23.166.88.147 # hygiene: protocol:ss
+67.220.71.53 # hygiene: protocol:ss
+23.166.88.63 # hygiene: protocol:ss
+94.194.166.52 # hygiene: protocol:socks
+38.64.138.25 # hygiene: protocol:ss
+162.211.120.107 # hygiene: protocol:ss
+ru.shasys.io # hygiene: entry_blocked_country:RU
+111.88.126.164 # hygiene: entry_blocked_country:RU
+38.107.226.5 # hygiene: protocol:vmess
+83.219.249.189 # hygiene: ws_transport
+glad-mallard.otter826.click # hygiene: protocol:trojan
+188.68.217.95 # hygiene: entry_blocked_country:RU
+168.110.63.247 # hygiene: protocol:vmess
+136.234.44.23 # hygiene: entry_blocked_country:RU
+115.161.136.145 # hygiene: protocol:ss
+87.242.95.207 # hygiene: unknown_exit
+147.45.61.144 # hygiene: entry_blocked_country:RU
+62.106.75.2 # hygiene: ws_transport
+8.216.9.154 # hygiene: protocol:ss
+87.121.82.38 # hygiene: unknown_exit
+43.165.5.26 # hygiene: blocked_exit_provider:tencent
+47.245.40.193 # hygiene: protocol:ss
+154.9.247.40 # hygiene: unknown_exit
