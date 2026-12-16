@@ -1143,3 +1143,66 @@ news.bushyjenz.cyou # hygiene: protocol:ss
 cloud-de04.dynv6.net # hygiene: denylisted_domain:dynv6.net
 150.251.113.34 # hygiene: entry_spamhaus_asndrop:AS215311
 158.178.239.36 # hygiene: protocol:vmess
+82.38.31.79  # Banned Google Region: IR
+9c838be442088a5274596316eca77aa7b732e2fd1e17ed8125ba2077d4d7d8b9  # Banned Google Region: IR
+193.29.139.132  # Banned Google Region: IR
+1cb97f0975c93021ff163b8327b3aa3035daf5e74499bdeb4c13d6f70775695d  # Banned Google Region: IR
+31.59.159.21  # Banned Google Region: RU
+269ccc495dbffd509b149df84541156772d699f2ed4bcb14fae97355c49c27a1  # Banned Google Region: RU
+62.210.91.10  # Banned Google Region: IR
+c61ab28cb8e5f140b70570fd75723bfe90e06189a0e8c2d86b55fb37db6aeefc  # Banned Google Region: IR
+8.222.172.146  # Banned Google Region: IR
+72c4512c88761e990910fc39d46809dde5143fcd8ea523c8e4971f75cdbafd74  # Banned Google Region: IR
+lagoon.gerqix.online  # Banned Google Region: RU
+f559823904434b9c1a8499d7020f4e5c1851009ddf6216d3d862e2bfd08456ab  # Banned Google Region: RU
+188.225.32.168  # Banned Google Region: RU
+00f507906616783fb49cb58cc62532f70c6567208c54ab79500beb7ae43463e2  # Banned Google Region: RU
+132.145.80.230  # Banned Google Region: IR
+c1dea823f6cf0fff9e416fad2b55369ef1a875da157cb9f128dabdfdbc45a2a8  # Banned Google Region: IR
+95.163.232.8  # Banned Google Region: RU
+7090c49c8754298ebb08d19159ea0e795e10717a0a6a516acff2e1f0b6d49b96  # Banned Google Region: RU
+31.58.191.140  # Banned Google Region: RU
+4c6ef60ab1e012a3fce6823b1a9496f86178e88ca222576e7a4f325a69df3468  # Banned Google Region: RU
+7d75f6x.uk1.hopnode.icu  # Banned Google Region: RU
+aca67a3110bbda0c99ef9d71bd8b2ed76f34385c4f717f07bdb18566bd726b9b  # Banned Google Region: RU
+198.199.86.11  # IPv6 Exit IP: 2604:a880:400:d0::1739:6001
+3064e9faa12db0a2aa6fec3313850b6238594a754ea262eeaeb017e518f15f8b  # IPv6 Exit IP: 2604:a880:400:d0::1739:6001
+8.34.70.195  # Rotating Exit IP: 68.154.4.148 -> 20.15.207.1
+942bef69e54b68edf2c9fcf6412bf17643514ac38f70d43dc435b1162c5a22c7  # Rotating Exit IP: 68.154.4.148 -> 20.15.207.1
+188.114.96.148  # Rotating Exit IP: 135.232.232.43 -> 20.15.207.1
+3199a378dd24ea09038a7b1932f4442fb0c89473a45346d99583e2f8bddb430b  # Rotating Exit IP: 135.232.232.43 -> 20.15.207.1
+8.6.112.4  # Rotating Exit IP: 135.232.232.43 -> 20.15.207.1
+7995eb27df12958b010f1da754c5d79564e9fbb1845fbf8e3b56d850d298ccc7  # Rotating Exit IP: 135.232.232.43 -> 20.15.207.1
+8.6.112.36  # Rotating Exit IP: 20.55.145.151 -> 20.15.207.1
+c78f513ee77601731e4023de68bba707d7d52f24003fa699c28b9590b1e58d41  # Rotating Exit IP: 20.55.145.151 -> 20.15.207.1
+8.39.214.24  # Rotating Exit IP: 52.161.178.106 -> 20.15.207.1
+300160bb7504be83e9b87e4c918c36252d51bc7edcb405671010430f0ccde8d9  # Rotating Exit IP: 52.161.178.106 -> 20.15.207.1
+64.50.179.17  # Rotating Exit IP: 64.50.179.138 -> 64.50.179.142
+94810674e4625f5779ea6489b5436208986b234f1269fa109244666353fd6b10  # Rotating Exit IP: 64.50.179.138 -> 64.50.179.142
+178.93.212.132  # Rotating Exit IP: 198.1.233.128 -> 198.1.233.132
+6737e73e1a2b1490e7ce8d9527f8f7f5b4011c0bb7b71f2186822fdbe6740974  # Rotating Exit IP: 198.1.233.128 -> 198.1.233.132
+68.67.199.87  # Rotating Exit IP: 216.122.160.90 -> 216.122.160.87
+849647752731a2c7bd70d446f3e2896c562180e645034f7c530c1255252b304e  # Rotating Exit IP: 216.122.160.90 -> 216.122.160.87
+68.67.199.89  # Rotating Exit IP: 216.122.160.90 -> 216.122.160.87
+93cd1040fa9f02100dddb3762f02e96097e560dd80a0693a0c00011b6b1490fa  # Rotating Exit IP: 216.122.160.90 -> 216.122.160.87
+217.217.212.52  # Rotating Exit IP: 217.217.212.177 -> 217.217.212.178
+7e19df349d22d317455f697313ae5d9629f5dcb3e5048aaabcd6003f3e4b1b8d  # Rotating Exit IP: 217.217.212.177 -> 217.217.212.178
+193.151.161.7  # Rotating Exit IP: 193.151.161.132 -> 193.151.161.133
+a9052dee972396d8e59fbdc1ec86686dc716c0db4d8feeb2e09c05a3a787edb7  # Rotating Exit IP: 193.151.161.132 -> 193.151.161.133
+82.152.192.7  # Rotating Exit IP: 82.152.192.131 -> 82.152.192.133
+4c4541bfc7db74e7b0e7b64ddd933c014c3f3d4e0bae1e49c518c75036376ca3  # Rotating Exit IP: 82.152.192.131 -> 82.152.192.133
+uk1.connectsuite.org  # IPv6 Exit IP: 2001:41d0:801:2000::508a
+7a82a497d9505fe8e73e95da28230eb702669ce9a6dd659600ecf7afb469017f  # IPv6 Exit IP: 2001:41d0:801:2000::508a
+8.6.112.242 # hygiene: protocol:wireguard
+38.91.106.182 # hygiene: protocol:vmess
+38.128.66.32 # hygiene: protocol:ss
+84.20.27.183 # hygiene: protocol:ss
+216.152.155.212 # hygiene: protocol:vmess
+108.181.133.138 # hygiene: protocol:ss
+38.91.106.159 # hygiene: protocol:vmess
+79.182.70.220 # hygiene: blocked_exit_provider:global connectivity solutions
+95.173.217.122 # hygiene: protocol:vmess
+159.195.112.41 # hygiene: ws_transport
+196.245.153.111 # hygiene: entry_blocked_as_org
+185.222.43.175 # hygiene: ws_transport
+8.209.236.164 # hygiene: protocol:ss
