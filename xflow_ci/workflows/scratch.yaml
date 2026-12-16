@@ -62,17 +62,6 @@ pipeline:
     drop_dead: false
     require_valid_xray: false
 
-  - stage: greynoise_filter
-    batch_size: 40
-    concurrency: 10
-    timeout_sec: 8.0
-    skip_known: true
-    two_pass: true
-    drop_level_3_business: true
-    drop_vpn: true
-    drop_unverified: true
-    auto_blacklist: true
-
   - stage: speed_tournament
     payload_url: "https://speed.cloudflare.com/__down?bytes=2000000"
     batch_size: 40
