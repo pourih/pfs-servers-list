@@ -3800,3 +3800,54 @@ u4.0k0.ccwu.cc # hygiene: denylisted_domain:ccwu.cc
 47.74.40.243 # hygiene: protocol:ss
 104.25.0.1 # hygiene: protocol:vmess
 51.79.64.198 # hygiene: protocol:ss
+50.7.169.243  # Banned Google Region: RU
+7d2d68c8d79cd4f2ab8bfa3705cd3ffb327d41cafe7c9d7e27a40ff91c6761d0  # Banned Google Region: RU
+152.70.58.201  # Banned Google Region: IR
+228d8da69355f7f894355542b729224420f6abff1f3e5927235dec62cd0367f2  # Banned Google Region: IR
+83.243.86.189  # Banned Google Region: RU
+048fe9a4078cea7404de0e8b4c8ed8652bc9aa64e3bd79fe1d6e88e82f04c746  # Banned Google Region: RU
+82.38.31.208  # Banned Google Region: IR
+125eca4bd34f44b4f183319123924ee4593132d5bc3552e97f93e5ec5761f22a  # Banned Google Region: IR
+31.76.19.245  # Banned Google Region: IR
+417a0aceff75ca22f1b30450344612ee11f7b9e69f309325579577f743213a4a  # Banned Google Region: IR
+8.210.92.38  # Banned Region: HK
+108009ddb1bad60a561df142aa4b4d3fff053b9efc9c89187b4c3a5dc03daa87  # Banned Region: HK
+xray2.rocket-x0net.com  # IPv6 Exit IP: 2a02:4780:7e:955c::1
+915ff45f18ea60a77e3b1d2ffad0bf80b08395ed541fe83acb42f4ca7f9faeb2  # IPv6 Exit IP: 2a02:4780:7e:955c::1
+158.247.225.206  # IPv6 Exit IP: 2401:c080:1c02:10d5:5400:4ff:fe40:799c
+b3245287b0ed449389766d7ee363931ad47e878de46d79e3ebb59dd2870266dc  # IPv6 Exit IP: 2401:c080:1c02:10d5:5400:4ff:fe40:799c
+198.98.53.130  # IPv6 Exit IP: 2605:6400:10:4a9:ba0d:30d6:58c8:8c71
+a412595e83354844a8c26b0b3b0fe8b42f251030a2e5e8a1e2bda6d2a58415c3  # IPv6 Exit IP: 2605:6400:10:4a9:ba0d:30d6:58c8:8c71
+fi-154-0sk8.exibit-star.site  # IPv6 Exit IP: 2a01:e5c0:6370::2
+e98b918ecc75a5b10fbc48ff41ce945f6870c5e604f49fa58426eb88f0e31da0  # IPv6 Exit IP: 2a01:e5c0:6370::2
+467753211adhhd26433.panlora.ir  # IPv6 Exit IP: 2a10:4640:0:fc14::1
+d791ba97f7ac2e421583c65f9ce82f193ab16ba9396c96059a6cb4c26a447126  # IPv6 Exit IP: 2a10:4640:0:fc14::1
+188.114.97.174  # Rotating Exit IP: 52.161.178.106 -> 20.120.252.59
+75b606ee8871e9b49cd6f18fc72244d9cc8fa72de3824d75579094adf09f1d86  # Rotating Exit IP: 52.161.178.106 -> 20.120.252.59
+188.114.97.170  # Rotating Exit IP: 20.168.7.224 -> 20.120.252.59
+d6a95a7e23bc69ac6c92de08e4982fa4f1e0ceacae07b1d39ce1ca439f3c3186  # Rotating Exit IP: 20.168.7.224 -> 20.120.252.59
+64.50.179.16  # Rotating Exit IP: 64.50.179.138 -> 64.50.179.142
+5d296f42cbdf293a913a06943f1fbf188e876550f9e3dee9b3ae0898d8cfa078  # Rotating Exit IP: 64.50.179.138 -> 64.50.179.142
+151.242.31.144  # Rotating Exit IP: 212.17.233.140 -> 212.17.233.141
+d395530e37682af1de446735f92defc71385a7dd1839178b363a30e1f40abd62  # Rotating Exit IP: 212.17.233.140 -> 212.17.233.141
+82.47.142.6  # Rotating Exit IP: 82.47.142.131 -> 82.47.142.133
+290a593dac625f0a1fdd2f5ac1ac5784155e79eb54b9b2104ab967811ebd2614  # Rotating Exit IP: 82.47.142.131 -> 82.47.142.133
+64.204.147.70  # Rotating Exit IP: 64.204.212.67 -> 64.204.212.69
+714698f85ee59815a6ead3087b14c27f19c321426b13a9e819491dbe33e37712  # Rotating Exit IP: 64.204.212.67 -> 64.204.212.69
+178.83.209.51  # Rotating Exit IP: 178.83.210.47 -> 178.83.210.51
+47ef92320bd89b21ea0fadf58cf437002c019e951d96bbfdaaa919079bf2086a  # Rotating Exit IP: 178.83.210.47 -> 178.83.210.51
+151.247.88.8  # Rotating Exit IP: 64.204.202.7 -> 64.204.202.6
+621bc6c5e5b4160ed0562bcaf2177d2af73f04f63a58bbbc97162e2bd25635c4  # Rotating Exit IP: 64.204.202.7 -> 64.204.202.6
+8.34.70.80 # hygiene: protocol:wireguard
+guanwang.awsno.com # hygiene: protocol:vmess
+38.91.100.67 # hygiene: protocol:ss
+95.173.217.117 # hygiene: protocol:ss
+8.216.5.230 # hygiene: protocol:ss
+h0.1xu.ccwu.cc # hygiene: denylisted_domain:ccwu.cc
+83.243.86.209 # hygiene: unknown_exit
+103.13.213.185 # hygiene: protocol:socks
+67.220.73.211 # hygiene: protocol:ss
+172.64.147.239 # hygiene: protocol:vmess
+45.153.245.181 # hygiene: ws_transport
+5.188.72.87 # hygiene: entry_blocked_country:RU
+8.216.17.86 # hygiene: protocol:ss
