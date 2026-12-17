@@ -3435,3 +3435,58 @@ pl.puflino.com # hygiene: unknown_exit
 104.16.10.185 # hygiene: ws_transport
 www.xiaoshuofen.com # hygiene: ws_transport
 196.242.3.52 # hygiene: unknown_exit
+185.95.231.156  # Banned Google Region: RU
+bda54a86c58fc9e11f0daf77918b451d7991ed80b15f0d87ecc0725f7dce97c3  # Banned Google Region: RU
+66.90.106.211  # Banned Google Region: RU
+755b809227efcaea6341328d6a02633e2a053d6272405fa3b80be8ddcb90efd1  # Banned Google Region: RU
+46.62.152.237  # Banned Google Region: IR
+3e85996093e30eda367e77144219cbb89611565c3eb146f2a39fd8c05686f76e  # Banned Google Region: IR
+85.121.245.200  # Banned Region: HK
+e5b3389d95c9c5a30a3cd621a5a62b83cac70824ecb9107bb0916ff78ac26229  # Banned Region: HK
+188.130.139.13  # Banned Google Region: RU
+5aa3cc5bd1dfade6f5234e641a46a70c52343e7fa431e42165df9a2e403563a1  # Banned Google Region: RU
+user.betust.net  # Banned Google Region: RU
+0ea826f82f984f1ff900a7d2a251852bb8606cfb017053ce34df1a4ec5d4d3da  # Banned Google Region: RU
+6e9ae0g.ch5.tidalnest.shop  # Banned Google Region: RU
+95ecb063ec3808dbe9bcc72ebae606ceac820610a88b0f557612ccf364cd7e4e  # Banned Google Region: RU
+31.59.197.17  # Banned Google Region: RU
+54ce7944d98eb771be3bcfd91e129babf7f5c802b10889c4626bd4f42acfb1f8  # Banned Google Region: RU
+188.114.98.198  # Banned Region: HK
+8377a01f6a161e5dbe040d6552539e972347aff9caa6c869dc5410f40b2cecd2  # Banned Region: HK
+pl.galacticworld.online  # Banned Google Region: IR
+ccda03c3d9c87ee6680c980584bce04b28bcecc46d0d97d6ab53a19604ab42bd  # Banned Google Region: IR
+196.245.153.103  # Banned Google Region: RU
+83961a13910ecc001d41d502275b11a9b16e14c5969ddcd02be2c1eae9151eee  # Banned Google Region: RU
+62.210.24.143  # IPv6 Exit IP: 2001:bc8:32d7:181::200
+e18b4ba753d8163e261a36454899784a13da7b146f4e3e1e55c4001cd774ee99  # IPv6 Exit IP: 2001:bc8:32d7:181::200
+8.34.70.246  # Rotating Exit IP: 104.209.10.230 -> 20.168.7.224
+824a95d47ba290a5ae2205db3ebe09d5161960a6aa16f8ba3d3a21fdffc2d417  # Rotating Exit IP: 104.209.10.230 -> 20.168.7.224
+162.159.195.163  # Rotating Exit IP: 48.216.233.237 -> 20.168.7.224
+5211d361d77e73312155f0c2ef12b0100fea007b93291e024f2f19865804a8d3  # Rotating Exit IP: 48.216.233.237 -> 20.168.7.224
+178.93.212.125  # Rotating Exit IP: 198.1.233.120 -> 198.1.233.123
+11f92e7f1c1e8fdb31133967f43e19c20eea2ebbd1f60d112e53dbe540c12f17  # Rotating Exit IP: 198.1.233.120 -> 198.1.233.123
+82.153.62.115  # Rotating Exit IP: 104.250.162.77 -> 104.250.162.78
+9b00cbf7b7c3564ee9e19090c54195a05ac61a4ebfaa3e7ed3956069d5b5cb88  # Rotating Exit IP: 104.250.162.77 -> 104.250.162.78
+107.149.35.16  # Rotating Exit IP: 107.149.35.139 -> 107.149.35.142
+f64ba96d01f6f2930dcf98097dd56b8cb922a9457de2b533c257c7fd1b164577  # Rotating Exit IP: 107.149.35.139 -> 107.149.35.142
+cdn.dobrotogether.fun  # Rotating Exit IP: 2001:1af8:5301:106:1c00:83ff:fe00:583 -> 2a01:4f9:2a:1de4::2
+fb239dbf3c6c008efd3b72a37885b6d04f9d2cfd3a68d69186d3f219ab4063cb  # Rotating Exit IP: 2001:1af8:5301:106:1c00:83ff:fe00:583 -> 2a01:4f9:2a:1de4::2
+188.114.97.138 # hygiene: protocol:wireguard
+23.154.136.42 # hygiene: protocol:ss
+172.111.38.246 # hygiene: protocol:vmess
+178.93.212.24 # hygiene: protocol:vmess
+149.88.108.117 # hygiene: protocol:ss
+38.99.82.48 # hygiene: protocol:ss
+173.232.182.117 # hygiene: protocol:ss
+79.127.134.247 # hygiene: protocol:ss
+9.247.23.209 # hygiene: unknown_exit
+38.109.228.210 # hygiene: protocol:ss
+62.93.166.180 # hygiene: protocol:vmess
+ru-msk-tmw-01.cccpbot.fuck-rkn.xyz # hygiene: entry_blocked_country:RU
+15b171g.nl7.h1clayd.click # hygiene: blocked_exit_provider:global connectivity solutions
+216.144.233.50 # hygiene: cross_continent_mismatch:US->JP
+7fc261g.us7.lindqvist.icu # hygiene: cross_continent_mismatch:NL->US
+162.159.254.3 # hygiene: ws_transport
+136.234.44.24 # hygiene: entry_blocked_country:RU
+98172et.ee4.quillpoint.pics # hygiene: blocked_exit_provider:orion network
+104.18.19.2 # hygiene: protocol:vmess
