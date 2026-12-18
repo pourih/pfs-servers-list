@@ -1,5 +1,6 @@
 23.238.110.6
 de.altushkavpn.online
+216.219.92.181
 
 199.195.254.136  # Banned Google Region: IR
 3b8be0b2c933a5ca9e2a908dafac77984dfaf8aa45b784c71dc9a51484cb8d94  # Banned Google Region: IR
