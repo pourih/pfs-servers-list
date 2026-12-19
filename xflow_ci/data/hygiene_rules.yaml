@@ -72,6 +72,8 @@ blocked_asns:
   - 210079  # EuroByte LLC
   - 29182   # JSC IOT
   - 60631   # Vandad Vira Hooman LLC / Pars Parva System (IR)
+  - 216071  # SERVERS TECH FZCO / VDSina (AE)
+  - 48282   # Hosting technology LTD / VDSINA-AS (RU)
 
 blocked_provider_substrings:
   - alibaba
@@ -95,6 +97,8 @@ blocked_provider_substrings:
   - jsc iot
   - vandad vira
   - pars parva
+  - vdsina
+  - servers tech fzco
 
 # Extra proxy-heavy ASNs/CIDRs flagged under [proxy] alongside firehol_proxies
 proxy_heavy_asns:
