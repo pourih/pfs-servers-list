@@ -472,14 +472,6 @@ def _parse_remark(remark: str) -> tuple[int, str, str, str]:
     return stars, exit_cc, exit_provider, cleaned
 
 
-def _inject_warning_in_remark(cleaned_remark: str, tags: list[str]) -> str:
-    marker = f"{WARNING_EMOJI}[{','.join(tags)}] "
-    idx = cleaned_remark.find("xFlowOnline-")
-    if idx != -1:
-        return cleaned_remark[:idx] + marker + cleaned_remark[idx:]
-    return marker + cleaned_remark
-
-
 def _build_exit_index(
     ctx_candidates: list[Any] | None,
     db_path: Path | None,
@@ -924,10 +916,9 @@ def apply_hygiene_filter(
         for tag in ordered_tags:
             warning_tag_counts[tag] = warning_tag_counts.get(tag, 0) + 1
 
-        if ordered_tags:
-            new_remark = _inject_warning_in_remark(cleaned_remark, ordered_tags)
+        if cleaned_remark != remark:
             base_uri = line.split("#", 1)[0]
-            out_uri = f"{base_uri}#{quote(new_remark, safe='')}"
+            out_uri = f"{base_uri}#{quote(cleaned_remark, safe='')}"
         else:
             out_uri = line
 
