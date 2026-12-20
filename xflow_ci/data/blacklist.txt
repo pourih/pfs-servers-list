@@ -7371,3 +7371,336 @@ leviko-ua6265.shopingggg.ir # hygiene: denylisted_tld:.ir
 188.114.97.3 # hygiene: protocol:vmess
 34.142.148.208 # hygiene: protocol:trojan
 5.78.29.7 # hygiene: cross_continent_mismatch:US->SE
+176.126.122.121  # Banned Google Region: IR
+1d3c71ed17de8460100ecdf0d2e93dc244978efd8018b7902d7b9150fe0a5d31  # Banned Google Region: IR
+185.215.132.6  # Banned Google Region: IR
+5eb4178b70059fafce161b8a359e9e31b14f29a4d4c558b8f43f9c7159861b85  # Banned Google Region: IR
+91.196.33.137  # Banned Region: RU
+5a39c03849ffb531c36b1933ff4773894602bc6b831f6153258c61d430a7779c  # Banned Region: RU
+45.141.131.43  # Banned Google Region: RU
+4c77c0fb4985f2b39a60f3043e67d1b1c2d015e165004e788ecb119a1cc68851  # Banned Google Region: RU
+2.26.11.248  # Banned Google Region: RU
+6638974408fc0bbb8c0041cd294f09113615f68b109d533b33dc214850933205  # Banned Google Region: RU
+84.32.129.23  # Banned Google Region: RU
+0e6340e676faea64c773f7a87ad33368f0ff45154238b290b979572edcd9fb18  # Banned Google Region: RU
+leviko-it8390.shopingggg.ir  # Banned Google Region: IR
+7793c8c22702f9236f73bfa155807422cb6667f18f9c8a0849769aa43cd3f796  # Banned Google Region: IR
+84.32.154.99  # Banned Google Region: RU
+fe89b277ccdfaf531b07de26f6d86746dd30f0f7327b0e327aea42972805fb65  # Banned Google Region: RU
+170.62.194.103  # Banned Google Region: RU
+b3fe8c9b41f179ea6c0d9db857f617f03ac95ff7de7b1a9ed1021816c4d1d8d8  # Banned Google Region: RU
+leviko-al2406.shopingggg.ir  # Banned Google Region: RU
+00ff2d14f765df5b2014200e17e8c7ece4755af819be126d7c40117618e9f369  # Banned Google Region: RU
+177.202.118.142  # Banned Google Region: RU
+67e6729a5208f5fe74a366b5abe332c7b039dcf6ff0e20a5a8fb62c71c8b0444  # Banned Google Region: RU
+165.231.13.6  # Banned Google Region: RU
+ca92357c223063d8908bdb46182cc7531b8cc819162ec1fde8de2d31483805b2  # Banned Google Region: RU
+194.61.121.148  # Banned Google Region: RU
+1ede4030be7d8a6018e743c1a9325c51fc4edf19b873cae6d47b55ee11250748  # Banned Google Region: RU
+79.176.49.230  # Banned Google Region: RU
+a1fba96dbb55b8ea5b6491ae872f2d518c0082906ccbc4e920c52ef746f7fd31  # Banned Google Region: RU
+leviko-se9962.shopingggg.ir  # Banned Google Region: IR
+cf713f797fd16d8e2d657b684c3ab3e2f57c70240db0e40dd3cc27f2186c5780  # Banned Google Region: IR
+77.221.150.203  # Banned Google Region: RU
+41116ad0c87030422ced0363022fe8f3b5dbc0fd9892c3b221a2d440249b36fb  # Banned Google Region: RU
+82.24.154.5  # Banned Google Region: RU
+4b4de92222a3f780198d11589e70652e3abf920d65c49da87f4ff8d793a055fd  # Banned Google Region: RU
+91.196.161.178  # Banned Google Region: RU
+d1e97db0ac39bff2ea4800aae732cdc2326e9685de29c8bab4cb13b2e2d0ac86  # Banned Google Region: RU
+94.183.167.73  # Banned Google Region: RU
+51a962ac422a9168d65e83974a88fb73a600acdc5dc54ad082b7e168f1964181  # Banned Google Region: RU
+leviko-ru8202.shopingggg.ir  # Banned Google Region: RU
+e9d22230319bb23cbdcd91b3d705ba68fb4fc2b81db630dcb18e68296cf51fc2  # Banned Google Region: RU
+39fa1bx.nl28.kettlemoor.icu  # Banned Google Region: RU
+dc9ae99e327bcedcc3f536faa1fa5ce43b4e2a09de98e42e57d58c965cab1bd1  # Banned Google Region: RU
+212.189.119.151  # Banned Google Region: IR
+f69fb80c078aea0173a20607ef4511a048c8328ee043e6b49e39504c2f100ada  # Banned Google Region: IR
+95.85.245.229  # Banned Google Region: RU
+299a267d14a0221a57c9be840d0f7ff22086da24ce9976446426aa3551c670a1  # Banned Google Region: RU
+52ca57t.fi25.corvelin.icu  # Banned Google Region: RU
+c54a764e6809c0808ab42daaabe7a4e2a04bd8e7fc3169d49b37d92a3a459926  # Banned Google Region: RU
+b555a3t.de17.dunmore.icu  # Banned Google Region: RU
+277cbcd103b4ee6d56b6d504b23d8b629aa63234b970ba6844f8387a435a2eea  # Banned Google Region: RU
+194.87.118.215  # Banned Google Region: RU
+5244e2ace81dc297d7f9e15fdb815fca1d2cd361086af8846bb06be46bc664f1  # Banned Google Region: RU
+178.20.208.158  # Banned Google Region: RU
+6b61dfd7c2c07d2a35c1d5ab1b926925f01bc5f94b1e711aae947aaca9e41b8f  # Banned Google Region: RU
+80.247.201.2  # Banned Google Region: RU
+6c0c870caa5217d4567de32075931a134c260f3852382bbe919478d03b02f1c3  # Banned Google Region: RU
+ssss.qw14.kdns.fr  # Banned Google Region: RU
+2904469508bdec68d1eaa9281c37a8d3671593e57edf3ec2e9561bef8cea4558  # Banned Google Region: RU
+64fcdag.nl28.kettlemoor.icu  # Banned Google Region: RU
+f209f5f0120408991e4b6d69cfd6fcee51237029044e47fb2cdfa343820bd9ff  # Banned Google Region: RU
+bcfac2g.pl4.fernpath.top  # Banned Google Region: RU
+f98abb0baa212bad508868225638accbc824ab413fcb6dded3f6c42152e1eb84  # Banned Google Region: RU
+153.80.254.28  # Banned Google Region: RU
+52570b773af5d0cfa1d690a1b03cf4a1c4b3c990d99de5bdf345d6ace1160b1d  # Banned Google Region: RU
+136.234.44.68  # Banned Google Region: RU
+2f9ea0eb45e3d5b9d40e2c8dfbbc58ac36b27cccf94a32d1f18898392efcbab1  # Banned Google Region: RU
+profession-clarke-adrian-somebody.trycloudflare.com  # Banned Region: HK
+9d9db9af7ec687e419146aedf2271bc4a4659ba6934777cec6ff25918e7c6162  # Banned Region: HK
+77.221.151.11  # Banned Google Region: RU
+4df4dd78af60fa3db96e8ca38472d94e045c3ef4a06c7921c9343850790feb18  # Banned Google Region: RU
+leviko-nl4260.shopingggg.ir  # Banned Google Region: RU
+8ee9bd40bd7290b400dce436b7520010f2ce7a66bab70e327a6d1857f054c699  # Banned Google Region: RU
+153.80.254.25  # Banned Google Region: RU
+e60559740d876ffb9d875bc8f17e358f0fa6c71b59cd04f05eed61683f28792e  # Banned Google Region: RU
+84.32.154.88  # Banned Google Region: RU
+7820520707d52e4fe9f7ccaee1491062417703d2e044e697a51e6d7ce255e2e3  # Banned Google Region: RU
+31.76.66.130  # Banned Google Region: RU
+eb2b00fbfa72f1d9d66247de1c42e346cffc678b51761b34d690a39fa31a8d2b  # Banned Google Region: RU
+1907f0t.pl14.hopnode.icu  # Banned Google Region: RU
+6f3bdf8129fcec17f24a2d45784dbbc63bc529c700dcc60cd3576914e56f7863  # Banned Google Region: RU
+94.184.39.157  # Banned Google Region: IR
+fedd6dbe2a289827ddd73660c1a2f7b28f16ab80b08d8dce461de3b83ff285da  # Banned Google Region: IR
+78.232.4.27  # Banned Google Region: IR
+bed73f422bd6115b23ecabd32abe6bf9484765128f9ea73cd3ee7e78497d0e6b  # Banned Google Region: IR
+9693b9f980.xorvia.ir  # Banned Google Region: IR
+b84178865097fadff00f10fd5c5d7941e82ad056b47fc4b61644c4e6217c9564  # Banned Google Region: IR
+77.221.137.99  # Banned Google Region: RU
+2bb6b49c35fa5f8c5a28b0b4e625d4965b334cf1fa7d78427f0bd79d74a9675f  # Banned Google Region: RU
+d3c3bdt.de38.lindqvist.icu  # Banned Google Region: RU
+710ad9871bb864963dfaa66efd0dab5dcda905b88b9c044cfd81d418694bb2de  # Banned Google Region: RU
+79.182.72.97  # Banned Google Region: RU
+c073e95925dc189648a51fc203178a28a964e2636d447c757028700a1350e2b5  # Banned Google Region: RU
+91.134.82.243  # IPv6 Exit IP: 2001:41d0:341:f300::
+bc880a76de2304a872a0839f406e6efaf790028c55bea2829cecfc507cbb50cf  # IPv6 Exit IP: 2001:41d0:341:f300::
+104.105.137.70  # IPv6 Exit IP: 2600:3c18::2000:a4ff:fe7a:f21e
+eb5c72c79d1e2c4d8cf45449de4bc5502547f3923acf6f402922b9efbbb1631d  # IPv6 Exit IP: 2600:3c18::2000:a4ff:fe7a:f21e
+57.129.76.106  # IPv6 Exit IP: 2001:41d0:721:6a00::
+b88f3f0b4481de7f6872b8aada3e99b2f42ecbf3f361eb46083a14f940924880  # IPv6 Exit IP: 2001:41d0:721:6a00::
+141.94.240.100  # IPv6 Exit IP: 2001:41d0:203:be64::
+ceb7c86495dadbfc0f091092930bfba4710fd31e1a23461cfa9893c799375d6d  # IPv6 Exit IP: 2001:41d0:203:be64::
+135.126.119.92  # IPv6 Exit IP: 2a14:6e40:6:886::1
+1f530b6a09c1fa17ce4992d08a33adba83d6e399c2503484c1c14acf0a2768c0  # IPv6 Exit IP: 2a14:6e40:6:886::1
+45.15.171.142  # IPv6 Exit IP: 2a0b:4140:4b4::2
+1f7da9418912170d9c6ed4bf84be0d688f3e4d92dd243382ba54504882569c19  # IPv6 Exit IP: 2a0b:4140:4b4::2
+45.92.162.247  # IPv6 Exit IP: 2001:41d0:700:50ad::
+61b8f8ebea92ff37d3b466f5bcf0049137a77fbbaa0c001d880578fd6c97a234  # IPv6 Exit IP: 2001:41d0:700:50ad::
+172.66.203.67  # IPv6 Exit IP: 2603:c028:4501:3d88:b782:2bc:9b2c:f38a
+d579100420f91b1c214cd68c4017d4ec8bf36ed93178c1a1cb6a45e90f20b69c  # IPv6 Exit IP: 2603:c028:4501:3d88:b782:2bc:9b2c:f38a
+8.6.112.241  # Rotating Exit IP: 3.42.157.122 -> 48.216.250.163
+b752f6ca460f2da581712d7c59fbb68e05cee4180e7bef7337d56d9c342cae26  # Rotating Exit IP: 3.42.157.122 -> 48.216.250.163
+162.159.195.202  # Rotating Exit IP: 3.42.157.53 -> 48.216.250.163
+b52af534dff0919869f9eace86acaee1df98b238efe6803bbc402e1d70d0fdf8  # Rotating Exit IP: 3.42.157.53 -> 48.216.250.163
+40.27.216.71  # Rotating Exit IP: 45.39.70.73 -> 45.39.70.69
+7a06f9ac9bc526f62a783eb21927d56e8d48e67221ec77a2edc0aafc3d3d8251  # Rotating Exit IP: 45.39.70.73 -> 45.39.70.69
+45.129.133.8  # Rotating Exit IP: 89.46.92.3 -> 89.46.92.6
+200f21937b98e6b6d7962345736cf0c2366a32ec06d779f559b48519842d1364  # Rotating Exit IP: 89.46.92.3 -> 89.46.92.6
+178.93.212.44  # Rotating Exit IP: 198.1.233.40 -> 198.1.233.42
+70fa7a6832eb0c2535737f5f3025e83a60e45cfbb535668e6bf17e0066d41a86  # Rotating Exit IP: 198.1.233.40 -> 198.1.233.42
+178.93.212.87  # Rotating Exit IP: 198.1.233.89 -> 198.1.233.87
+473da797077fd3567e3867dcc782cde7b20a777edb443e8fa7959d2043a3f19a  # Rotating Exit IP: 198.1.233.89 -> 198.1.233.87
+178.93.212.151  # Rotating Exit IP: 198.1.233.153 -> 198.1.233.150
+e5381861ba3c5e7f314434de963fde8ab9aafec6e0ca2c803e19891e70aee77b  # Rotating Exit IP: 198.1.233.153 -> 198.1.233.150
+173.249.164.33  # Rotating Exit IP: 173.249.164.164 -> 173.249.164.160
+0edbac9e2179b8f2360578d84088e833cf92b78faccb9b33f586cf3810e47f92  # Rotating Exit IP: 173.249.164.164 -> 173.249.164.160
+173.232.182.142  # Rotating Exit IP: 64.83.79.139 -> 64.83.79.141
+f9443d8cf68f07ff3899029c534891e859e66e0a5ff282013c7c0e2a176edcea  # Rotating Exit IP: 64.83.79.139 -> 64.83.79.141
+76.9.109.44  # Rotating Exit IP: 74.115.0.41 -> 74.115.0.42
+181d67da76b8ebe30a8477f9f5321aa9b2e6bf662f7efd4ce14c56a10c013a63  # Rotating Exit IP: 74.115.0.41 -> 74.115.0.42
+216.122.186.16  # Rotating Exit IP: 216.122.183.17 -> 216.122.183.15
+743e6d3d8bda694bc866258e77d0e217c4d9b8020d63265b8030b99e54230ff8  # Rotating Exit IP: 216.122.183.17 -> 216.122.183.15
+176.126.192.6  # Rotating Exit IP: 176.126.192.136 -> 176.126.192.133
+c972e209a3c500f0bb86c0cd06e092a525174b5674fd7f60a0f9f86661d218a8  # Rotating Exit IP: 176.126.192.136 -> 176.126.192.133
+151.242.31.117  # Rotating Exit IP: 212.17.233.110 -> 212.17.233.114
+b15ae6650fb6013696514de1dfcb3baf8c7b42ea18bb0e27daee30f0a480c1a9  # Rotating Exit IP: 212.17.233.110 -> 212.17.233.114
+95.155.131.117  # Rotating Exit IP: 159.253.3.111 -> 159.253.3.114
+46c848b12f3886c04848beed3206a62cfc64cf60e97df505820c1c0cbf52ce2a  # Rotating Exit IP: 159.253.3.111 -> 159.253.3.114
+leviko-md6615.shopingggg.ir  # Rotating Exit IP: 158.173.196.140 -> 158.173.196.142
+dec24a6cc1c636193a4d4ec9dc5664503d8a15eb318780040f3b5add24056419  # Rotating Exit IP: 158.173.196.140 -> 158.173.196.142
+45.43.206.115  # Rotating Exit IP: 104.166.69.118 -> 104.166.69.114
+c3cc5443841a7fd022a0bd598b594b14461a205cebd2fed03e8381adf190e1e4  # Rotating Exit IP: 104.166.69.118 -> 104.166.69.114
+leviko-is1966.shopingggg.ir  # Rotating Exit IP: 158.173.199.145 -> 158.173.199.142
+2b29773d8939d13c3da06c07dc9fa0d4cb1b117c338b4a37829eae0e0b4c033b  # Rotating Exit IP: 158.173.199.145 -> 158.173.199.142
+leviko-gb7137.shopingggg.ir  # Rotating Exit IP: 151.247.101.82 -> 151.247.101.78
+08c04987a6e2e03ae306150c523a57d5835503265b4f278b8709f98b452d81e4  # Rotating Exit IP: 151.247.101.82 -> 151.247.101.78
+leviko-nl0400.shopingggg.ir  # Rotating Exit IP: 159.253.3.100 -> 159.253.3.96
+3379455630bff423a4d7b80c412db18327a5372436ece291063b835d2ae8afb2  # Rotating Exit IP: 159.253.3.100 -> 159.253.3.96
+178.93.212.70  # Rotating Exit IP: 198.1.233.73 -> 198.1.233.69
+b5e48d275baf63f838b8f829d7fe38a66d10f5a7d598d7443bad8a6514afed5d  # Rotating Exit IP: 198.1.233.73 -> 198.1.233.69
+185.116.172.6  # Rotating Exit IP: 185.116.172.137 -> 185.116.172.133
+3f9813b1caa809bd4a1f672e8a9d2628bda679d20b618f653bb35755cf0225ab  # Rotating Exit IP: 185.116.172.137 -> 185.116.172.133
+151.247.78.36  # Rotating Exit IP: 193.178.31.30 -> 193.178.31.33
+3f72cbe11e44b7c4576c2bec7983dc4ae2aa13b39da7b5d5a50cbb1ba2dfedde  # Rotating Exit IP: 193.178.31.30 -> 193.178.31.33
+151.247.78.18  # Rotating Exit IP: 193.178.31.19 -> 193.178.31.15
+d406cdc82ffda44df63b7f51668e9ef166c70e20ca43566949adc27cd82ee37e  # Rotating Exit IP: 193.178.31.19 -> 193.178.31.15
+87.85.245.8  # Rotating Exit IP: 87.85.245.130 -> 87.85.245.133
+78a1883e880b50015030a3de6e9db19a7fa152cdeecf97a0853c554b5d4a398f  # Rotating Exit IP: 87.85.245.130 -> 87.85.245.133
+178.92.58.43  # Rotating Exit IP: 178.92.58.170 -> 178.92.58.169
+453a926812e655ff9dd13374ba726cb2d230127d6f6290c861ac034b7f1abb09  # Rotating Exit IP: 178.92.58.170 -> 178.92.58.169
+87.83.1.33  # Rotating Exit IP: 87.83.1.162 -> 87.83.1.160
+ee7d9c6ca8be5c355c769d9f48025f30862a75785de844b3ea964ab2350ba014  # Rotating Exit IP: 87.83.1.162 -> 87.83.1.160
+leviko-nl6758.shopingggg.ir  # Rotating Exit IP: 147.90.31.140 -> 147.90.31.142
+d2ae857efca2c269e5175f8856f1787b98ce82b4558f49d9119d997bc7b6dc9f  # Rotating Exit IP: 147.90.31.140 -> 147.90.31.142
+64.204.147.26  # Rotating Exit IP: 64.204.212.26 -> 64.204.212.24
+9b038acf13b9e4cdef87f849b1521b0c85b631f797a3790532e06228f7ef4f7f  # Rotating Exit IP: 64.204.212.26 -> 64.204.212.24
+151.242.31.114  # Rotating Exit IP: 212.17.233.110 -> 212.17.233.114
+608b1d8df1716cd1d2c48dac1a13c136b290657af5d33ec41d5b0ba325dbc47d  # Rotating Exit IP: 212.17.233.110 -> 212.17.233.114
+82.153.62.53  # Rotating Exit IP: 104.250.162.55 -> 104.250.162.51
+53114a89f2c49c40d43f7e8f03340b8bd103ab5ab9b9ea1deeb26fc046b7b760  # Rotating Exit IP: 104.250.162.55 -> 104.250.162.51
+leviko-be9118.shopingggg.ir  # Rotating Exit IP: 78.24.124.193 -> 78.24.124.194
+2f0560dedd5108c0f6b303902b7679b69b721bc2b665b913c3b2dfccdf2ecbfa  # Rotating Exit IP: 78.24.124.193 -> 78.24.124.194
+leviko-es0122.shopingggg.ir  # Rotating Exit IP: 80.174.120.145 -> 80.174.120.142
+67abf7df6aabed837e9f987e609d3b5f6c2ee76e72f66f414568007ed7be249c  # Rotating Exit IP: 80.174.120.145 -> 80.174.120.142
+leviko-fi2124.shopingggg.ir  # Rotating Exit IP: 107.149.35.139 -> 107.149.35.142
+3195f029cc88280e3be379061032e9a8de313a3d290155beeb141b13cb0ea6d8  # Rotating Exit IP: 107.149.35.139 -> 107.149.35.142
+leviko-fr0793.shopingggg.ir  # Rotating Exit IP: 178.92.58.153 -> 178.92.58.151
+38b00bcbb71eafa348e56e1f93a6c935ad2f675ca4ee72893214601139891a0c  # Rotating Exit IP: 178.92.58.153 -> 178.92.58.151
+leviko-tr1857.shopingggg.ir  # Rotating Exit IP: 168.222.66.144 -> 168.222.66.142
+fe82e28e8a33eb4e7c87c39cc912e2dbe35fd8abfead4e26da86d5d2cbd2d529  # Rotating Exit IP: 168.222.66.144 -> 168.222.66.142
+leviko-de3540.shopingggg.ir  # Rotating Exit IP: 217.216.242.129 -> 217.216.242.133
+58538ea52e7f391a6f925cd787c73b007edf8a06bda127b341de52d010d06f00  # Rotating Exit IP: 217.216.242.129 -> 217.216.242.133
+64.204.147.141  # Rotating Exit IP: 64.204.212.145 -> 64.204.212.141
+d723e3c393cdd2ff5b4bd8f8e191658182bd57c6dfdf6b3d165eea69705925ec  # Rotating Exit IP: 64.204.212.145 -> 64.204.212.141
+151.242.31.42  # Rotating Exit IP: 212.17.233.39 -> 212.17.233.42
+3569acddffb31feb5b1ccccd3a47dab7b76b6d2ff3601c3cd9fb2369d9328fbb  # Rotating Exit IP: 212.17.233.39 -> 212.17.233.42
+leviko-gb1477.shopingggg.ir  # Rotating Exit IP: 151.247.101.82 -> 151.247.101.78
+77189bbbfe5beb47e6e84f3eff340e80a95d5e841d7e4f1b51df448594da4867  # Rotating Exit IP: 151.247.101.82 -> 151.247.101.78
+82.153.62.78  # Rotating Exit IP: 151.247.101.23 -> 151.247.101.24
+529a8fe392eefe39d9386881672b75037bb4e8b4dc4419d9d42ff542e696dcd2  # Rotating Exit IP: 151.247.101.23 -> 151.247.101.24
+151.242.31.51  # Rotating Exit IP: 212.17.233.49 -> 212.17.233.51
+f9401645b73b5a6dd7e561efc9e3e901f9263f2c5c3629aceca656e7aa5bd603  # Rotating Exit IP: 212.17.233.49 -> 212.17.233.51
+82.153.62.60  # Rotating Exit IP: 151.247.101.3 -> 151.247.101.6
+0e0a2abd203bfda35ce143a36a3311445a10511eaa4c9e5c5b84d15e4d5bbaae  # Rotating Exit IP: 151.247.101.3 -> 151.247.101.6
+82.153.233.34  # Rotating Exit IP: 178.94.209.36 -> 178.94.209.33
+c639444eab6fd70e4efc0466a504f512acccbfdce2477eeb320d7eecc1b5501b  # Rotating Exit IP: 178.94.209.36 -> 178.94.209.33
+178.94.213.16  # Rotating Exit IP: 178.94.213.144 -> 178.94.213.142
+b61b90b90772e0e541ca67bcc477b4ed4f1a6cca9ec13e896be944f7c09bf905  # Rotating Exit IP: 178.94.213.144 -> 178.94.213.142
+178.208.178.8  # Rotating Exit IP: 178.208.178.134 -> 178.208.178.133
+d1491c700d1820ee7e1047ca5e24c76cdb35577582ef27ef3e27c43872e7a83f  # Rotating Exit IP: 178.208.178.134 -> 178.208.178.133
+leviko-eg9074.shopingggg.ir  # Rotating Exit IP: 87.83.235.136 -> 87.83.235.133
+2c560dd69c37f58fd5465e61e829b34716c16166d7fb65d7689d09e0379ed9f0  # Rotating Exit IP: 87.83.235.136 -> 87.83.235.133
+185.164.175.51  # Rotating Exit IP: 185.162.117.14 -> 185.162.117.15
+377c75e75ad955d4d1185e0eceaa73cd14edaa8c89501a79c3893341cbf630a5  # Rotating Exit IP: 185.162.117.14 -> 185.162.117.15
+leviko-nl9796.shopingggg.ir  # Rotating Exit IP: 147.90.31.130 -> 147.90.31.133
+e62815e5eafff219cc5eeb8bf5e61892264c03d824cc4964aca33abe2e48da9c  # Rotating Exit IP: 147.90.31.130 -> 147.90.31.133
+188.191.111.16  # Rotating Exit IP: 143.20.56.156 -> 143.20.56.153
+a02853a1caf20533e1a4c300f4af8f46d800d07353d884e4fa920ed6be2296b3  # Rotating Exit IP: 143.20.56.156 -> 143.20.56.153
+leviko-tj4084.shopingggg.ir  # Rotating Exit IP: 186.241.190.135 -> 186.241.190.133
+b4707fb4e159ed374fdb973df20b5c88346ee58c1142d1d2fd34220ba86e226d  # Rotating Exit IP: 186.241.190.135 -> 186.241.190.133
+82.23.165.69  # Rotating Exit IP: 82.23.165.194 -> 82.23.165.196
+7966a35b6153683b6a73630f9c3aa0fdb6f086a4de395a9cf600de0051d8b45e  # Rotating Exit IP: 82.23.165.194 -> 82.23.165.196
+178.83.209.52  # Rotating Exit IP: 178.83.210.47 -> 178.83.210.51
+96529373c7a3a879177e280ea84383d08f58a358ac17986f23b3094745afe8b3  # Rotating Exit IP: 178.83.210.47 -> 178.83.210.51
+64.204.147.197  # Rotating Exit IP: 64.204.212.199 -> 64.204.212.195
+378ffd27fa03a79e0aca8f2a23c2dbd39ba2c518ef270cc4f5b0422bd5055c76  # Rotating Exit IP: 64.204.212.199 -> 64.204.212.195
+leviko-rs5566.shopingggg.ir  # Rotating Exit IP: 87.86.210.143 -> 87.86.210.142
+da1240d92538f1d80de75884227ef097e0f2affe2d8003c47489719f5dec256b  # Rotating Exit IP: 87.86.210.143 -> 87.86.210.142
+194.45.47.6  # Rotating Exit IP: 194.45.47.131 -> 194.45.47.133
+34553c33e1bf60745b94b6de0edc2b883e343625f9a61e38e172408ced05c240  # Rotating Exit IP: 194.45.47.131 -> 194.45.47.133
+leviko-gb4306.shopingggg.ir  # Rotating Exit IP: 104.250.162.77 -> 104.250.162.78
+46ad27091b8afd33ae65c9f6ee1a99278cb87d26ec2b9b79fb6b7315930a897f  # Rotating Exit IP: 104.250.162.77 -> 104.250.162.78
+leviko-it4516.shopingggg.ir  # Rotating Exit IP: 185.162.117.14 -> 185.162.117.15
+d22694f543310083d2966d95769e49509c423d6e59eaf84547994ee1e876a713  # Rotating Exit IP: 185.162.117.14 -> 185.162.117.15
+202.50.253.141  # Rotating Exit IP: 80.174.118.139 -> 80.174.118.141
+efd734745ed1fb270878c7b737061e763dc3077446ab2746648b2ecec2cfbc96  # Rotating Exit IP: 80.174.118.139 -> 80.174.118.141
+178.83.209.34  # Rotating Exit IP: 178.83.210.36 -> 178.83.210.33
+f8e36caf20d945cc9856b2ed00557091c0e7875c1f3b4b3cd5ddd22dcb30b529  # Rotating Exit IP: 178.83.210.36 -> 178.83.210.33
+leviko-gb5870.shopingggg.ir  # Rotating Exit IP: 212.135.82.137 -> 212.135.82.133
+e61667fd52a5648a193483908a32da8b89121e24ba0af350229fa7615c834179  # Rotating Exit IP: 212.135.82.137 -> 212.135.82.133
+82.110.60.16  # Rotating Exit IP: 51.241.209.17 -> 51.241.209.15
+f45c7c0159fa86b1e403eeb0a3ee6f76f1cd61cc5816bfafe29e8c9e50fae0d2  # Rotating Exit IP: 51.241.209.17 -> 51.241.209.15
+185.164.175.144  # Rotating Exit IP: 185.162.119.23 -> 185.162.119.24
+72ceb5f8d125012be8c70840994d2f2170c41072f0f801b7f307e0ba780471d4  # Rotating Exit IP: 185.162.119.23 -> 185.162.119.24
+leviko-be1683.shopingggg.ir  # Rotating Exit IP: 143.20.56.71 -> 143.20.56.66
+fc27b4518f88f639c79c6495b46155f4e05656ce9dc9b8aefb6f384946afdca0  # Rotating Exit IP: 143.20.56.71 -> 143.20.56.66
+151.247.78.70  # Rotating Exit IP: 193.178.31.70 -> 193.178.31.69
+ac9de27715b472de53b582b263a7d6756c4826429a6d72327b346338ed870951  # Rotating Exit IP: 193.178.31.70 -> 193.178.31.69
+151.247.88.89  # Rotating Exit IP: 136.144.40.26 -> 136.144.40.24
+2cbfcbf2b9dcddf31531f9e912c1dab25ff9a92f3a35015c302f22891234c7bd  # Rotating Exit IP: 136.144.40.26 -> 136.144.40.24
+leviko-dk7538.shopingggg.ir  # Rotating Exit IP: 31.77.118.129 -> 31.77.118.133
+57e7a6b06f79ca7246364878504ecbc32b21458ef587e71c5590be98c780e8f9  # Rotating Exit IP: 31.77.118.129 -> 31.77.118.133
+leviko-it7543.shopingggg.ir  # Rotating Exit IP: 81.22.36.137 -> 81.22.36.133
+75dbe6a67890aed74e7a3e79164acb80e583445673e7f5d3f89d6817ae64c55f  # Rotating Exit IP: 81.22.36.137 -> 81.22.36.133
+151.247.88.24  # Rotating Exit IP: 64.204.202.22 -> 64.204.202.24
+ccd97e5950c913457fc91bfa735b7d79a52c68727d5b9ff56199eaf45aab17e6  # Rotating Exit IP: 64.204.202.22 -> 64.204.202.24
+151.247.88.6  # Rotating Exit IP: 64.204.202.7 -> 64.204.202.6
+3b5378f1007b4d4c0142595c43165e96874f961816c5e8717bc366636d810b00  # Rotating Exit IP: 64.204.202.7 -> 64.204.202.6
+leviko-sk1622.shopingggg.ir  # Rotating Exit IP: 178.83.150.129 -> 178.83.150.133
+03af5945e612292f39fb99544d3206d3e412f6d82780d07f0c6b8684f0f44e2f  # Rotating Exit IP: 178.83.150.129 -> 178.83.150.133
+leviko-it3944.shopingggg.ir  # Rotating Exit IP: 81.22.36.137 -> 81.22.36.133
+40b276da5c9e27a276ea6802067c376cf4edca17490b290ca2bdc452a904aa03  # Rotating Exit IP: 81.22.36.137 -> 81.22.36.133
+leviko-fr2484.shopingggg.ir  # Rotating Exit IP: 178.93.91.129 -> 178.93.91.133
+782bcd81bc806aa6542d76e7729f6782551de0b1406035cb63a4c2d3809cebb4  # Rotating Exit IP: 178.93.91.129 -> 178.93.91.133
+64.204.147.44  # Rotating Exit IP: 64.204.212.46 -> 64.204.212.42
+b6623413ad0197c267f76536cc8d8edc47da2ba767217979b533fdce2cd57eea  # Rotating Exit IP: 64.204.212.46 -> 64.204.212.42
+leviko-it2833.shopingggg.ir  # Rotating Exit IP: 185.162.118.18 -> 185.162.118.15
+7321875a639e9a9565559db5bdda1eb2a42f07a6083f1b8d36dd5f194d6346b7  # Rotating Exit IP: 185.162.118.18 -> 185.162.118.15
+leviko-tm4499.shopingggg.ir  # Rotating Exit IP: 212.60.154.138 -> 212.60.154.142
+edced8ee17a5be47c47ab1821e7f7a17d66723636db061fcb390d9b128643c2d  # Rotating Exit IP: 212.60.154.138 -> 212.60.154.142
+leviko-us0357.shopingggg.ir  # Rotating Exit IP: 83.245.45.129 -> 83.245.45.133
+89ba241b9a1aee9e453a49a20b2af7e73f4ffc452d6d7940654c389e24976261  # Rotating Exit IP: 83.245.45.129 -> 83.245.45.133
+leviko-be4062.shopingggg.ir  # Rotating Exit IP: 78.24.124.212 -> 78.24.124.214
+a14fd0155a0529135929046f627e72ba5807e787f540b83f4f2feeb36e0b7266  # Rotating Exit IP: 78.24.124.212 -> 78.24.124.214
+leviko-no0570.shopingggg.ir  # Rotating Exit IP: 84.75.165.148 -> 84.75.165.151
+488e2978450c1c28914d230b5b125d8fb6905c9058ff91fee1c3f1fed8491c7b  # Rotating Exit IP: 84.75.165.148 -> 84.75.165.151
+leviko-be2316.shopingggg.ir  # Rotating Exit IP: 143.20.56.178 -> 143.20.56.173
+890c35af43a8ac23bcec6fab74c0dd73e6b98bf5866761c48e7bb5f0019f7ba1  # Rotating Exit IP: 143.20.56.178 -> 143.20.56.173
+202.50.253.115  # Rotating Exit IP: 80.174.118.171 -> 80.174.118.114
+46b88a67476c78fe7448c222e944f07ff3ac4979669dcd992d6a195e2130a82d  # Rotating Exit IP: 80.174.118.171 -> 80.174.118.114
+leviko-bg2234.shopingggg.ir  # Rotating Exit IP: 82.22.99.144 -> 82.22.99.142
+38707a981b0bf95f08f8d937c8cdf8f9d60ee873f5ac3dfce8e12a07b511cea4  # Rotating Exit IP: 82.22.99.144 -> 82.22.99.142
+172.111.130.16  # Rotating Exit IP: 172.111.130.138 -> 172.111.130.142
+937c51821e509b898c21ef503f7fd08b024050a7ee2293b71258aead0c6fe6a4  # Rotating Exit IP: 172.111.130.138 -> 172.111.130.142
+leviko-sk4030.shopingggg.ir  # Rotating Exit IP: 178.83.150.139 -> 178.83.150.142
+a269d399afec2d87da20646ebcfc39c5ec037b24f898e93ff97be0deeea6e2fc  # Rotating Exit IP: 178.83.150.139 -> 178.83.150.142
+leviko-lu9294.shopingggg.ir  # Rotating Exit IP: 158.173.198.138 -> 158.173.198.142
+923f09af19a6da59a912ba2d8d0d615b65be29cfd6cb9a2845363b7696c14f92  # Rotating Exit IP: 158.173.198.138 -> 158.173.198.142
+leviko-de0884.shopingggg.ir  # Rotating Exit IP: 217.216.243.130 -> 217.216.243.133
+1a63d95f1f5b7da55fdce3ee68b3801c5e12ff1b79ffa883ebcd760efbcffd5c  # Rotating Exit IP: 217.216.243.130 -> 217.216.243.133
+leviko-gb7178.shopingggg.ir  # Rotating Exit IP: 151.247.101.13 -> 151.247.101.15
+7c2071a573e7fcb1f360b54365857d59b7b432dd6596dd425f411c5bcd9a4704  # Rotating Exit IP: 151.247.101.13 -> 151.247.101.15
+leviko-fi1385.shopingggg.ir  # Rotating Exit IP: 107.149.35.139 -> 107.149.35.142
+d95181ddb30329deeb9af20468e051133dd4850876d0ad351518c554fd7d3777  # Rotating Exit IP: 107.149.35.139 -> 107.149.35.142
+leviko-be5260.shopingggg.ir  # Rotating Exit IP: 143.20.56.99 -> 143.20.56.96
+e80afd78172bfaa7073c31f62589f75714543a862f25a3536b9ce77641f5f9b9  # Rotating Exit IP: 143.20.56.99 -> 143.20.56.96
+147.136.86.18  # Rotating Exit IP: 147.136.86.144 -> 147.136.86.142
+0dd7dd3c515eb4e6c99f8e7693bb96c08826c16f065a273de796f01c9ca3419d  # Rotating Exit IP: 147.136.86.144 -> 147.136.86.142
+178.94.237.16  # Rotating Exit IP: 178.94.237.141 -> 178.94.237.142
+660dc0ea8f2ed773e406f2ab89bfee222cc0bf8390173c82423ba730fee4da5c  # Rotating Exit IP: 178.94.237.141 -> 178.94.237.142
+202.50.253.20  # Rotating Exit IP: 80.174.118.151 -> 80.174.118.24
+3307e5afbf00956cba01752342fc6cad168bc0f0079cf387f1066cff00007340  # Rotating Exit IP: 80.174.118.151 -> 80.174.118.24
+202.50.253.24  # Rotating Exit IP: 80.174.118.151 -> 80.174.118.24
+bc11a50f8c9b7b25bc5f2b169f66c49f1da5d9d8e36afa3fc5c23270db5c38f0  # Rotating Exit IP: 80.174.118.151 -> 80.174.118.24
+leviko-gr9798.shopingggg.ir  # Rotating Exit IP: 82.47.179.152 -> 82.47.179.151
+353228f7f5cf349c47728a9a148fcd94ea47c1ce938f432583385651c1965f04  # Rotating Exit IP: 82.47.179.152 -> 82.47.179.151
+158.173.18.8  # Rotating Exit IP: 158.173.19.5 -> 158.173.19.6
+4380a7403cd9609bef092d41b45ca794bab48e793427eb6aad8a89ebd2138a0c  # Rotating Exit IP: 158.173.19.5 -> 158.173.19.6
+151.241.36.8  # Rotating Exit IP: 151.241.36.137 -> 151.241.36.133
+2d00b20108a8e3219091ec32f4b3d539f4eb045d453161a4858e84f673b838d3  # Rotating Exit IP: 151.241.36.137 -> 151.241.36.133
+147.136.86.8  # Rotating Exit IP: 147.136.86.129 -> 147.136.86.133
+4e4d6e82af73d81d55f0d6c342a39cf771a5950bb46b83d56dc936a00c735a46  # Rotating Exit IP: 147.136.86.129 -> 147.136.86.133
+188.114.97.103 # hygiene: protocol:wireguard
+178.93.212.197 # hygiene: protocol:vmess
+169.197.140.159 # hygiene: protocol:ss
+23.157.40.85 # hygiene: protocol:ss
+20.238.68.98 # hygiene: protocol:ss
+167.17.64.16 # hygiene: protocol:ss
+leviko-nl3158.shopingggg.ir # hygiene: protocol:ss
+leviko-fr6066.shopingggg.ir # hygiene: denylisted_tld:.ir
+leviko-nl7266.shopingggg.ir # hygiene: protocol:ss
+leviko-de5081.shopingggg.ir # hygiene: protocol:ss
+leviko-gb7311.shopingggg.ir # hygiene: protocol:vmess
+leviko-ee9832.shopingggg.ir # hygiene: denylisted_tld:.ir
+leviko-be0574.shopingggg.ir # hygiene: denylisted_tld:.ir
+leviko-be5155.shopingggg.ir # hygiene: denylisted_tld:.ir
+138.124.61.93 # hygiene: blocked_exit_provider:aeza
+leviko-de0720.shopingggg.ir # hygiene: denylisted_tld:.ir
+leviko-ch6366.shopingggg.ir # hygiene: protocol:vmess
+leviko-at5072.shopingggg.ir # hygiene: protocol:vmess
+leviko-sk5332.shopingggg.ir # hygiene: protocol:vmess
+leviko-ro5240.shopingggg.ir # hygiene: protocol:ss
+87.249.134.163 # hygiene: protocol:vmess
+leviko-fr9087.shopingggg.ir # hygiene: protocol:ss
+89.169.52.15 # hygiene: blocked_exit_provider:aeza
+leviko-ch4971.shopingggg.ir # hygiene: protocol:ss
+138.124.78.116 # hygiene: blocked_exit_provider:aeza
+leviko-pl1651.shopingggg.ir # hygiene: denylisted_tld:.ir
+149.88.107.42 # hygiene: protocol:ss
+155.117.141.17 # hygiene: protocol:vmess
+157.228.134.215 # hygiene: entry_blocked_country:GB
+38.114.120.110 # hygiene: protocol:vmess
+104.21.70.228 # hygiene: ws_transport
+45.92.162.173 # hygiene: entry_blocked_country:RU
+109.120.128.50 # hygiene: entry_spamhaus_asndrop:AS203273
