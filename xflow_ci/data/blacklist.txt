@@ -8092,3 +8092,63 @@ leviko-it6897.shopingggg.ir # hygiene: protocol:vmess
 45.88.176.182 # hygiene: entry_blocked_country:RU
 155.138.156.13 # hygiene: ws_transport
 56c361x.fi12.velloran.shop # hygiene: blocked_exit_provider:orion network
+leviko-de3481.shopingggg.ir  # Banned Google Region: RU
+3663ec8fe28c452b5ce0237332ca915606ee28694a53a015b6d2fad00de9deb9  # Banned Google Region: RU
+5.42.96.196  # Banned Google Region: RU
+b4745dd0ffc64cd83dd48c410cd89e9df62e62141ed4f8a0a5524b38e9564723  # Banned Google Region: RU
+79.182.72.75  # Banned Google Region: RU
+4a6942a4c0c9e6f04120ec0b0db4c624aac9220fbb8b1188956ec464f4dfa168  # Banned Google Region: RU
+zxwj8pf8.git.slowcozy.app  # Banned Google Region: RU
+5b68a9ca9ab358a15097acfda95cd7a7e775cf20b4ff0e9a982c8edf159a8c99  # Banned Google Region: RU
+77.104.95.189  # Banned Google Region: IR
+a4c0746376a27b8a57fc4056ee6756bb5147a144412e1b2769b4099fd1de6dc4  # Banned Google Region: IR
+188.114.97.246  # Rotating Exit IP: 135.233.101.59 -> 20.169.68.162
+ffc3b3e7dc9bd1135c31690a54aac4c71e0d7162b4b116569773dbe37dbf071f  # Rotating Exit IP: 135.233.101.59 -> 20.169.68.162
+162.159.195.126  # Rotating Exit IP: 135.232.232.43 -> 20.169.68.162
+e27f9e824d0cd730115d669f9c625cff7433972ba36010734741702c09a15787  # Rotating Exit IP: 135.232.232.43 -> 20.169.68.162
+8.6.112.136  # Rotating Exit IP: 9.234.22.41 -> 20.169.68.162
+d6a7f85a695a631a105f8abfe7351c250136c7d8522d8dd116ebd8c682add259  # Rotating Exit IP: 9.234.22.41 -> 20.169.68.162
+188.114.97.182  # Rotating Exit IP: 3.42.157.122 -> 20.169.68.162
+bfad2ffbf16f00e53af7ff6e305b6b29a9a1a152fbbea9c75a90f69daf2e5fcc  # Rotating Exit IP: 3.42.157.122 -> 20.169.68.162
+8.34.70.166  # Rotating Exit IP: 48.216.233.237 -> 20.169.68.162
+8296741b5ca26994e3e30f6bda37391330dbaaa474813b1684b1f8c59890c84c  # Rotating Exit IP: 48.216.233.237 -> 20.169.68.162
+149.57.28.226  # Rotating Exit IP: 57.151.137.192 -> 20.169.68.162
+a830d64b645677e838b167d778b18a3ddd51caabe761a060936dde433cadcfbc  # Rotating Exit IP: 57.151.137.192 -> 20.169.68.162
+8.34.70.36  # Rotating Exit IP: 20.83.206.117 -> 20.169.68.162
+0debe0fca3cab0cf40621381e911615243a528dde3d7177a36b4ba72831994b9  # Rotating Exit IP: 20.83.206.117 -> 20.169.68.162
+188.114.97.43  # Rotating Exit IP: 3.42.157.20 -> 20.169.68.162
+1ce8549e4e7551bfd76aa3b665b0f12501a50bbc3be714531f8e851d4f7088c5  # Rotating Exit IP: 3.42.157.20 -> 20.169.68.162
+7493d191ff61d93744d62c13bdff6b2ddcbf5e67304ef31604952f0929c5c252  # Rotating Exit IP: 48.217.36.60 -> 20.169.68.162
+8.34.70.71  # Rotating Exit IP: 48.217.36.60 -> 20.169.68.162
+1c8ce9cdee82abaf15a3f0c7cd81a79307ce417905740536ff1ca0a2926f408f  # Rotating Exit IP: 48.217.36.60 -> 20.169.68.162
+103.108.95.228  # Rotating Exit IP: 3.42.157.122 -> 20.169.68.162
+0d1f5fcf62e19c1f08dd24f6283ac8ea50a11f4a9029266abb5c01fbd0efa5f6  # Rotating Exit IP: 3.42.157.122 -> 20.169.68.162
+188.114.96.80  # Rotating Exit IP: 48.216.233.237 -> 20.169.68.162
+eb12a5e7c97414435bd028ff6a9aa6023d315d3af3eedd11b0833c6249aa85db  # Rotating Exit IP: 48.216.233.237 -> 20.169.68.162
+193.151.160.7  # Rotating Exit IP: 193.151.160.131 -> 193.151.160.133
+f3525e4d2afb9dba6f2ef2564157652cfef2e1b52ef0368ceaba2a200213ffab  # Rotating Exit IP: 193.151.160.131 -> 193.151.160.133
+64.204.147.205  # Rotating Exit IP: 64.204.212.200 -> 64.204.212.204
+39c8270bf07222a1daeb8e9f90f17753e4df35d766bfdbf8bf4de01efd36abd0  # Rotating Exit IP: 64.204.212.200 -> 64.204.212.204
+82.152.192.65  # Rotating Exit IP: 78.24.124.132 -> 78.24.124.133
+8e565f8dec6ac594f4e29c31e96ec19bd4c97f70dc564b6be28b05b84eab29fa  # Rotating Exit IP: 78.24.124.132 -> 78.24.124.133
+leviko-be3413.shopingggg.ir  # Rotating Exit IP: 143.20.56.71 -> 143.20.56.66
+8a392aba65ee2121eaae758275c77d40761d7a3bce711ebb0ea7fcc21755a9a5  # Rotating Exit IP: 143.20.56.71 -> 143.20.56.66
+82.152.192.117  # Rotating Exit IP: 78.24.124.246 -> 78.24.124.244
+debe2aac3ae0757011682caf8427a9fe9c2475ec3c521c506a495599255e1820  # Rotating Exit IP: 78.24.124.246 -> 78.24.124.244
+151.247.88.80  # Rotating Exit IP: 136.144.40.11 -> 136.144.40.15
+e6febda0d1e5cf316957337cbc01b64775478aee8fb589446b1e0e48e3d062da  # Rotating Exit IP: 136.144.40.11 -> 136.144.40.15
+82.110.60.88  # Rotating Exit IP: 192.132.193.14 -> 192.132.193.15
+d70d7ac756eb9fed19c430a29773558ebe2bbc1d81d4375210760c9f2cb61a33  # Rotating Exit IP: 192.132.193.14 -> 192.132.193.15
+151.247.78.78  # Rotating Exit IP: 193.178.31.80 -> 193.178.31.78
+01be535ea70fdb01547866e642cd5dca4d3bc5da886acf1d2dfdf9c429e5441c  # Rotating Exit IP: 193.178.31.80 -> 193.178.31.78
+151.247.78.9  # Rotating Exit IP: 193.178.31.9 -> 193.178.31.6
+5430777a75da348b5d66f759e2ca26ec3fa18ee66169aea8bf901ab4395e0f07  # Rotating Exit IP: 193.178.31.9 -> 193.178.31.6
+82.152.192.109  # Rotating Exit IP: 78.24.124.235 -> 78.24.124.234
+4f8c7fd1da921ebcac34aa344177122545fc5086249b3be9a7a89b01585ec61d  # Rotating Exit IP: 78.24.124.235 -> 78.24.124.234
+188.114.96.123 # hygiene: protocol:wireguard
+167.17.64.182 # hygiene: protocol:ss
+sw3.abyssguard.online # hygiene: entry_spamhaus_asndrop:AS215439
+tr.itgyounes.ir # hygiene: protocol:trojan
+gr.itgyounes.ir # hygiene: denylisted_tld:.ir
+h2.1xu.ccwu.cc # hygiene: unknown_exit
+95.56.251.134 # hygiene: unknown_exit
