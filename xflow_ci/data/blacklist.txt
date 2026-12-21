@@ -8440,3 +8440,38 @@ stream-east.livemusic.ac # hygiene: cross_continent_mismatch:LT->KZ
 104.21.6.186 # hygiene: ws_transport
 216.152.155.195 # hygiene: protocol:ss
 select-kr.ddnskunlun.com # hygiene: protocol:vmess
+2605dax.de7.corvelin.icu  # Banned Google Region: RU
+e2385ae6abca0a69b9b3fcf01cb101b3cac5e9a659cda92b90e75703a9af3320  # Banned Google Region: RU
+s4.ir-learn.com  # Banned Google Region: IR
+5fa38ee9ed745efcb7949f1ee885d436881138a9529b322a0baae89e93d02c48  # Banned Google Region: IR
+163.128.98.245  # Banned Google Region: IR
+3bf2f530c6fe99f508001df423df94a76f507d780fa60c37c322535c6b19a2ac  # Banned Google Region: IR
+164.37.224.246  # Banned Google Region: RU
+03481bf7cc0fe2cc88747217d1042454b5141080beb3a43572dfd1cc179dde00  # Banned Google Region: RU
+45.133.210.186  # IPv6 Exit IP: 2a01:e5c0:4d1b::2
+e831aaa5915a2464d89e501feeae11b177107178fac952274116c83c15ddb910  # IPv6 Exit IP: 2a01:e5c0:4d1b::2
+8.6.112.122  # Rotating Exit IP: 135.233.101.59 -> 3.42.157.163
+a06576b487d5cfbb24a7ecce1e28fe3a73d0b09a11bd7e4c515f9bdd3dce9625  # Rotating Exit IP: 135.233.101.59 -> 3.42.157.163
+8.6.112.248  # Rotating Exit IP: 52.165.59.157 -> 3.42.157.163
+6b920ea9c8e1398cd0f98571b08795ed165891e10b28977f3d0c7d881f32a07f  # Rotating Exit IP: 52.165.59.157 -> 3.42.157.163
+8.6.112.171  # Rotating Exit IP: 9.234.22.41 -> 3.42.157.163
+dc172c0c13a8b7a6196e307bbc1b8c02351604993e197e222f3b3352b49cf11f  # Rotating Exit IP: 9.234.22.41 -> 3.42.157.163
+162.159.195.241  # Rotating Exit IP: 3.42.157.122 -> 3.42.157.163
+c13f678bc6d47dfbbaba46c177c2f7be8ea3934ec6fa1b7c63819ee7dad315c0  # Rotating Exit IP: 3.42.157.122 -> 3.42.157.163
+193.148.253.75  # Rotating Exit IP: 150.251.143.15 -> 79.182.70.192
+28331b78a14b2dbc04ca85be48978cf7182cd592c5c1ae15a07f823f00f4aa2a  # Rotating Exit IP: 150.251.143.15 -> 79.182.70.192
+68.67.199.180  # Rotating Exit IP: 216.122.160.175 -> 216.122.160.177
+d2ea9043533dc0768f54c0bb455eeca1f81c02d8fefd779d419b6904b00af4a3  # Rotating Exit IP: 216.122.160.175 -> 216.122.160.177
+185.215.133.8  # Rotating Exit IP: 185.215.133.134 -> 185.215.133.133
+ef03323e000ad502dcc4a338af9dc2d7ba3b19b90eefdc08f08458c97d403942  # Rotating Exit IP: 185.215.133.134 -> 185.215.133.133
+87.82.61.18  # Rotating Exit IP: 87.82.63.18 -> 87.82.63.15
+edf7895350fac6637023d7c4de02158a992966f648fe790c32cf929ad866f3af  # Rotating Exit IP: 87.82.63.18 -> 87.82.63.15
+fc82dfx.nl8.h1clayd.click  # Rotating Exit IP: 150.251.143.15 -> 79.182.70.183
+b5d75cf73b606deaa6086b707a41c459affa331945970b7b23e0082fa73f76a4  # Rotating Exit IP: 150.251.143.15 -> 79.182.70.183
+82.153.233.52  # Rotating Exit IP: 178.94.209.47 -> 178.94.209.51
+0426367449786101efffb73885b1ea919151bb4412403eb64077320d25729c7c  # Rotating Exit IP: 178.94.209.47 -> 178.94.209.51
+188.191.111.26  # Rotating Exit IP: 143.20.56.167 -> 143.20.56.163
+ec43c9e10da5f667b545adcc5bfa2d16e7105b89505637326d014e8b0fc4de0a  # Rotating Exit IP: 143.20.56.167 -> 143.20.56.163
+sub.darvaze-mamad.ir  # IPv6 Exit IP: 2600:1f11:b73:f700:c7a3:5f7e:b6f5:e518
+6f9199bffc0e261f1c3519976b3432f858da2896aa3d39481ffc1daabf20af28  # IPv6 Exit IP: 2600:1f11:b73:f700:c7a3:5f7e:b6f5:e518
+8.6.112.64 # hygiene: protocol:wireguard
