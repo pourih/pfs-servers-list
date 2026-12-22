@@ -33,7 +33,7 @@ allowed_ports:
   - 443
   - 8443
 
-max_per_country_provider: 2
+max_per_country_provider: 0
 
 denylisted_tlds:
   - ir
