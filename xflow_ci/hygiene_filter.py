@@ -671,7 +671,8 @@ def apply_hygiene_filter(
 
     blocked_countries = {str(c).strip().upper() for c in rules.get("blocked_countries", ["IR", "RU", "BY", "CN"])}
     allowed_ports = {int(p) for p in rules.get("allowed_ports", [443, 8443])}
-    max_per_group = max(1, int(rules.get("max_per_country_provider", 2)))
+    raw_cap = rules.get("max_per_country_provider", 2)
+    max_per_group = int(raw_cap) if raw_cap is not None else 0
     denylisted_tlds = [str(x).lower().lstrip(".") for x in rules.get("denylisted_tlds", [])]
     denylisted_suffixes = [str(x).lower().lstrip(".") for x in rules.get("denylisted_domain_suffixes", [])]
     blocked_asns = {int(a) for a in rules.get("blocked_asns", [])}
@@ -934,21 +935,26 @@ def apply_hygiene_filter(
         )
 
     # 5. Cap at max_per_country_provider (prefer unwarned, then highest stars)
-    groups: dict[tuple[str, str], list[_CandidateRow]] = {}
-    for row in survivors:
-        prov_key = re.sub(r"\s+", " ", row.exit_provider.strip().lower())
-        groups.setdefault((row.exit_cc, prov_key), []).append(row)
+    if max_per_group > 0:
+        groups: dict[tuple[str, str], list[_CandidateRow]] = {}
+        for row in survivors:
+            prov_key = re.sub(r"\s+", " ", row.exit_provider.strip().lower())
+            groups.setdefault((row.exit_cc, prov_key), []).append(row)
 
-    kept_indices: set[int] = set()
-    cap_pruned_count = 0
-    for grp in groups.values():
-        grp.sort(key=lambda r: (len(r.warnings) > 0, -r.stars, r.orig_idx))
-        for kept in grp[:max_per_group]:
-            kept_indices.add(kept.orig_idx)
-        cap_pruned_count += max(0, len(grp) - max_per_group)
+        kept_indices: set[int] = set()
+        cap_pruned_count = 0
+        for grp in groups.values():
+            grp.sort(key=lambda r: (len(r.warnings) > 0, -r.stars, r.orig_idx))
+            for kept in grp[:max_per_group]:
+                kept_indices.add(kept.orig_idx)
+            cap_pruned_count += max(0, len(grp) - max_per_group)
 
-    final_rows = [row for row in survivors if row.orig_idx in kept_indices]
-    final_rows.sort(key=lambda r: r.orig_idx)
+        final_rows = [row for row in survivors if row.orig_idx in kept_indices]
+        final_rows.sort(key=lambda r: r.orig_idx)
+    else:
+        final_rows = list(survivors)
+        cap_pruned_count = 0
+
     warned_count = sum(1 for row in final_rows if row.warnings)
 
     # 6. Write filtered output atomically
