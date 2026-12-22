@@ -8920,3 +8920,78 @@ edeb58d3efdf4b13e67ddf0439c428f6e0470ba6e47e9d33e53af6aa388c6103  # Rotating Exi
 glance.asuscomm.com # hygiene: protocol:ss
 104.21.57.84 # hygiene: protocol:vmess
 186.241.112.32 # hygiene: protocol:vmess
+46.246.98.155  # Banned Google Region: IR
+2a0f19f5b0b10b434e3e007d74a266de688d19f5b8f421610a880c6aef843354  # Banned Google Region: IR
+31.76.104.177  # Banned Google Region: RU
+8498b78f4bbc91fdfa744fa91621f83db2fcfd66252f6839506f7300afa1cfad  # Banned Google Region: RU
+103.24.207.129  # Banned Region: RU
+2724d75e0eea067f82c176d90eddab9910bc6957f3cb80ee052d8ca0a378baf9  # Banned Region: RU
+ru4.fghy27.top  # Banned Region: RU
+650658c1a855f8709a641ed74b040a34e0c43afa1239d6f1ffdc610d9e7bd078  # Banned Region: RU
+156.9.34.27  # Banned Google Region: RU
+72b819e1f286d054ade1d9ca855347fda48a40efd3a83102c3783dbfe4785aaa  # Banned Google Region: RU
+82.202.178.131  # Banned Google Region: RU
+a748384772a79c9c0315129e3a502a4177dd25199a7f1a191609c2d4d2532448  # Banned Google Region: RU
+135.126.21.51  # Banned Google Region: RU
+4e477801b5d11834dc2e3d010a045ca012a1bb7330effba9e9f5e176414f7dd6  # Banned Google Region: RU
+russia-tcp.h1.vpnprime.ru  # Banned Region: RU
+7c1275b8eda9547ed47e612842b5bd3a7963ab62f5471a40bd447386ae46b1e3  # Banned Region: RU
+dr-2.gafegep.ir  # Banned Region: HK
+94327b40ec41090d8d4745a39d0c7cc6984245a35ccf81b6f169fb6557ea97a3  # Banned Region: HK
+2e84bc96ef55b5aedcc454b6f08e862259dd27c161bb10359d7bde31c9ae4dda  # Banned Google Region: RU
+155.212.215.147  # Banned Google Region: RU
+ff2bca513ebf837a3c271a7754573a2c474551c5f7d879682f4fe5a9a748361b  # Banned Google Region: RU
+195.206.235.139  # Banned Google Region: RU
+bafed0d88b9496ff324f3be1a21cc57dc36cb5e0b81e63253a95b635b73097a6  # Banned Google Region: RU
+api-06.maxcdn.cx  # Banned Google Region: RU
+a7f5596e4967bb199e2b2cc54ec005032594320a616b0854744ac4df0b1e65a1  # Banned Google Region: RU
+cc3f27x.nl28.kettlemoor.icu  # Banned Google Region: RU
+43eddde88d557ffe35bb4c30390ab0a5e6040dab043eb0ec94c7c508f472a5fc  # Banned Google Region: RU
+at-204-6vta.tunel-to-russia.site  # IPv6 Exit IP: 2a12:5940:58bd::2
+256f6e91b93365742a2e422eadb7a7548425d2240bd3da7f945579ebc498f6e7  # IPv6 Exit IP: 2a12:5940:58bd::2
+nl-205-z99s.tunel-to-russia.site  # IPv6 Exit IP: 2a0b:4140:85a3::2
+c506debf98cf72f28b48ce76a2962526f8bac779614af903dd2629b675b7c8d8  # IPv6 Exit IP: 2a0b:4140:85a3::2
+162.159.195.2  # Rotating Exit IP: 3.42.157.122 -> 172.134.220.243
+a3cac895f4d1f2396044477e5b7f299047c76677f777cdbaa15e429097ebbfef  # Rotating Exit IP: 3.42.157.122 -> 172.134.220.243
+188.114.97.89  # Rotating Exit IP: 3.42.157.20 -> 172.134.220.243
+9dd2dfa2e23c8d457542c8a07de66ed8c348c482e288bc8dd5de1973f0896ae3  # Rotating Exit IP: 3.42.157.20 -> 172.134.220.243
+188.114.96.192  # Rotating Exit IP: 172.208.62.165 -> 172.134.220.243
+28132d79121115ebacd03066ff00549581fa748a7b730501a5a019376c1088eb  # Rotating Exit IP: 172.208.62.165 -> 172.134.220.243
+8.34.70.20  # Rotating Exit IP: 172.208.92.163 -> 172.134.220.243
+60d473c9e042d80c7b61682cbfc40727ba5e3aa925567634869485af2df4c2e8  # Rotating Exit IP: 172.208.92.163 -> 172.134.220.243
+8.6.112.66  # Rotating Exit IP: 3.42.157.163 -> 172.134.220.243
+cdabd36e15b9186db51f5fa67d011985ac6f3e64f2ef9a86a455d8985fd84c94  # Rotating Exit IP: 3.42.157.163 -> 172.134.220.243
+8.6.112.126  # Rotating Exit IP: 48.216.233.237 -> 172.134.220.243
+55e97fe9a231e538f93dbc121473d55b1463cd0a7520564d3ac779118ffd8354  # Rotating Exit IP: 48.216.233.237 -> 172.134.220.243
+188.114.97.244  # Rotating Exit IP: 48.217.36.60 -> 172.134.220.243
+703ac6f4225cc734acfdf53b3b65e81d02f1ce614ac1412081d689c726780fb8  # Rotating Exit IP: 48.217.36.60 -> 172.134.220.243
+8.6.112.90  # Rotating Exit IP: 48.217.244.65 -> 172.134.220.243
+3fce9e0953fb54c1e37cabc22573cc22566837be6cd0f8c52bc3c3101d8a96ad  # Rotating Exit IP: 48.217.244.65 -> 172.134.220.243
+162.159.192.0  # Rotating Exit IP: 3.42.157.163 -> 172.134.220.243
+af3b620dba80049217f32b81745fd0bfa612b763203001ccc56e69f83f8abc9a  # Rotating Exit IP: 3.42.157.163 -> 172.134.220.243
+162.159.195.168  # Rotating Exit IP: 3.42.157.132 -> 172.134.220.243
+b6c32cc044c3cfe08388633867b16e08601d375e7842e6ca464939ecb0d3847e  # Rotating Exit IP: 3.42.157.132 -> 172.134.220.243
+8.34.70.49  # Rotating Exit IP: 48.216.250.163 -> 172.134.220.243
+d352f36ecc951dffb10e0c7cf84f1364c1b6ff6327af5c84c30a7920ddfdaa26  # Rotating Exit IP: 48.216.250.163 -> 172.134.220.243
+173.232.182.106  # Rotating Exit IP: 64.83.79.106 -> 64.83.79.105
+8c37d9fef05c2af6951c7a5246f7c061c457630274320ff1d3f01bbab5bd2aab  # Rotating Exit IP: 64.83.79.106 -> 64.83.79.105
+79.182.70.190  # Rotating Exit IP: 150.251.143.15 -> 79.182.70.183
+56edee5f60d12a563c236a8a21a8fc335a3a7557b6e621f35d90dd9f1fe29ff5  # Rotating Exit IP: 150.251.143.15 -> 79.182.70.183
+82.23.165.70  # Rotating Exit IP: 82.23.165.194 -> 82.23.165.196
+0b611193502f6eebdd6d6864865500b81c03b8ad1e2bbb073c00d66e44c25c97  # Rotating Exit IP: 82.23.165.194 -> 82.23.165.196
+95.155.131.106  # Rotating Exit IP: 159.253.3.101 -> 159.253.3.105
+0713d8e765e1e423464b42cbff5edbea960e6155f675ad7dde946fe8f666a19d  # Rotating Exit IP: 159.253.3.101 -> 159.253.3.105
+151.242.31.143  # Rotating Exit IP: 212.17.233.140 -> 212.17.233.141
+92e1142f82a7d8406349808775c5f3549511e41432befa48650df52c437bb603  # Rotating Exit IP: 212.17.233.140 -> 212.17.233.141
+82.153.62.42  # Rotating Exit IP: 104.250.162.45 -> 104.250.162.42
+9e74877a6ea6971dcb58efe139ee07528bbbdbf43a8399b8ce11b6cfadce6720  # Rotating Exit IP: 104.250.162.45 -> 104.250.162.42
+155.117.215.16  # Rotating Exit IP: 155.117.215.139 -> 155.117.215.142
+0bdf0b3b3c4f4baf751758cdcbc783f35b80bb8f124be59223212d278ce0da7e  # Rotating Exit IP: 155.117.215.139 -> 155.117.215.142
+202.50.253.34  # Rotating Exit IP: 80.174.118.153 -> 80.174.118.33
+983c7b8fac8492c08b415fdf4d41e5af7a12688f030d52056aeab1c3a4f34e2e  # Rotating Exit IP: 80.174.118.153 -> 80.174.118.33
+8.6.112.12 # hygiene: protocol:wireguard
+23.166.88.207 # hygiene: protocol:ss
+37.9.4.23 # hygiene: unknown_exit
+82.41.188.20 # hygiene: blocked_exit_provider:orion network
+94.184.39.166 # hygiene: entry_spamhaus_asndrop:AS198926
+79.174.92.10 # hygiene: unknown_exit
