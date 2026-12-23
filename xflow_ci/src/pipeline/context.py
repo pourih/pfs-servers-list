@@ -25,9 +25,11 @@ class NodeCandidate:
     reliability_factor: float = 1.0
     exit_ip: str | None = None
     country_code: str | None = None
+    exit_city: str | None = None
     isp: str | None = None
     google_country: str | None = None
     is_google_bad: bool = False
+    hygiene_warnings: tuple[str, ...] = ()
     cumulative_score: int = 0
     tournament_rank: int | None = None
     consecutive_zero_runs: int = 0
