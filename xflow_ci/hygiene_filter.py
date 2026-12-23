@@ -656,7 +656,7 @@ def _resolve_hosts(hosts: set[str], max_workers: int = 16) -> dict[str, list[ipa
                     ips.append(ipaddress.ip_address(ip_s))
                 except ValueError:
                     continue
-        except OSError:
+        except (OSError, UnicodeError, ValueError):
             pass
         return hostname, ips
 
