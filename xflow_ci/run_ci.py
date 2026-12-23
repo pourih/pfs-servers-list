@@ -19,8 +19,6 @@ XFLOW_CI_ROOT = Path(__file__).resolve().parent
 if str(XFLOW_CI_ROOT) not in sys.path:
     sys.path.insert(0, str(XFLOW_CI_ROOT))
 
-from hygiene_filter import HygieneFeedError, HygieneFilterResult, apply_hygiene_filter
-
 from src.cli.capabilities import configure_console_encoding, create_console
 from src.cli.logging_bridge import cli_logging_bridge
 from src.cli.presenter import CIEventSubscriber, write_github_step_summary
@@ -138,20 +136,22 @@ def _write_blacklist_additions(
     return added
 
 
-def _render_hygiene_console(console: Console, res: HygieneFilterResult) -> None:
-    """Print post-export hygiene filter stats and drop reasons to the CI console."""
+def _render_hygiene_console(console: Console, hf: dict[str, Any]) -> None:
+    """Print hygiene stage stats and drop reasons to the CI console."""
     lines = [
         (
-            f"Input: {res.input_count} | Hard-dropped: {res.hard_dropped_count} | "
-            f"Cap-pruned: {res.cap_pruned_count} | Warned: {res.warned_count} | "
-            f"Surviving (xflow.txt): {res.surviving_count} | Blacklist +{res.blacklist_added_count}"
+            f"Input: {hf.get('input_count', 0)} | Hard-dropped: {hf.get('hard_dropped_count', 0)} | "
+            f"Cap-pruned: {hf.get('cap_pruned_count', 0)} | Warned: {hf.get('warned_count', 0)} | "
+            f"Surviving (xflow.txt): {hf.get('surviving_count', 0)} | Blacklist +{hf.get('blacklist_added_count', 0)}"
         )
     ]
-    if res.hard_drop_reasons:
-        reasons_str = ", ".join(f"{k}={v}" for k, v in sorted(res.hard_drop_reasons.items()))
+    reasons = hf.get("hard_drop_reasons") or {}
+    if reasons:
+        reasons_str = ", ".join(f"{k}={v}" for k, v in sorted(reasons.items()))
         lines.append(f"Hard-drop reasons: {reasons_str}")
-    if res.warning_tag_counts:
-        tags_str = ", ".join(f"[{k}]={v}" for k, v in sorted(res.warning_tag_counts.items()))
+    tags = hf.get("warning_tag_counts") or {}
+    if tags:
+        tags_str = ", ".join(f"[{k}]={v}" for k, v in sorted(tags.items()))
         lines.append(f"Warning tags: {tags_str}")
     console.print(Panel("\n".join(lines), title="Hygiene Filter Summary", border_style="cyan"))
 
@@ -324,7 +324,6 @@ async def execute_ci_run(
                         presenter.render_final_summary(ctx, elapsed_sec=elapsed, interrupted=True)
                 exit_code = 1
 
-        hygiene_res: HygieneFilterResult | None = None
         if exit_code == 0 and ctx is not None:
             elapsed = round(time.perf_counter() - t_start, 2)
             meta["elapsed_sec"] = elapsed
@@ -337,50 +336,40 @@ async def execute_ci_run(
             meta["output_file"] = exported_file
             meta["csv_file"] = csv_file
 
+            if "hygiene_hard_dropped" in ctx.metadata:
+                hard_dropped = int(ctx.metadata.get("hygiene_hard_dropped", 0))
+                cap_pruned = int(ctx.metadata.get("hygiene_cap_pruned", 0))
+                meta["hygiene_filter"] = {
+                    "input_count": len(ctx.candidates) + hard_dropped + cap_pruned,
+                    "surviving_count": len(ctx.candidates),
+                    "hard_dropped_count": hard_dropped,
+                    "cap_pruned_count": cap_pruned,
+                    "warned_count": int(ctx.metadata.get("hygiene_warned", 0)),
+                    "blacklist_added_count": int(ctx.metadata.get("hygiene_blacklist_added", 0)),
+                    "hard_drop_reasons": dict(ctx.metadata.get("hygiene_hard_drop_reasons") or {}),
+                    "warning_tag_counts": dict(ctx.metadata.get("hygiene_warning_tag_counts") or {}),
+                }
+
             if meta["is_publishing_workflow"]:
                 out_exists = bool(exported_file) and Path(str(exported_file)).is_file()
-                if out_exists:
-                    rules_path = cfg.base_dir / "data" / "hygiene_rules.yaml"
-                    try:
-                        hygiene_res = apply_hygiene_filter(
-                            candidate_file=Path(str(exported_file)),
-                            rules_path=rules_path,
-                            blacklist_file=cfg.paths.blacklist_file,
-                            base_dir=cfg.base_dir,
-                            db_path=cfg.paths.database_path,
-                            ctx_candidates=ctx.candidates,
-                        )
-                        meta["surviving_count"] = hygiene_res.surviving_count
-                        meta["hygiene_filter"] = hygiene_res.to_meta_dict()
-                    except HygieneFeedError as err:
-                        meta["status"] = "failed"
-                        meta["publish_output"] = False
-                        presenter.emit_error(f"Hygiene filter aborted: {redact_text(str(err))}")
-                        exit_code = 1
-
-                if exit_code == 0:
-                    surviving = int(meta["surviving_count"])
-                    if surviving >= meta["min_nodes"] and out_exists:
-                        meta["status"] = "success"
-                        meta["publish_output"] = True
-                    else:
-                        meta["status"] = "empty"
-                        meta["publish_output"] = False
-                        presenter.emit_warning(
-                            f"Surviving count ({surviving}) is below --min-nodes={meta['min_nodes']}; "
-                            "skipping xflow.txt update to preserve last known good snapshot."
-                        )
+                surviving = int(meta["surviving_count"])
+                if surviving >= meta["min_nodes"] and out_exists:
+                    meta["status"] = "success"
+                    meta["publish_output"] = True
                 else:
+                    meta["status"] = "empty"
                     meta["publish_output"] = False
+                    presenter.emit_warning(
+                        f"Surviving count ({surviving}) is below --min-nodes={meta['min_nodes']}; "
+                        "skipping xflow.txt update to preserve last known good snapshot."
+                    )
             else:
-                # Non-publishing workflows (such as subrank) succeed without updating xflow.txt.
                 meta["status"] = "success"
                 meta["publish_output"] = False
 
-            if exit_code == 0:
-                presenter.render_final_summary(ctx, elapsed_sec=elapsed, interrupted=False)
-                if hygiene_res is not None:
-                    _render_hygiene_console(out_console, hygiene_res)
+            presenter.render_final_summary(ctx, elapsed_sec=elapsed, interrupted=False)
+            if isinstance(meta.get("hygiene_filter"), dict):
+                _render_hygiene_console(out_console, meta["hygiene_filter"])
         elif ctx is not None:
             meta["surviving_count"] = len(ctx.candidates)
             meta["geo_rate_limited"] = int(
