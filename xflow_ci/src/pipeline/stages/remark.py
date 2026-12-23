@@ -12,6 +12,8 @@ from src.pipeline.context import NodeCandidate, PipelineContext
 
 logger = logging.getLogger(__name__)
 
+_DEMOTED_WARNING_TAGS = frozenset({"proxy", "unverified"})
+
 
 @register_stage("remark")
 class RemarkStage(Stage):
@@ -34,6 +36,7 @@ class RemarkStage(Stage):
 
     def _format_remark(self, cand: NodeCandidate, prefix: str) -> str:
         """Format candidate remark according to template variables."""
+        is_demoted = any(tag in _DEMOTED_WARNING_TAGS for tag in (cand.hygiene_warnings or ()))
         values: dict[str, Any] = {
             "prefix": prefix,
             "seq_id": cand.seq_id if cand.seq_id is not None else 0,
@@ -63,17 +66,23 @@ class RemarkStage(Stage):
                 else ""
             ),
             "protocol": (cand.node.protocol or "").upper(),
+            "warn": "⚠️" if is_demoted else "",
         }
 
         try:
-            return self.template.format(**values)
+            remark = self.template.format(**values).strip()
         except Exception as err:
             logger.warning("Remark template error: %s. Falling back to default format.", err)
-            return (
+            remark = (
                 f"{prefix}-{values['seq_id']:04d} | "
                 f"{values['flag']} {values['cc']} | "
                 f"{values['isp']} | {values['score']}pts"
             )
+
+        if is_demoted and "⚠️" not in remark:
+            remark = f"⚠️ {remark}"
+
+        return remark
 
     async def execute(self, ctx: PipelineContext) -> PipelineContext:
         prefix = ctx.config.general.node_prefix or "xflow"
