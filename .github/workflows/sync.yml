@@ -19,8 +19,8 @@ jobs:
       # One source per line. To add another source, add a new line.
       SOURCE_URLS: |
         https://raw.githubusercontent.com/HakurouKen/free-node/refs/heads/main/public
-        https://raw.githubusercontent.com/sinavm/SVM/refs/heads/main/subscriptions/xray/base64/mix
-        https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/Z.txt
+        https://raw.githubusercontent.com/bobrinaw/vlessforu/refs/heads/main/working_configs.txt
+        https://raw.githubusercontent.com/luxxuria/harvester/refs/heads/main/ping_tested.txt
       # One target file per line. All listed files receive identical content.
       TARGET_FILES: |
         verified.txt
