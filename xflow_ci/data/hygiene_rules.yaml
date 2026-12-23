@@ -11,7 +11,9 @@ feeds:
   sapics_country_v4: "https://github.com/sapics/ip-location-db/releases/download/latest/user-country-ipv4.csv"
   sapics_country_v6: "https://github.com/sapics/ip-location-db/releases/download/latest/user-country-ipv6.csv"
   firehol_level1: "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level1.netset"
+  firehol_level2: "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level2.netset"
   firehol_proxies: "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_proxies.netset"
+  abuseipdb_s100_30d: "https://raw.githubusercontent.com/borestad/blocklist-abuseipdb/main/abuseipdb-s100-30d.ipv4"
 
 # Optional drop toggles: false keeps nodes with a warning tag in their remark.
 toggles:
@@ -34,6 +36,21 @@ allowed_ports:
   - 8443
 
 max_per_country_provider: 0
+
+# City + global cluster caps (used once hygiene moves into the main pipeline)
+max_per_asn_city: 1
+max_per_asn_global: 4
+max_per_credential_cluster: 4
+
+# Only these severe categories should be written permanently to blacklist.txt
+blacklist_hard_reasons:
+  - "spamhaus_drop"
+  - "spamhaus_asndrop"
+  - "firehol_level1"
+  - "firehol_level2"
+  - "abuseipdb_s100_30d"
+  - "blocked_asn"
+  - "blocked_country"
 
 denylisted_tlds:
   - ir
