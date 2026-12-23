@@ -17,6 +17,7 @@ class NodeRecord:
     seq_id: int | None = None
     exit_ip: str | None = None
     geo_country: str | None = None
+    exit_city: str | None = None
     isp: str | None = None
     google_country: str | None = None
     is_google_bad: int = 0
@@ -33,6 +34,7 @@ class NodeRecord:
     @classmethod
     def from_row(cls, row: Any) -> NodeRecord:
         """Construct a NodeRecord instance from a sqlite3.Row or mapping."""
+        keys = set(row.keys()) if hasattr(row, "keys") else set()
         return cls(
             node_id=row["node_id"],
             seq_id=row["seq_id"] if row["seq_id"] is not None else None,
@@ -42,6 +44,7 @@ class NodeRecord:
             port=int(row["port"]),
             exit_ip=row["exit_ip"] or None,
             geo_country=row["geo_country"] or None,
+            exit_city=(row["exit_city"] or None) if "exit_city" in keys else None,
             isp=row["isp"] or None,
             google_country=row["google_country"] or None,
             is_google_bad=int(row["is_google_bad"] or 0),
