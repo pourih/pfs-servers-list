@@ -3,7 +3,7 @@ from src.pipeline.stages.diagnostic import PhysicsDiagnosticStage, calculate_eff
 from src.pipeline.stages.export import ExportStage
 from src.pipeline.stages.filter import FilterStage
 from src.pipeline.stages.geo import GeoLookupStage
-from src.pipeline.stages.greynoise import GreyNoiseStage
+from src.pipeline.stages.hygiene import HygieneStage
 from src.pipeline.stages.ingest import IngestStage
 from src.pipeline.stages.probe import BatchPingStage
 from src.pipeline.stages.remark import RemarkStage
@@ -19,7 +19,7 @@ __all__ = [
     "BatchPingStage",
     "GeoLookupStage",
     "IPStabilityStage",
-    "GreyNoiseStage",
+    "HygieneStage",
     "SpeedTournamentStage",
     "PhysicsDiagnosticStage",
     "calculate_effective_speed",
