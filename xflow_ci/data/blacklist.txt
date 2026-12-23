@@ -9391,3 +9391,162 @@ r4rer3.iddns.ir # hygiene: denylisted_tld:.ir
 196.196.148.227 # hygiene: entry_blocked_asn:AS58065
 31.76.119.30 # hygiene: unknown_exit
 179.236.128.13 # hygiene: entry_blocked_country:RU
+coughed-gongs.freevideochats.org  # Banned Google Region: IR
+993083c52eb46dda502df029add3a8730c2e35ac2ad17ff8abd94cc2cfaa9d80  # Banned Google Region: IR
+144.31.172.196  # Banned Google Region: RU
+bd8846da9b32c6764c598714a807a07090af9396ca4cdc179ddcde3079cb3986  # Banned Google Region: RU
+77.247.111.25  # Banned Google Region: RU
+6c7d7967cac1bb46843628e5f8623233381bf0080c65b7ec56e7120e35850867  # Banned Google Region: RU
+136.234.73.17  # Banned Region: RU
+685eabbb3892268a449d3458ed68243939fac8696a08ba7db8d3988faa59a209  # Banned Region: RU
+185.222.203.17  # Banned Google Region: IR
+7d3c9e3f9aa44afa720687acda6190d14bbf133e6b1f2ea2a8247a8b7588d1ec  # Banned Google Region: IR
+sub-edge-08-1g.xrent.cloud  # Banned Google Region: RU
+3dbfc127057f7fb59b25e79030d6800f1c9467b07de77b06c490e989fe410da6  # Banned Google Region: RU
+150.251.142.38  # Banned Google Region: RU
+01bed544b08e81d07d3f74761c54ad24e3016a73657ad4abd981b199c13286a1  # Banned Google Region: RU
+chicago-political-hawaii-enjoy.trycloudflare.com  # Banned Region: HK
+a88f5af159edb7cf7bec82df28c52515a5a641a9bed5d709abd8a377a892dc65  # Banned Region: HK
+31.129.111.234  # Banned Region: RU
+00a26f430c50dc7fcd83830f0ecf1c38fcb5f0300c99624094993dda2fd84d8a  # Banned Region: RU
+87.242.127.80  # Banned Google Region: RU
+2998981150f8c195ed02ac613c42b0e04035c06beb96a9c8c900189cfa35dce7  # Banned Google Region: RU
+pl2.wlvpn.store  # Banned Google Region: RU
+df5dc28de861901e64f8ddf27e2d00b9c46589d022832ac468d0e6a7d0aa996e  # Banned Google Region: RU
+130.78.31.143  # Banned Google Region: RU
+65681158bb01b534227f13874695e43d62df144e95f546fc0debdbed13f48a25  # Banned Google Region: RU
+168.113.187.116  # Banned Google Region: RU
+1e4fbff9e2fd4cd4ecdde8f3fcd6fc6496722b9a1828df9355004a49bd50314f  # Banned Google Region: RU
+185.23.34.54  # Banned Region: RU
+101747c9c227844d32192cf331da155f8ad809890d183c50acabcf78f36ddbef  # Banned Region: RU
+187.55.169.162  # Banned Region: RU
+7ef93b7016cd297a7a5c7b78e754c2886dec5d5098e5ccd6d07ea234ff226855  # Banned Region: RU
+f2d7f6x.ee4.quillpoint.pics  # Banned Google Region: RU
+e5efacf2e370128a25982509a8b5785cc6d44b58d1abe78ff5945a3cc10dae53  # Banned Google Region: RU
+98.89.14.169  # IPv6 Exit IP: 2600:1f18:40cc:7d00:629d:4ed4:1093:9d6
+64d110b5a554bfd735bc2b325666b05f8df3c852da828ff80e97d65c7087c20b  # IPv6 Exit IP: 2600:1f18:40cc:7d00:629d:4ed4:1093:9d6
+18.118.70.147  # IPv6 Exit IP: 2600:1f16:7f:2600:2931:f757:e91a:81c2
+b63ee40da144a3c5d1fc110e81a6a6d791963a04f437c9b268cded9c6ecbfc5d  # IPv6 Exit IP: 2600:1f16:7f:2600:2931:f757:e91a:81c2
+3.97.97.81  # IPv6 Exit IP: 2600:1f11:574:1600:32a3:c0b3:9a9e:512f
+498977021c50450c3165794a8c7287080c83f2e42342f2f39ddb23b6813751ba  # IPv6 Exit IP: 2600:1f11:574:1600:32a3:c0b3:9a9e:512f
+15.156.106.238  # IPv6 Exit IP: 2600:1f11:447:5900:56e5:ebcc:5fb1:32
+2967a4056734394211ca93b893c8b2031c8a435a59b974ca2633a9b04e0fa5fb  # IPv6 Exit IP: 2600:1f11:447:5900:56e5:ebcc:5fb1:32
+68.233.32.21  # IPv6 Exit IP: 2604:7580:f3:1:5a11:22ff:feb5:a0fe
+f87fd2e3ca2c7c1966e4133e655ece2703073bcb253314ba5b983eb19599a6ff  # IPv6 Exit IP: 2604:7580:f3:1:5a11:22ff:feb5:a0fe
+48.102.12.183  # IPv6 Exit IP: 2a01:ecc0:b000:385::2
+5b46c1849baacd6a91050256c6d161b58d6550a21f6257c948c9fe83cbfae7cf  # IPv6 Exit IP: 2a01:ecc0:b000:385::2
+aws13-e282.ir-learn.com  # IPv6 Exit IP: 2a05:d01c:f21:4a00:cf95:90a:b8e6:683c
+6ee1d9b486b4f2f5ceffffe86c76a81673ac5e3edd1046634e271b93a0bb88af  # IPv6 Exit IP: 2a05:d01c:f21:4a00:cf95:90a:b8e6:683c
+2.56.126.150  # IPv6 Exit IP: 2a14:a084:f0df::2
+6c7da2ac0c9831df7b4f5a8d10cfd9849cb7e41e2f0575503eb34ae0866dca7a  # IPv6 Exit IP: 2a14:a084:f0df::2
+48.102.12.184  # IPv6 Exit IP: 2a01:ecc0:b000:386::2
+2663ae17ecacb242ac191737aaf00b1dfe070d17b7b9bd9b489850a16e0ecbdc  # IPv6 Exit IP: 2a01:ecc0:b000:386::2
+8.6.112.232  # Rotating Exit IP: 48.217.36.60 -> 40.124.79.131
+4c6d7bcbcce13b07b4b5f38163d9579f3cdbead4c698bbeb800ea38d98b3d205  # Rotating Exit IP: 48.217.36.60 -> 40.124.79.131
+188.114.97.72  # Rotating Exit IP: 3.42.157.122 -> 40.124.79.131
+84e139d7e80766c30a293750f47286650bf854778d961e3535a6bdbaecf5490b  # Rotating Exit IP: 3.42.157.122 -> 40.124.79.131
+8.34.70.203  # Rotating Exit IP: 3.42.157.128 -> 40.124.79.131
+0031be163f3d19c70ec0d4fe278c1acc5e16593ddfdfc59b15b7ab785a225120  # Rotating Exit IP: 3.42.157.128 -> 40.124.79.131
+8.6.112.91  # Rotating Exit IP: 20.168.7.224 -> 40.124.79.131
+da48e8a82febd5e4f50a2d886542187b16b0bc8a90cc81dd5964aedaf57b061a  # Rotating Exit IP: 20.168.7.224 -> 40.124.79.131
+2606:4700:d0::a29f:c004  # Rotating Exit IP: 104.209.10.230 -> 40.124.79.131
+e4286d3a8a344f987b1643a732df45a9e854d0bcc17cf9476c9f7da2dc13101a  # Rotating Exit IP: 104.209.10.230 -> 40.124.79.131
+8.6.112.100  # Rotating Exit IP: 52.154.132.177 -> 40.124.79.131
+4694f0b148211cf8f442a7cb94e9fd1b606b10b9e0415f23faa3cac304cc39de  # Rotating Exit IP: 52.154.132.177 -> 40.124.79.131
+173.232.182.8  # Rotating Exit IP: 64.83.79.4 -> 64.83.79.6
+6279314f2b5820f270a6d591814d0b079b37fea0245238c7a112209b93e89d8c  # Rotating Exit IP: 64.83.79.4 -> 64.83.79.6
+176.126.192.9  # Rotating Exit IP: 176.126.192.136 -> 176.126.192.133
+fb0594c2b4be84ba5e9bd5a8bc60e03c74bbd47fdf68a9310f8838cf059ada41  # Rotating Exit IP: 176.126.192.136 -> 176.126.192.133
+45.43.192.63  # Rotating Exit IP: 45.43.205.64 -> 45.43.205.60
+5e0e8751054f841ca17436710fbb9984e1453198cec2c9966b9d7808219db079  # Rotating Exit IP: 45.43.205.64 -> 45.43.205.60
+45.43.192.54  # Rotating Exit IP: 45.43.205.54 -> 45.43.205.51
+dfcb13ad60a494022d4730f0a90251ca59c3a735ad74bb8c8adbcddeec284dc3  # Rotating Exit IP: 45.43.205.54 -> 45.43.205.51
+45.43.192.72  # Rotating Exit IP: 45.43.205.71 -> 45.43.205.69
+c6d26295e06a49314ca613e929c516a3ac80bd2db296b310d18e20b9f3b87601  # Rotating Exit IP: 45.43.205.71 -> 45.43.205.69
+45.43.192.36  # Rotating Exit IP: 45.43.205.32 -> 45.43.205.33
+14cce0423ca0b07835618a02d08ea8b40c89b1070143d94a55282f2b85dacbbf  # Rotating Exit IP: 45.43.205.32 -> 45.43.205.33
+45.43.192.90  # Rotating Exit IP: 45.43.205.88 -> 45.43.205.87
+ecf0c46e24790d2275afa0b9eb71fb9d100727c098b56554188f654528ce4c14  # Rotating Exit IP: 45.43.205.88 -> 45.43.205.87
+178.83.96.18  # Rotating Exit IP: 178.83.96.144 -> 178.83.96.142
+c610e89b26b7639d099486948a4da389210dfa6db3df6cb1e7713e35646c3d2d  # Rotating Exit IP: 178.83.96.144 -> 178.83.96.142
+216.122.186.63  # Rotating Exit IP: 216.122.183.58 -> 216.122.183.60
+c88d84602be4401c0c39cfe70595cf2b009878dd44e5ddc62fc537efead84677  # Rotating Exit IP: 216.122.183.58 -> 216.122.183.60
+173.232.201.9  # Rotating Exit IP: 173.232.201.129 -> 173.232.201.133
+6413414232b449253e7400e51f358e1b6cf0e0290af29a723bf20f06fd826cac  # Rotating Exit IP: 173.232.201.129 -> 173.232.201.133
+173.232.201.45  # Rotating Exit IP: 173.232.201.172 -> 173.232.201.169
+0f16d9153a2d38132273f3e122e060bacc606dd312fbe15d844932dabf24bd17  # Rotating Exit IP: 173.232.201.172 -> 173.232.201.169
+193.151.160.17  # Rotating Exit IP: 193.151.160.141 -> 193.151.160.142
+7b5a4efa420575fbe4be1a5dc11c37fd4833037d2496cf3fdeefcaa96d069f7b  # Rotating Exit IP: 193.151.160.141 -> 193.151.160.142
+178.93.212.214  # Rotating Exit IP: 198.1.233.212 -> 198.1.233.213
+9562358569889efc80bee7509ce7aeb93f78cbc2dae3c9b723b8b78f3776bf16  # Rotating Exit IP: 198.1.233.212 -> 198.1.233.213
+68.67.199.169  # Rotating Exit IP: 216.122.160.165 -> 216.122.160.168
+c9a324e4d1ce6b7072a03a99861159bb9da98e540b34ed5761a820f7011fce7a  # Rotating Exit IP: 216.122.160.165 -> 216.122.160.168
+172.252.128.35  # Rotating Exit IP: 172.252.128.157 -> 172.252.128.160
+b5bac619951416ed136b761030d36cc201a5d42d1bcb86f11c8e45e3299248a8  # Rotating Exit IP: 172.252.128.157 -> 172.252.128.160
+40.27.216.80  # Rotating Exit IP: 45.39.70.81 -> 45.39.70.78
+67056b182bfe1e97bf4710550c992fbf6d9207b4d6683ea1453bb98cb2c64eeb  # Rotating Exit IP: 45.39.70.81 -> 45.39.70.78
+193.151.163.16  # Rotating Exit IP: 193.151.163.139 -> 193.151.163.142
+541635c6f2ca16bd3d873b130aee52679729a11e931a571673718c6acbfc423b  # Rotating Exit IP: 193.151.163.139 -> 193.151.163.142
+87.83.1.18  # Rotating Exit IP: 87.83.1.146 -> 87.83.1.142
+7328718ff8a3f8b230e92b213e70d1e4634c532a1e75e788ea94b2e23ef753b9  # Rotating Exit IP: 87.83.1.146 -> 87.83.1.142
+82.153.62.99  # Rotating Exit IP: 104.250.162.57 -> 104.250.162.60
+25a9ea56b91aa173652c487c074c27b2d25eba7e23ff5c985aa4199c2dd46ff3  # Rotating Exit IP: 104.250.162.57 -> 104.250.162.60
+87.83.1.9  # Rotating Exit IP: 87.83.1.129 -> 87.83.1.133
+d4a355c71a24d81fc85492df83a62148295b4dfda8604a77879a85331a93c33a  # Rotating Exit IP: 87.83.1.129 -> 87.83.1.133
+82.152.192.32  # Rotating Exit IP: 78.24.124.28 -> 78.24.124.26
+0e1bd27c3eb9e7def58afa274003570de174371752bb5cc1ad090661c866b384  # Rotating Exit IP: 78.24.124.28 -> 78.24.124.26
+151.247.88.90  # Rotating Exit IP: 136.144.40.26 -> 136.144.40.24
+6edfc9e22345f4eff68acf1e8ec7f5942dc9310bf28e002815dc9768a12a3ee6  # Rotating Exit IP: 136.144.40.26 -> 136.144.40.24
+82.153.62.107  # Rotating Exit IP: 104.250.162.67 -> 104.250.162.69
+54e093290e05f591c737aa08f9bda6fd662e7bc2e190cae895d996ca63718492  # Rotating Exit IP: 104.250.162.67 -> 104.250.162.69
+95.155.131.124  # Rotating Exit IP: 159.253.3.124 -> 159.253.3.123
+46bd316de4ce0dc06e486d5ff283b3df0f06186136d73679d058e6676f9b9475  # Rotating Exit IP: 159.253.3.124 -> 159.253.3.123
+82.152.192.37  # Rotating Exit IP: 78.24.124.53 -> 78.24.124.47
+d43be5d0b3796a5cd69a9c8c9cd8fe4ba56bb242dae50bca3c93f7221373ef94  # Rotating Exit IP: 78.24.124.53 -> 78.24.124.47
+178.83.209.25  # Rotating Exit IP: 178.83.210.26 -> 178.83.210.24
+b071e6586b6cf6c4966af1ca93a7444156a5247a3ab9dc27dea09422f73fa723  # Rotating Exit IP: 178.83.210.26 -> 178.83.210.24
+87.82.61.52  # Rotating Exit IP: 87.82.63.50 -> 87.82.63.51
+7e39b7cb405a1a4282ad4dc382eb35ac32e4b88ce379be285efa1bb76e4dbec5  # Rotating Exit IP: 87.82.63.50 -> 87.82.63.51
+217.12.210.29  # Rotating Exit IP: 217.12.210.29 -> 2a02:27ad:dc::f1
+89f015adf98a682bfaf34b670ed3da27f7c4566887b1762ea7e6e69453ff795a  # Rotating Exit IP: 217.12.210.29 -> 2a02:27ad:dc::f1
+192.155.102.31 # hygiene: protocol:ss
+23.157.40.16 # hygiene: protocol:ss
+23.108.41.76 # hygiene: protocol:ss
+76.9.109.35 # hygiene: protocol:vmess
+91.219.212.186 # hygiene: protocol:ss
+162.251.61.152 # hygiene: protocol:ss
+162.251.61.199 # hygiene: protocol:ss
+95.173.217.120 # hygiene: protocol:ss
+62.93.176.8 # hygiene: protocol:ss
+67.220.95.182 # hygiene: protocol:ss
+23.108.41.72 # hygiene: protocol:ss
+68.67.199.207 # hygiene: protocol:ss
+23.108.41.84 # hygiene: protocol:ss
+de2.relayhub.icu # hygiene: entry_spamhaus_asndrop:AS218731
+80.253.249.208 # hygiene: entry_spamhaus_asndrop:AS218731
+de3.relaysurf.icu # hygiene: entry_spamhaus_asndrop:AS218731
+80.253.249.122 # hygiene: entry_spamhaus_asndrop:AS218731
+de1.relaysurf.icu # hygiene: entry_spamhaus_asndrop:AS218731
+80.253.249.18 # hygiene: entry_spamhaus_asndrop:AS218731
+79.127.184.108 # hygiene: protocol:ss
+us1.relaysurf.icu # hygiene: entry_spamhaus_drop
+124.198.132.54 # hygiene: entry_spamhaus_drop
+8.34.70.10 # hygiene: protocol:wireguard
+138.199.55.226 # hygiene: protocol:ss
+pl1.relayhub.icu # hygiene: entry_spamhaus_asndrop:AS218731
+pl2.relaysurf.icu # hygiene: entry_spamhaus_asndrop:AS218731
+23.108.41.70 # hygiene: protocol:ss
+23.108.41.78 # hygiene: protocol:ss
+fi2.relayhub.icu # hygiene: entry_spamhaus_asndrop:AS218731
+31.77.248.170 # hygiene: entry_spamhaus_asndrop:AS218731
+cli3056.tr2-bk6.wcloud.su # hygiene: entry_blocked_country:RU
+179.236.128.215 # hygiene: entry_blocked_country:RU
+79.127.184.113 # hygiene: protocol:ss
+142.202.49.78 # hygiene: protocol:ss
+16.8.9.3 # hygiene: protocol:ss
+us2.relayhub.icu # hygiene: entry_spamhaus_drop
+23.108.41.68 # hygiene: protocol:ss
+172.64.79.254 # hygiene: ws_transport
+67.220.74.152 # hygiene: protocol:ss
+1a62abg.ee4.quillpoint.pics # hygiene: blocked_exit_provider:orion network
+87.242.95.201 # hygiene: unknown_exit
