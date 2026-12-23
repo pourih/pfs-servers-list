@@ -280,6 +280,10 @@ class SpeedTournamentStage(Stage):
 
         ctx.candidates = sorted(
             alive_ordered,
-            key=lambda c: (len(c.hygiene_warnings) > 0, -(c.cumulative_score or 0), c.tournament_rank or 999999),
+            key=lambda c: (
+                "proxy" in c.hygiene_warnings or "unverified" in c.hygiene_warnings,
+                -(c.cumulative_score or 0),
+                c.tournament_rank or 999999,
+            ),
         )
         return ctx
