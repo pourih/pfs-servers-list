@@ -4,11 +4,9 @@
 https://raw.githubusercontent.com/pourih/pfs-servers-list/refs/heads/main/xflow.txt
 
 https://raw.githubusercontent.com/HakurouKen/free-node/refs/heads/main/public
-https://raw.githubusercontent.com/sinavm/SVM/refs/heads/main/subscriptions/xray/base64/mix
 https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/Z.txt
 https://raw.githubusercontent.com/DukeMehdi/FreeList-V2ray-Configs/refs/heads/main/Configs/All-DukeMehdi-Configs.txt
 https://raw.githubusercontent.com/AzadNetCH/Clash/refs/heads/main/AzadNet.txt
-https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/proxies.txt
 https://raw.githubusercontent.com/bobrinaw/vlessforu/refs/heads/main/working_configs.txt
 https://raw.githubusercontent.com/BlueKnightNet/blueknight_net-sub-link/refs/heads/blue-knight-net/BlueKnight.txt
 https://raw.githubusercontent.com/luxxuria/harvester/refs/heads/main/ping_tested.txt
