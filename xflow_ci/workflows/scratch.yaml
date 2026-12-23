@@ -1,5 +1,5 @@
 name: "scratch"
-description: "CI subscription harvest, latency sweep, GeoIP/Google verification, static IPv4 validation, GreyNoise filtering, and Cloudflare speed tournament"
+description: "CI subscription harvest, latency sweep, GeoIP/Google verification, static IPv4 validation, IP hygiene filtering, and Cloudflare speed tournament"
 
 pipeline:
   - stage: ingest
@@ -67,7 +67,7 @@ pipeline:
     batch_size: 40
     concurrency: 6
     timeout_sec: 8.0
-    min_speed_mbps: 0.1
+    min_speed_mbps: 1.5
     elimination_divisor: 3
     points_per_round: 1
     max_strikes: 3
