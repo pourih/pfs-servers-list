@@ -25,7 +25,6 @@ class Database:
         )
         self._conn.row_factory = sqlite3.Row
 
-        # Optimize for concurrency and durability
         with self._lock:
             self._conn.execute("PRAGMA journal_mode=WAL;")
             self._conn.execute("PRAGMA synchronous=NORMAL;")
@@ -68,6 +67,12 @@ class Database:
         except Exception:
             pass
 
+    @staticmethod
+    def _ensure_column(conn: sqlite3.Connection, table: str, column: str, definition: str) -> None:
+        cols = {row[1] for row in conn.execute(f"PRAGMA table_info({table});").fetchall()}
+        if column not in cols:
+            conn.execute(f"ALTER TABLE {table} ADD COLUMN {column} {definition};")
+
     def _init_tables(self) -> None:
         """Initialize all relational database tables and indexes."""
         with self._get_connection() as conn:
@@ -82,6 +87,7 @@ class Database:
                     port INTEGER NOT NULL,
                     exit_ip TEXT,
                     geo_country TEXT,
+                    exit_city TEXT,
                     isp TEXT,
                     google_country TEXT,
                     is_google_bad INTEGER DEFAULT 0,
@@ -103,6 +109,7 @@ class Database:
                 CREATE TABLE IF NOT EXISTS geo_cache (
                     ip TEXT PRIMARY KEY,
                     country_code TEXT,
+                    exit_city TEXT,
                     isp TEXT,
                     google_country TEXT,
                     is_google_bad INTEGER DEFAULT 0,
@@ -110,20 +117,6 @@ class Database:
                 );
 
                 CREATE INDEX IF NOT EXISTS idx_geo_updated ON geo_cache(updated_at);
-
-                CREATE TABLE IF NOT EXISTS greynoise_cache (
-                    ip TEXT PRIMARY KEY,
-                    status TEXT,
-                    classification TEXT,
-                    noise INTEGER DEFAULT 0,
-                    common_business_services INTEGER DEFAULT 0,
-                    trust_level TEXT,
-                    is_dirty INTEGER DEFAULT 0,
-                    dirty_reason TEXT,
-                    updated_at REAL NOT NULL
-                );
-
-                CREATE INDEX IF NOT EXISTS idx_greynoise_updated ON greynoise_cache(updated_at);
 
                 CREATE TABLE IF NOT EXISTS scores_history (
                     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -135,6 +128,7 @@ class Database:
                 );
 
                 CREATE INDEX IF NOT EXISTS idx_scores_node_id ON scores_history(node_id);
+                CREATE INDEX IF NOT EXISTS idx_scores_timestamp ON scores_history(timestamp);
 
                 CREATE TABLE IF NOT EXISTS subrank_history (
                     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -149,6 +143,8 @@ class Database:
                 CREATE INDEX IF NOT EXISTS idx_subrank_source ON subrank_history(source_url, network);
                 """
             )
+            self._ensure_column(conn, "nodes", "exit_city", "TEXT")
+            self._ensure_column(conn, "geo_cache", "exit_city", "TEXT")
 
     # -------------------------------------------------------------------------
     # Node Operations
@@ -164,7 +160,6 @@ class Database:
         last_tested = node.last_tested_at if node.last_tested_at > 0 else now
 
         with self._get_connection() as conn:
-            # Query existing seq_id if present
             cur = conn.execute("SELECT seq_id FROM nodes WHERE node_id = ?", (node.node_id,))
             existing_row = cur.fetchone()
 
@@ -180,11 +175,11 @@ class Database:
                 """
                 INSERT INTO nodes (
                     node_id, seq_id, raw_uri, protocol, server_address, port,
-                    exit_ip, geo_country, isp, google_country, is_google_bad,
+                    exit_ip, geo_country, exit_city, isp, google_country, is_google_bad,
                     http_latency_ms, last_speed_mbps, effective_speed_mbps,
                     cumulative_score, current_tournament_rank, consecutive_zero_runs,
                     is_dead, first_seen_at, last_tested_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 ON CONFLICT(node_id) DO UPDATE SET
                     raw_uri = excluded.raw_uri,
                     protocol = CASE WHEN excluded.protocol != '' THEN excluded.protocol ELSE nodes.protocol END,
@@ -192,6 +187,7 @@ class Database:
                     port = CASE WHEN excluded.port > 0 THEN excluded.port ELSE nodes.port END,
                     exit_ip = CASE WHEN excluded.exit_ip IS NOT NULL AND excluded.exit_ip != '' THEN excluded.exit_ip ELSE nodes.exit_ip END,
                     geo_country = CASE WHEN excluded.geo_country IS NOT NULL AND excluded.geo_country != '' AND excluded.geo_country != 'XX' THEN excluded.geo_country ELSE nodes.geo_country END,
+                    exit_city = CASE WHEN excluded.exit_city IS NOT NULL AND excluded.exit_city != '' THEN excluded.exit_city ELSE nodes.exit_city END,
                     isp = CASE WHEN excluded.isp IS NOT NULL AND excluded.isp != '' AND excluded.isp != 'Unknown' THEN excluded.isp ELSE nodes.isp END,
                     google_country = CASE WHEN excluded.google_country IS NOT NULL AND excluded.google_country != '' THEN excluded.google_country ELSE nodes.google_country END,
                     is_google_bad = CASE WHEN excluded.is_google_bad != 0 THEN excluded.is_google_bad ELSE nodes.is_google_bad END,
@@ -211,6 +207,7 @@ class Database:
                     node.port,
                     node.exit_ip,
                     node.geo_country,
+                    node.exit_city,
                     node.isp,
                     node.google_country,
                     node.is_google_bad,
@@ -266,19 +263,40 @@ class Database:
                 (latency_ms, speed_mbps, now, node_id),
             )
 
+    def get_rolling_score(self, node_id: str, window_days: int = 14) -> int:
+        """Return total points awarded to a node within the last window_days."""
+        cutoff = time.time() - (window_days * 86400)
+        with self._get_connection() as conn:
+            row = conn.execute(
+                """
+                SELECT COALESCE(SUM(points_awarded), 0) AS total
+                FROM scores_history
+                WHERE node_id = ? AND timestamp >= ?;
+                """,
+                (node_id, cutoff),
+            ).fetchone()
+            return int(row["total"] or 0) if row else 0
+
+    def prune_old_score_history(self, window_days: int = 14) -> int:
+        """Delete score history events older than window_days."""
+        cutoff = time.time() - (window_days * 86400)
+        with self._get_connection() as conn:
+            cur = conn.execute(
+                "DELETE FROM scores_history WHERE timestamp < ?;",
+                (cutoff,),
+            )
+            return cur.rowcount
+
     def increment_node_score(
         self,
         node_id: str,
         points: int = 1,
         reason: str = "tournament",
-    ) -> None:
-        """Award cumulative score points and log the event in scores_history."""
+        window_days: int | None = None,
+    ) -> int:
+        """Award score points, log in scores_history, and optionally recompute rolling window score."""
         now = time.time()
         with self._get_connection() as conn:
-            conn.execute(
-                "UPDATE nodes SET cumulative_score = cumulative_score + ? WHERE node_id = ?",
-                (points, node_id),
-            )
             conn.execute(
                 """
                 INSERT INTO scores_history (node_id, points_awarded, reason, timestamp)
@@ -286,6 +304,32 @@ class Database:
                 """,
                 (node_id, points, reason, now),
             )
+            if window_days is not None and window_days > 0:
+                cutoff = now - (window_days * 86400)
+                row = conn.execute(
+                    """
+                    SELECT COALESCE(SUM(points_awarded), 0) AS total
+                    FROM scores_history
+                    WHERE node_id = ? AND timestamp >= ?;
+                    """,
+                    (node_id, cutoff),
+                ).fetchone()
+                new_score = int(row["total"] or 0) if row else 0
+                conn.execute(
+                    "UPDATE nodes SET cumulative_score = ? WHERE node_id = ?;",
+                    (new_score, node_id),
+                )
+                return new_score
+
+            conn.execute(
+                "UPDATE nodes SET cumulative_score = cumulative_score + ? WHERE node_id = ?;",
+                (points, node_id),
+            )
+            row = conn.execute(
+                "SELECT cumulative_score FROM nodes WHERE node_id = ?;",
+                (node_id,),
+            ).fetchone()
+            return int(row["cumulative_score"] or 0) if row else 0
 
     def record_strike(self, node_id: str, max_strikes: int = 3) -> bool:
         """
@@ -391,9 +435,11 @@ class Database:
             if (now - float(row["updated_at"])) > ttl_seconds:
                 return None
 
+            keys = set(row.keys())
             return {
                 "ip": row["ip"],
                 "country_code": row["country_code"] or "",
+                "exit_city": (row["exit_city"] or "") if "exit_city" in keys else "",
                 "isp": row["isp"] or "",
                 "google_country": row["google_country"] or "",
                 "is_google_bad": bool(row["is_google_bad"]),
@@ -408,10 +454,11 @@ class Database:
         with self._get_connection() as conn:
             conn.execute(
                 """
-                INSERT INTO geo_cache (ip, country_code, isp, google_country, is_google_bad, updated_at)
-                VALUES (?, ?, ?, ?, ?, ?)
+                INSERT INTO geo_cache (ip, country_code, exit_city, isp, google_country, is_google_bad, updated_at)
+                VALUES (?, ?, ?, ?, ?, ?, ?)
                 ON CONFLICT(ip) DO UPDATE SET
                     country_code = excluded.country_code,
+                    exit_city = CASE WHEN excluded.exit_city != '' THEN excluded.exit_city ELSE geo_cache.exit_city END,
                     isp = excluded.isp,
                     google_country = excluded.google_country,
                     is_google_bad = excluded.is_google_bad,
@@ -420,76 +467,10 @@ class Database:
                 (
                     ip,
                     data.get("country_code", ""),
+                    data.get("exit_city", ""),
                     data.get("isp", ""),
                     data.get("google_country", ""),
                     1 if data.get("is_google_bad") else 0,
-                    updated_at,
-                ),
-            )
-
-    # -------------------------------------------------------------------------
-    # GreyNoise Cache Operations
-    # -------------------------------------------------------------------------
-
-    def get_cached_greynoise(self, ip: str, ttl_days: int = 7) -> dict[str, Any] | None:
-        """Retrieve cached GreyNoise IP reputation data if unexpired."""
-        if not ip:
-            return None
-        ttl_seconds = ttl_days * 86400
-        now = time.time()
-
-        with self._get_connection() as conn:
-            cur = conn.execute("SELECT * FROM greynoise_cache WHERE ip = ?", (ip,))
-            row = cur.fetchone()
-            if not row:
-                return None
-
-            if (now - float(row["updated_at"])) > ttl_seconds:
-                return None
-
-            return {
-                "ip": row["ip"],
-                "status": row["status"] or "",
-                "classification": row["classification"] or "unknown",
-                "noise": bool(row["noise"]),
-                "common_business_services": bool(row["common_business_services"]),
-                "trust_level": row["trust_level"] or "",
-                "is_dirty": bool(row["is_dirty"]),
-                "dirty_reason": row["dirty_reason"] or "",
-                "updated_at": float(row["updated_at"]),
-            }
-
-    def set_cached_greynoise(self, ip: str, data: dict[str, Any]) -> None:
-        """Upsert a GreyNoise reputation entry into greynoise_cache."""
-        now = time.time()
-        updated_at = float(data.get("updated_at") or now)
-
-        with self._get_connection() as conn:
-            conn.execute(
-                """
-                INSERT INTO greynoise_cache (
-                    ip, status, classification, noise, common_business_services,
-                    trust_level, is_dirty, dirty_reason, updated_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
-                ON CONFLICT(ip) DO UPDATE SET
-                    status = excluded.status,
-                    classification = excluded.classification,
-                    noise = excluded.noise,
-                    common_business_services = excluded.common_business_services,
-                    trust_level = excluded.trust_level,
-                    is_dirty = excluded.is_dirty,
-                    dirty_reason = excluded.dirty_reason,
-                    updated_at = excluded.updated_at;
-                """,
-                (
-                    ip,
-                    data.get("status", ""),
-                    data.get("classification", "unknown"),
-                    1 if data.get("noise") else 0,
-                    1 if data.get("common_business_services") else 0,
-                    str(data.get("trust_level", "")),
-                    1 if data.get("is_dirty") else 0,
-                    data.get("dirty_reason", ""),
                     updated_at,
                 ),
             )
