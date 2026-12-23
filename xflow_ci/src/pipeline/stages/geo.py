@@ -1,4 +1,4 @@
-"""Geo lookup stage: resolves proxy exit IP, country, ISP, and Google perception."""
+"""Geo lookup stage: resolves proxy exit IP, country, city, ISP, and Google perception."""
 from __future__ import annotations
 
 import asyncio
@@ -20,7 +20,7 @@ logger = logging.getLogger(__name__)
 
 @register_stage("geo_lookup")
 class GeoLookupStage(Stage):
-    """Resolves exit IP, GeoIP, ISP, and Google country with caching, 429 retention, and two-pass retry."""
+    """Resolves exit IP, GeoIP, city, ISP, and Google country with caching, 429 retention, and two-pass retry."""
 
     stage_name = "geo_lookup"
 
@@ -156,6 +156,7 @@ class GeoLookupStage(Stage):
                     and rec.isp != "Unknown"
                 ):
                     cand.country_code = rec.geo_country
+                    cand.exit_city = rec.exit_city or cand.exit_city
                     cand.isp = rec.isp
                     cand.exit_ip = rec.exit_ip or cand.exit_ip
                     cand.google_country = rec.google_country or cand.google_country
@@ -167,6 +168,7 @@ class GeoLookupStage(Stage):
                     and cached.get("country_code") not in (None, "", "XX")
                 ):
                     cand.country_code = cached["country_code"]
+                    cand.exit_city = cached.get("exit_city") or cand.exit_city
                     cand.isp = cached.get("isp") or cand.isp
                     cand.google_country = cached.get("google_country") or cand.google_country
                     cand.is_google_bad = bool(cached.get("is_google_bad"))
@@ -226,6 +228,7 @@ class GeoLookupStage(Stage):
                 rl = bool(res.get("rate_limited"))
                 cand.exit_ip = res.get("exit_ip") or cand.exit_ip
                 cand.country_code = res.get("country_code") or cand.country_code
+                cand.exit_city = res.get("exit_city") or res.get("city") or cand.exit_city
                 cand.isp = res.get("isp") or cand.isp
                 cand.google_country = res.get("google_country") or cand.google_country
                 cand.is_google_bad = bool(res.get("is_google_bad"))
