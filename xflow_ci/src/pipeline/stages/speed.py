@@ -1,4 +1,4 @@
-"""Speed tournament stage: iterative elimination tournament and cumulative point scoring."""
+"""Speed tournament stage: iterative elimination tournament and rolling-window point scoring."""
 from __future__ import annotations
 
 import asyncio
@@ -18,7 +18,7 @@ logger = logging.getLogger(__name__)
 
 @register_stage("speed_tournament")
 class SpeedTournamentStage(Stage):
-    """Multi-round elimination speed tournament with cumulative scoring and 3-strike dead pruning."""
+    """Multi-round elimination speed tournament with rolling-window scoring and 3-strike dead pruning."""
 
     stage_name = "speed_tournament"
 
@@ -35,6 +35,7 @@ class SpeedTournamentStage(Stage):
         timeout_sec: float | None = None,
         points_per_win: int | None = None,
         points_per_round: int | None = None,
+        rolling_window_days: int = 14,
         max_strikes: int = 3,
         reset_scores: bool = False,
         **extra_params: Any,
@@ -46,7 +47,7 @@ class SpeedTournamentStage(Stage):
         self.speed_threshold_mbps = (
             speed_threshold_mbps
             if speed_threshold_mbps is not None
-            else (min_speed_mbps if min_speed_mbps is not None else 0.1)
+            else (min_speed_mbps if min_speed_mbps is not None else 1.5)
         )
         self.max_rounds = max_rounds
         self.elimination_divisor = max(2, elimination_divisor)
@@ -60,6 +61,7 @@ class SpeedTournamentStage(Stage):
             if points_per_win is not None
             else (points_per_round if points_per_round is not None else 1)
         )
+        self.rolling_window_days = max(0, int(rolling_window_days))
         self.max_strikes = max_strikes
         self.reset_scores = reset_scores
 
@@ -184,10 +186,18 @@ class SpeedTournamentStage(Stage):
     async def execute(self, ctx: PipelineContext) -> PipelineContext:
         if not ctx.candidates:
             return ctx
+        window = self.rolling_window_days if self.rolling_window_days > 0 else None
         if self.reset_scores:
             ctx.db.reset_alive_node_scores([c.node_id for c in ctx.candidates])
             for c in ctx.candidates:
                 c.cumulative_score = 0
+        elif window is not None:
+            try:
+                ctx.db.prune_old_score_history(window)
+                for c in ctx.candidates:
+                    c.cumulative_score = ctx.db.get_rolling_score(c.node_id, window)
+            except Exception as err:
+                logger.warning("Failed to refresh rolling scores: %s", err)
 
         pool = list(ctx.candidates)
         eliminated_tiers: list[list[NodeCandidate]] = []
@@ -207,14 +217,15 @@ class SpeedTournamentStage(Stage):
                     ctx.db.reset_strikes(c.node_id)
 
             for c in passed:
-                c.cumulative_score += self.points_per_win
                 try:
-                    ctx.db.increment_node_score(
+                    c.cumulative_score = ctx.db.increment_node_score(
                         node_id=c.node_id,
                         points=self.points_per_win,
                         reason=f"tournament_r{round_num}",
+                        window_days=window,
                     )
                 except Exception as err:
+                    c.cumulative_score += self.points_per_win
                     logger.warning("Failed to increment score for %s: %s", c.node_id, err)
 
             if not passed:
@@ -233,14 +244,15 @@ class SpeedTournamentStage(Stage):
 
         if len(pool) == 1:
             winner = pool[0]
-            winner.cumulative_score += self.points_per_win
             try:
-                ctx.db.increment_node_score(
+                winner.cumulative_score = ctx.db.increment_node_score(
                     node_id=winner.node_id,
                     points=self.points_per_win,
                     reason="tournament_winner",
+                    window_days=window,
                 )
             except Exception as err:
+                winner.cumulative_score += self.points_per_win
                 logger.warning("Failed to increment winner bonus: %s", err)
 
         ordered: list[NodeCandidate] = list(pool)
@@ -268,6 +280,6 @@ class SpeedTournamentStage(Stage):
 
         ctx.candidates = sorted(
             alive_ordered,
-            key=lambda c: (-(c.cumulative_score or 0), c.tournament_rank or 999999),
+            key=lambda c: (len(c.hygiene_warnings) > 0, -(c.cumulative_score or 0), c.tournament_rank or 999999),
         )
         return ctx
