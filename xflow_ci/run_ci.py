@@ -214,7 +214,6 @@ async def execute_ci_run(
         "blacklist_additions_count": 0,
         "blacklist_additions_file": None,
         "geo_rate_limited": 0,
-        "greynoise_rate_limited": 0,
     }
 
     try:
@@ -333,9 +332,6 @@ async def execute_ci_run(
             meta["geo_rate_limited"] = int(
                 ctx.metadata.get("geo_rate_limited", presenter.geo_rate_limited) or 0
             )
-            meta["greynoise_rate_limited"] = int(
-                ctx.metadata.get("greynoise_rate_limited", presenter.greynoise_rate_limited) or 0
-            )
             exported_file = presenter.export_info.get("target_file")
             csv_file = presenter.export_info.get("csv_file")
             meta["output_file"] = exported_file
@@ -389,9 +385,6 @@ async def execute_ci_run(
             meta["surviving_count"] = len(ctx.candidates)
             meta["geo_rate_limited"] = int(
                 ctx.metadata.get("geo_rate_limited", presenter.geo_rate_limited) or 0
-            )
-            meta["greynoise_rate_limited"] = int(
-                ctx.metadata.get("greynoise_rate_limited", presenter.greynoise_rate_limited) or 0
             )
     finally:
         presenter.close()
