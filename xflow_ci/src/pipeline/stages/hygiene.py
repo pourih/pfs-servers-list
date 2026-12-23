@@ -235,7 +235,13 @@ class HygieneStage(Stage):
             survivors.append((idx, cand, parsed))
 
         # Cluster capping: unwarned first, then highest score, then original order.
-        survivors.sort(key=lambda t: (len(t[1].hygiene_warnings) > 0, -(t[1].cumulative_score or 0), t[0]))
+        survivors.sort(
+            key=lambda t: (
+                "proxy" in t[1].hygiene_warnings or "unverified" in t[1].hygiene_warnings,
+                -(t[1].cumulative_score or 0),
+                t[0],
+            )
+        )
         kept: list[NodeCandidate] = []
         asn_city_counts: dict[tuple[str, str], int] = {}
         asn_global_counts: dict[str, int] = {}
