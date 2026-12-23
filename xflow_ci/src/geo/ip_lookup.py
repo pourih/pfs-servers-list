@@ -48,7 +48,7 @@ def clean_isp_name(isp: str) -> str:
 
 
 class GeoLookupService:
-    """Resolves proxy exit IP, country code, ISP name, and Google perception."""
+    """Resolves proxy exit IP, country code, city, ISP name, and Google perception."""
 
     def __init__(self, db: Database, cache_ttl_days: int = 14) -> None:
         self.db = db
@@ -58,7 +58,7 @@ class GeoLookupService:
         self,
         client: httpx.AsyncClient,
         timeout_sec: float,
-    ) -> tuple[str, str, str, str | None, bool]:
+    ) -> tuple[str, str, str, str, str | None, bool]:
         """Query GeoJS -> ip-api -> ipwho.is and report rate_limited status explicitly."""
         errors: list[str] = []
         rate_limited = False
@@ -71,9 +71,10 @@ class GeoLookupService:
                     data = resp.json()
                     ip = str(data.get("ip", "")).strip()
                     cc = str(data.get("country_code", "")).upper()
+                    city = str(data.get("city", "") or "").strip()
                     isp = str(data.get("organization_name") or data.get("organization") or "").strip()
                     if ip and cc and cc != "XX":
-                        return ip, cc, clean_isp_name(isp), None, False
+                        return ip, cc, city, clean_isp_name(isp), None, False
                     errors.append("GeoJS incomplete response")
                     break
                 if resp.status_code == 429:
@@ -91,15 +92,19 @@ class GeoLookupService:
 
         # 2. Backup: ip-api.com (45 req/min per IP)
         try:
-            resp = await client.get("http://ip-api.com/json/?fields=status,countryCode,isp,query", timeout=timeout_sec)
+            resp = await client.get(
+                "http://ip-api.com/json/?fields=status,countryCode,city,isp,query",
+                timeout=timeout_sec,
+            )
             if resp.status_code == 200:
                 data = resp.json()
                 if data.get("status") == "success":
                     ip = str(data.get("query", "")).strip()
                     cc = str(data.get("countryCode", "")).upper()
+                    city = str(data.get("city", "") or "").strip()
                     isp = str(data.get("isp", "")).strip()
                     if ip and cc and cc != "XX":
-                        return ip, cc, clean_isp_name(isp), None, False
+                        return ip, cc, city, clean_isp_name(isp), None, False
                 errors.append("ip-api incomplete response")
             elif resp.status_code == 429:
                 rate_limited = True
@@ -117,9 +122,10 @@ class GeoLookupService:
                 if data.get("success"):
                     ip = str(data.get("ip", "")).strip()
                     cc = str(data.get("country_code", "")).upper()
+                    city = str(data.get("city", "") or "").strip()
                     isp = str(data.get("connection", {}).get("isp", "")).strip()
                     if ip and cc and cc != "XX":
-                        return ip, cc, clean_isp_name(isp), None, False
+                        return ip, cc, city, clean_isp_name(isp), None, False
                 msg = str(data.get("message", "") or "unsuccessful response")
                 if "limit" in msg.lower() or "rate" in msg.lower():
                     rate_limited = True
@@ -132,7 +138,7 @@ class GeoLookupService:
         except Exception as err:
             errors.append(f"ipwho.is: {err}")
 
-        return "", "XX", "Unknown", (errors[-1] if errors else "GeoIP lookup failed"), rate_limited
+        return "", "XX", "", "Unknown", (errors[-1] if errors else "GeoIP lookup failed"), rate_limited
 
     async def _query_geoip_apis(
         self,
@@ -140,7 +146,7 @@ class GeoLookupService:
         timeout_sec: float,
     ) -> tuple[str, str, str]:
         """Legacy 3-tuple wrapper."""
-        ip, cc, isp, _, _ = await self._query_geoip_apis_detailed(client, timeout_sec)
+        ip, cc, _, isp, _, _ = await self._query_geoip_apis_detailed(client, timeout_sec)
         return ip, cc, isp
 
     async def resolve_node_geo(
@@ -154,13 +160,14 @@ class GeoLookupService:
         blocked_list = blocked_countries or DEFAULT_BLOCKED_COUNTRIES
 
         async with httpx.AsyncClient(proxy=proxy_url, verify=False, timeout=timeout_sec) as client:
-            exit_ip, country_code, isp, geo_err, geo_rl = await self._query_geoip_apis_detailed(
+            exit_ip, country_code, exit_city, isp, geo_err, geo_rl = await self._query_geoip_apis_detailed(
                 client, timeout_sec=min(timeout_sec, 3.5)
             )
 
             cached = self.db.get_cached_geo(exit_ip, ttl_days=self.cache_ttl_days) if exit_ip else None
             if cached:
                 country_code = cached.get("country_code") or country_code
+                exit_city = cached.get("exit_city") or exit_city
                 isp = cached.get("isp") or isp
                 google_country = cached.get("google_country") or ""
                 is_google_bad = bool(cached.get("is_google_bad"))
@@ -172,6 +179,7 @@ class GeoLookupService:
                 return {
                     "exit_ip": exit_ip,
                     "country_code": country_code,
+                    "exit_city": exit_city,
                     "isp": isp,
                     "google_country": google_country,
                     "is_google_bad": is_google_bad,
@@ -200,12 +208,12 @@ class GeoLookupService:
                 or is_google_bad
             )
 
-            # Avoid poisoning persistent cache with unresolved HTTP 429 responses
             if exit_ip and not (google_rl and not google_country):
                 self.db.set_cached_geo(
                     exit_ip,
                     {
                         "country_code": country_code,
+                        "exit_city": exit_city,
                         "isp": isp,
                         "google_country": google_country,
                         "is_google_bad": is_google_bad,
@@ -215,6 +223,7 @@ class GeoLookupService:
             return {
                 "exit_ip": exit_ip,
                 "country_code": country_code,
+                "exit_city": exit_city,
                 "isp": isp,
                 "google_country": google_country,
                 "is_google_bad": is_google_bad,
