@@ -15,7 +15,6 @@ on:
           - audit
           - identify
           - stability
-          - greynoise
           - speed-test
           - subrank
       min_nodes:
