@@ -62,6 +62,10 @@ pipeline:
     drop_dead: false
     require_valid_xray: false
 
+  - stage: hygiene
+    label: "Hygiene Filter & Cluster Caps"
+    rules_path: "data/hygiene_rules.yaml"
+
   - stage: speed_tournament
     payload_url: "https://speed.cloudflare.com/__down?bytes=2000000"
     batch_size: 40
@@ -71,6 +75,7 @@ pipeline:
     elimination_divisor: 3
     points_per_round: 1
     max_strikes: 3
+    rolling_window_days: 7
 
   - stage: remark
     template: "{score}× ★ | {prefix}-{seq_id:04d} | {cc} {flag} | {isp}"
