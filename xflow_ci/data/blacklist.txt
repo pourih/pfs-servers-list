@@ -4,6 +4,8 @@
 78.105.114.8
 72.56.53.26
 194.61.31.126
+66.70.179.198
+188.114.96.153
 
 38.145.220.193  # Banned Google Region: IR
 2ec177a299fb89626bada584805ec8a7d0a308ed1eb59afe3db1d1b54e34e57a  # Banned Google Region: IR
