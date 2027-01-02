@@ -8215,3 +8215,61 @@ vless://71391bef-b780-4e63-8919-86e09b6bf363@48.102.219.182:443?encryption=none&
 ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@38.54.59.102:443
 vless://cc3e05f7-7971-4e82-bf03-f02feee5bb56@43.167.222.161:8443?security=reality&encryption=none&pbk=mXhU1DPXD32ff2fenSVr87c-SvWcbXgdaPNVoNMT8AY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=0123456789abcdef
 vmess://eyJ2IjoiMiIsInBzIjoi8J+Hr/Cfh7VKUF85Mnw2MTRLQi9zfE0wMDMtMjYwODA2IiwiYWRkIjoiOC4yMTEuMTYzLjE0MCIsInBvcnQiOiI4MCIsImlkIjoiZjBkMzk4N2YtODRmNS00MTdkLTk1YWQtMmEyZjNkZjJhMDBjIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiIiLCJwYXRoIjoiL3Nwbi5odG1sIiwiaG9zdCI6InJlYWxuYW1lLmNoaW5hdGVsZWNvbWhrLmNvbSJ9
+31.76.39.13  # Banned Google Region: RU
+e263168fcd5ec11a6ee9282ee165881eb10130be4c955044643b20db55ad2d09  # Banned Google Region: RU
+43.100.1.105  # Banned Region: HK
+0ed3de1d392367d1b23813ba3a8f36f131107b352e5d2a13d7deeb49a0ec1556  # Banned Region: HK
+66.90.106.211  # Banned Google Region: RU
+755b809227efcaea6341328d6a02633e2a053d6272405fa3b80be8ddcb90efd1  # Banned Google Region: RU
+147.45.221.69  # Banned Region: RU
+84c4d3f761265fdf51534ea7b46398dc0be7a30805d495c69ca459ba7b520040  # Banned Region: RU
+48.102.143.87  # Banned Google Region: IR
+a1ccdae5c9c47f59946d6e74f0ad0fb33911f1e476564b769837713755ffb17b  # Banned Google Region: IR
+103.143.81.88  # Banned Region: HK
+e2a1bcd2620f43a7e06b895bcf2f7dfb27d9b95a562c947b119794776894e1d4  # Banned Region: HK
+31.76.30.253  # Banned Google Region: IR
+7ebf4b59b5f7aa285868e3ae1fc4caf818ee3d2c709c4ecaa3feabac8c38bceb  # Banned Google Region: IR
+85.192.48.7  # Banned Google Region: RU
+4c74ac804e2d944e87c0fb3162b8c3de75e557a3efdbf208498a3a14ed60c8ee  # Banned Google Region: RU
+45.144.222.183  # Banned Google Region: RU
+506471cd232e3d85847ba588249614513ad90e00f7198485b35121fcf9f00eb8  # Banned Google Region: RU
+82.41.162.95  # Banned Google Region: RU
+ea5db47ece868cb0c1f44b52691bcd0e1510ac98c2303f2157abd4a5801a6d80  # Banned Google Region: RU
+144.31.12.137  # Banned Google Region: RU
+6210cb19f5299ad858c3feea0e94dcd6cb8e31a055fa96174af094626bb36596  # Banned Google Region: RU
+3ae7b69c-toq2o0-tpolhi-1rgxu.hk2.hyhuawei.com  # Banned Region: HK
+b7fe1f8598ccfbd06c908b4c7a0f13d3c3f89b0937629ca7196deb1b1938e7a2  # Banned Region: HK
+025d61g.de36.garnetvale.icu  # Banned Google Region: RU
+c7ec4f0a844f935cbde5747a10e7c4f16dd0abadb6a8638bc5c0b66e37a591c0  # Banned Google Region: RU
+decreased-evaluate-dry-extends.trycloudflare.com  # Banned Google Region: IR
+1c239ed585c42ed92f115b338d8f4a7ebcfb991bbceb59ec2f93a26a4c38fa49  # Banned Google Region: IR
+stretch-nevertheless-still-negotiations.trycloudflare.com  # Banned Region: HK
+06325be359ad59732f0b9a462bb76b3349f2428d0bdf14dd36627a8fb6c46527  # Banned Region: HK
+ca3752x.nl28.kettlemoor.icu  # Banned Google Region: RU
+6b81dcaf0f1955e35ce05d94f3682f8b9e8216f55ccc5ddcb4a9d6933fe65d3f  # Banned Google Region: RU
+c3585ft.nl28.kettlemoor.icu  # Banned Google Region: RU
+1822be252c63719e3b8cded40630b53393cd7245095eacb4830a3e6b41623e9a  # Banned Google Region: RU
+uk.soonteam.online  # IPv6 Exit IP: 2a02:c204:2388:269::1
+02a8a475a1fcc6cfc49910f961d63657a26f91f016ffd6b61c6d895cd5508eaa  # IPv6 Exit IP: 2a02:c204:2388:269::1
+185.194.217.195  # IPv6 Exit IP: 2a02:c207:2323:7320::1
+76410b49c5f36d436a3f0d28221fe3507bf49d3e3884e2a058788e225050fe3b  # IPv6 Exit IP: 2a02:c207:2323:7320::1
+thelast.uber.space  # IPv6 Exit IP: 2a00:8c40:f000:97fb::b630:97fb
+b95bc560234ce3dead069c2296373ed3db483d59b591a8643678e096f46957f1  # IPv6 Exit IP: 2a00:8c40:f000:97fb::b630:97fb
+162.159.195.179  # Rotating Exit IP: 20.55.127.131 -> 3.42.157.113
+e3f685f32bc0dbc85af857d1448c3a806dcb36b9d55dab344ae7547f2f62cbf2  # Rotating Exit IP: 20.55.127.131 -> 3.42.157.113
+45.86.49.16  # Rotating Exit IP: 45.86.49.139 -> 45.86.49.142
+265f3037db47544783b6b8e64ff55e41ba4d50693546bd25ee9c32f1e8f3aa84  # Rotating Exit IP: 45.86.49.139 -> 45.86.49.142
+185.230.230.8  # Rotating Exit IP: 185.230.230.132 -> 185.230.230.133
+ded75e6ed728283900c449e56ddaf465315d27b5de0745e7debad00971b387b6  # Rotating Exit IP: 185.230.230.132 -> 185.230.230.133
+151.242.31.34  # Rotating Exit IP: 212.17.233.29 -> 212.17.233.33
+ec45dd5f742cb55ff286e320aa1e96a4dd6a8231f89063f51e8925fe407340e6  # Rotating Exit IP: 212.17.233.29 -> 212.17.233.33
+178.83.209.34  # Rotating Exit IP: 178.83.210.36 -> 178.83.210.33
+a9173886fdd8fc74811561fb48d076659ad53547f4e27a9346937757c988d3ae  # Rotating Exit IP: 178.83.210.36 -> 178.83.210.33
+217.60.187.14  # Rotating Exit IP: 217.60.187.69 -> 217.60.187.64
+d55a7f5baffff37173a271990ac47d6ea3d9cbc237a8b4a99c565e2c514701e3  # Rotating Exit IP: 217.60.187.69 -> 217.60.187.64
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.31.150:5555?udp=1
+ss://YWVzLTI1Ni1nY206MTIzNDU2QDguMjA5LjE5Ny4xOTA6NTU1NQ==
+ss://YWVzLTI1Ni1nY206MTIzNDU2QDQ3LjkxLjE4LjIwMjo1NTU1
+vless://a9604957-abf4-477a-8fa9-626e56b42713@149.104.109.145:443?security=reality&encryption=none&pbk=fQKnKAFfRGtJlV9bZZ7sSs_Lsy6npGuk-5tLmmOZKmo&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=a3425860ed43dd7d
+wireguard://sHgP%2FElDLkt9RXs%2Bj%2Bk9lzDpBWM0qAUTChGrR3bPEVA%3D@8.34.70.145:7156?address=172.16.0.2/32,2606:4700:110:895b:c76b:e4b9:dc91:ac6b/128&reserved=166,97,38&publickey=bmXOC%2BF1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=&dns=1.1.1.1,1.0.0.1,8.8.8.8,8.8.4.4,2606:4700:4700::1111&mtu=1280
+vmess://eyJ2IjoiMiIsInBzIjoiW2VybWFvemkvZ2V0X3N1YnNjcmliZV3wn4e48J+HrCDmlrDliqDlnaEgfCBTR1AgIzEiLCJhZGQiOiJzZzIuc3ByZWFkLWRldi5jb20iLCJwb3J0Ijo4NDQzLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiJhYWFmNTNhYi0yN2RhLTQ5NTctYjEzNi1jY2YyNDE0ZGIwYTQiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJzZzIuc3ByZWFkLWRldi5jb20iLCJob3N0Ijoic2cyLnNwcmVhZC1kZXYuY29tIiwicGF0aCI6Ii9hNTk2YzFkYmJkNzMwLyJ9
